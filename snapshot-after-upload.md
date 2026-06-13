@@ -1,0 +1,1237 @@
+- generic [ref=e2]:
+  - heading "0 notifications" [level=2] [ref=e3]
+  - generic [ref=e4]:
+    - generic:
+      - button [ref=e5] [cursor=pointer]:
+        - generic [ref=e7]: Skip to main content
+      - button [ref=e8] [cursor=pointer]:
+        - img [ref=e423]
+    - generic [ref=e11]:
+      - banner [ref=e13]:
+        - generic [ref=e16]:
+          - button "LinkedIn" [ref=e425] [cursor=pointer]:
+            - img "LinkedIn" [ref=e426]
+          - generic [ref=e200]:
+            - status [ref=e201]
+            - search [ref=e202]:
+              - generic [ref=e203]:
+                - img [ref=e428]
+                - textbox "I'm looking for…" [ref=e206]
+          - generic [ref=e20]:
+            - generic [ref=e433]:
+              - figure [ref=e434]
+              - figure [ref=e435]
+              - figure [ref=e436]
+              - figure [ref=e437]
+            - navigation [ref=e208]:
+              - list [ref=e209]:
+                - listitem [ref=e210]:
+                  - button "Home, 1 new notification" [ref=e211] [cursor=pointer]:
+                    - img [ref=e213]
+                    - generic [ref=e217]: Home
+                - listitem [ref=e218]:
+                  - link "My Network, 0 new notifications" [ref=e219] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork
+                    - img [ref=e221]
+                    - generic [ref=e224]: My Network
+                - listitem [ref=e225]:
+                  - link "Jobs, 0 new notifications" [ref=e226] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/
+                    - img [ref=e228]
+                    - generic [ref=e231]: Jobs
+                - listitem [ref=e232]:
+                  - link "Messaging, 0 new notifications" [ref=e233] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/
+                    - img [ref=e235]
+                    - generic [ref=e238]: Messaging
+                - listitem [ref=e239]:
+                  - link "Notifications, 3 new notifications" [ref=e240] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/
+                    - generic [ref=e241]:
+                      - img [ref=e242]
+                      - generic [ref=e244]: "3"
+                    - generic [ref=e246]: Notifications
+                - listitem [ref=e247]:
+                  - button "Me" [ref=e248] [cursor=pointer]:
+                    - figure [ref=e250]
+                    - generic [ref=e252]:
+                      - text: Me
+                      - img [ref=e438]
+            - generic [ref=e69]:
+              - navigation [ref=e70]:
+                - list [ref=e71]:
+                  - listitem [ref=e72]:
+                    - button "For Business" [ref=e73] [cursor=pointer]:
+                      - img [ref=e75]
+                      - generic [ref=e78]:
+                        - text: For Business
+                        - img [ref=e440]
+              - link "Try Premium for $0" [ref=e255] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+                - generic [ref=e82]:
+                  - img [ref=e442]
+                  - paragraph [ref=e260]: Try Premium for $0
+      - generic [ref=e85]:
+        - toolbar
+        - main [ref=e86]:
+          - generic [ref=e88]:
+            - region "Primary content" [ref=e89]:
+              - generic [ref=e263]:
+                - generic [ref=e268]:
+                  - generic [ref=e269]:
+                    - generic [ref=e270]:
+                      - link "Company, Finpilot." [ref=e272] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/finpilot-ai/life/
+                        - generic "Company, Finpilot." [ref=e273]:
+                          - figure [ref=e274]:
+                            - img "Company logo for, Finpilot." [ref=e275]
+                          - paragraph [ref=e276]:
+                            - link "Finpilot" [ref=e277]:
+                              - /url: https://www.linkedin.com/company/finpilot-ai/life/
+                      - button "More options" [ref=e278] [cursor=pointer]:
+                        - img [ref=e445]
+                    - paragraph [ref=e282]: Software Engineer
+                    - paragraph [ref=e283]: Seattle, WA · 1 month ago · Over 100 applicants
+                    - paragraph [ref=e285]:
+                      - generic [ref=e286]:
+                        - text: Promoted by hirer ·
+                        - strong [ref=e287]: Actively reviewing applicants
+                  - generic [ref=e288]:
+                    - link "On-site" [ref=e290] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4402754670/
+                      - generic [ref=e291]:
+                        - img [ref=e447]
+                        - generic [ref=e293]: On-site
+                    - link "Full-time" [ref=e295] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4402754670/
+                      - generic [ref=e296]:
+                        - img [ref=e449]
+                        - generic [ref=e298]: Full-time
+                  - generic [ref=e303]:
+                    - link "Easy Apply to this job" [ref=e305] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4402754670/apply/?openSDUIApplyFlow=true&trackingId=WEvBx3bnT76kyVgzmkNClA%3D%3D
+                      - generic [ref=e306]:
+                        - img [ref=e451]
+                        - generic [ref=e308]: Easy Apply
+                    - button "Save the job" [ref=e310] [cursor=pointer]:
+                      - generic [ref=e312]: Save
+                - generic [ref=e313]:
+                  - generic [ref=e318]:
+                    - heading "Use AI to assess how you fit" [level=2] [ref=e320]
+                    - paragraph [ref=e323]:
+                      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                      - link "Try Premium for $0" [ref=e324] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=WbZdEfh6RTCjfcYtk7kz7g%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                    - list [ref=e458]:
+                      - listitem [ref=e459]:
+                        - link "Show match details" [ref=e461] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A27b4e0bbc4d472958e222ac611bca2a7119a4db7db3d6098578954692c4d6a46%7Eurn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&contextUrns=urn%3Ali%3Aguide%3A27b4e0bbc4d472958e222ac611bca2a7119a4db7db3d6098578954692c4d6a46&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=XXNbcxJxTs%2BKwGN24%2BIWPg%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2CjobPostingId%7E%3A4402754670%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4402754670
+                          - generic [ref=e462]:
+                            - img [ref=e463]
+                            - paragraph [ref=e465]: Show match details
+                      - listitem [ref=e466]:
+                        - link "Tailor my resume" [ref=e468] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A27b4e0bbc4d472958e222ac611bca2a7119a4db7db3d6098578954692c4d6a46%7Eurn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&contextUrns=urn%3Ali%3Aguide%3A27b4e0bbc4d472958e222ac611bca2a7119a4db7db3d6098578954692c4d6a46&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=K7yjP4rjTtqouMdIDyynmQ%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2CjobPostingId%7E%3A4402754670%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4402754670
+                          - generic [ref=e469]:
+                            - img [ref=e470]
+                            - paragraph [ref=e472]: Tailor my resume
+                      - listitem [ref=e473]:
+                        - link "Help me stand out" [ref=e475] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A27b4e0bbc4d472958e222ac611bca2a7119a4db7db3d6098578954692c4d6a46%7Eurn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&contextUrns=urn%3Ali%3Aguide%3A27b4e0bbc4d472958e222ac611bca2a7119a4db7db3d6098578954692c4d6a46&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=NP92SqYqSVqJHqnoFvzhdQ%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2CjobPostingId%7E%3A4402754670%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4402754670
+                          - generic [ref=e476]:
+                            - img [ref=e477]
+                            - paragraph [ref=e479]: Help me stand out
+                  - generic [ref=e484]:
+                    - heading "About the job" [level=2] [ref=e486]
+                    - paragraph [ref=e487]:
+                      - generic [ref=e488]:
+                        - paragraph [ref=e489]: We've built an AI platform for finance and investment professionals that integrates with critical applications to create a unified intelligence layer. Our platform serves as the central nervous system for financial organizations, connecting disparate systems and workflows through a sophisticated AI layer.
+                        - paragraph [ref=e490]
+                        - paragraph [ref=e491]: Our platform empowers investment management professionals to streamline complex workflows through AI agents and intelligent automation, enabling better decision making and operational efficiency. We've solved two of the most complex problems applying AI to financial organizations. First is precision and accuracy which are non-negotiable in this industry. Second is building an AI system that deeply understands the entire organization, their data and workflows—both essential for building the modern investment office with AI.
+                        - paragraph [ref=e492]
+                        - paragraph [ref=e493]: We’re a seed-stage company funded by Madrona Venture Group. We work with some of the world's largest asset managers who manage trillions of dollars. We are a team with deep expertise in finance and technology and are growing fast. Our team brings decades of financial industry experience and has previously built fintech companies acquired by Nasdaq and ADP.
+                        - paragraph [ref=e494]
+                        - text: As a Software Engineer You'll
+                        - list [ref=e495]:
+                          - listitem [ref=e496]: Drive core product development across our full stack (Python, React/TypeScript, AWS, PostgreSQL, MongoDB)
+                          - listitem [ref=e497]: Build systems where financial accuracy is non-negotiable
+                          - listitem [ref=e498]: Improve retrieval and context systems to efficiently process financial information at enterprise scale
+                          - listitem [ref=e499]: Design agent architectures to coordinate complex financial tasks with high reliability
+                          - listitem [ref=e500]: Develop verification and auditability systems for AI outputs
+                          - listitem [ref=e501]: Build the central integration layer that connects with critical financial applications across the enterprise
+                        - text: What we're looking for
+                        - list [ref=e502]:
+                          - listitem [ref=e503]: Strong programming skills across the full stack
+                          - listitem [ref=e504]: Proven track record building impactful projects or production code
+                          - listitem [ref=e505]: "Experience with our tech stack: Python, React/TypeScript, AWS, PostgreSQL, MongoDB"
+                        - text: What we offer
+                        - list [ref=e506]:
+                          - listitem [ref=e507]: Competitive salary with fully covered health benefits (including dental and vision)
+                          - listitem [ref=e508]: Above-market equity
+                          - listitem [ref=e509]: Opportunity to shape AI products for the asset management industry
+                        - paragraph [ref=e510]
+                        - paragraph [ref=e511]: You'll be joining our small and talent dense team where your contributions will directly impact the future of our company. This is a chance to solve unique technical challenges at the intersection of AI and finance—building systems that serve as the operational backbone for large financial enterprises with their complex, interconnected infrastructures. You'll tackle problems where complete accuracy is essential and help define the next generation of financial systems powered by AI.
+                        - button:
+                          - generic [ref=e513] [cursor=pointer]: … more
+                    - paragraph [ref=e514]: Requirements added by the job poster
+                    - paragraph [ref=e515]: • No need for visa sponsorship
+                  - generic [ref=e519]:
+                    - heading "Set alert for similar jobs" [level=2] [ref=e520]
+                    - generic [ref=e521]:
+                      - paragraph [ref=e522]: Software Engineer, Seattle, Washington, United States
+                      - switch "Tap to toggle setting" [ref=e523] [cursor=pointer]:
+                        - generic [ref=e524]:
+                          - generic:
+                            - paragraph
+                          - generic [ref=e525]:
+                            - generic [ref=e526]: "Off"
+                            - generic [ref=e527]:
+                              - switch
+                  - generic [ref=e536]:
+                    - paragraph [ref=e538]: Job search faster with Premium
+                    - paragraph [ref=e539]: Access company insights like strategic priorities, headcount trends, and more
+                    - generic [ref=e540]:
+                      - figure [ref=e541]
+                      - figure [ref=e542]
+                      - figure [ref=e543]
+                      - paragraph [ref=e544]: Kevin and millions of other members use Premium
+                    - link "Try Premium for $0" [ref=e545] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajdp_aiq_company_insights_static%3AJob+Seeker%3AIn-Product&utype=job&referenceId=OR448b2uQlu8YwYWUguruw%3D%3D&isSS=false&upsellSlotId=JDP_AIQ_COMPANY_INSIGHTS_STATIC
+                      - generic [ref=e547]: Try Premium for $0
+                    - paragraph [ref=e548]: 1-month free trial. Cancel with ease. We’ll remind you 7 days before your trial ends.
+                  - generic [ref=e551]:
+                    - generic [ref=e552]:
+                      - heading "About the company" [level=2] [ref=e554]
+                      - generic [ref=e555]:
+                        - generic [ref=e556]:
+                          - link "Finpilot 2,678 followers" [ref=e557] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/finpilot-ai/life/
+                            - generic [ref=e558]:
+                              - figure [ref=e559]
+                              - generic [ref=e560]:
+                                - paragraph [ref=e563]: Finpilot
+                                - paragraph [ref=e565]: 2,678 followers
+                          - button "Follow" [ref=e566] [cursor=pointer]:
+                            - generic [ref=e567]:
+                              - img [ref=e568]
+                              - generic [ref=e570]: Follow
+                        - generic [ref=e571]:
+                          - paragraph [ref=e573]: Technology, Information and Internet
+                          - paragraph [ref=e575]: •
+                          - paragraph [ref=e577]: 2-10 employees
+                          - paragraph [ref=e579]: •
+                          - paragraph [ref=e581]: 10 on LinkedIn
+                        - paragraph [ref=e582]:
+                          - generic [ref=e583]: Finpilot is building an AI copilot for finance professionals to save hours everyday and fly through their workday
+                    - link "Show more" [ref=e584] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/finpilot-ai/
+                      - generic [ref=e585]:
+                        - img [ref=e586]
+                        - generic [ref=e588]: Show more
+                  - generic [ref=e590]:
+                    - heading "More jobs" [level=2] [ref=e591]
+                    - generic [ref=e592]:
+                      - link "Crossing Hurdles United States (Remote) $180K/yr - $250K/yr Actively reviewing applicants Posted 9 hours ago · Easy Apply" [ref=e594] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=wrGJSW9lpYfHaEiCXrkokg%3D%3D&currentJobId=4405966622&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVGo0aPDUPlAJPfG9VCAxsIhBUn2DXp33DB-V27kuVUBQeAIwEfxcGxgLnhvuPDkJSw2GPkh5RUFIekAmluuOVyjzZF319GvAWdnLb3QRck-S5_uTigsR_mDzuLSf9E96ZS07cZjoQzwrNu-3qL-V917Z9wD_TKe2FYYLmDfn8eFoKbcsGiZBfrKE8i3EjjZq0xykuGZFysIPvGhwQd8_XCALMC-TxydXwW6XkTHdnAh3YAveN1F4kMDX7wWOTRqes6vIBfBMoyLxHiJG5PFVlEfBH5odvXCqLs_9FfFJRB6ChaketY5v2pEv_ExGofyYhi5eqKIhFS5qkDLytGWYJl1GWM27UU2ISbLLGzGWtTpZOXbmfAowtSjcxCiGDODw0UD9z0f9e0kytfyohV65EbxCTxOmWSH-sA2sGQw2pAcv2HObgEYdwSG57ez6lng2I0-W67FN2cvTKtjlNAz9Otcwyy3QNiDncwQjtT6bBN1YtScOQzkjpX4OgySV&originToLandingJobPostings=4405966622
+                        - generic [ref=e595]:
+                          - generic [ref=e596]:
+                            - figure [ref=e597]
+                            - generic [ref=e598]:
+                              - generic [ref=e601]:
+                                - paragraph [ref=e604]:
+                                  - generic [ref=e605]: Entry-Level Software Engineer | Remote
+                                - paragraph [ref=e608]: Crossing Hurdles
+                                - paragraph [ref=e610]: United States (Remote)
+                              - generic [ref=e611]:
+                                - paragraph [ref=e614]: $180K/yr - $250K/yr
+                                - generic [ref=e615]:
+                                  - img [ref=e616]
+                                  - paragraph [ref=e620]: Actively reviewing applicants
+                          - generic [ref=e621]:
+                            - paragraph [ref=e622]:
+                              - generic [ref=e623]: Posted 9 hours ago
+                              - text: 9 hours ago
+                            - paragraph [ref=e624]: ·
+                            - paragraph [ref=e625]:
+                              - img [ref=e627]
+                              - text: Easy Apply
+                      - link "Emonics LLC Seattle, WA (On-site) Posted 4 hours ago · Easy Apply" [ref=e630] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=Kcie%2FVatD01%2FQk7MzTpL1A%3D%3D&currentJobId=4415682640&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVHuO5OYLigMOmYzfSw6JwW31-kRrRw0Z_aFZu_gjilXwZ0IbQLf-PCGWKxp0u4mGvS5oVNDVOhP4zLrbaCthF88htDukSD0UGm-hLK-ZRWhqxGutmNuXOVamzjzB2XOFvbb68jgpJzOmwAc0DK7EQIV5Pnh-lo0-XKfTIJxK0rBA2R5Z75gcUVQgXyINBwX30pry325u2iTByD_ri0Dgsjno8RqZ9aqM2fAZCvM7HRT3Rv9_GXdTBgAoRi1uFko-4WWfdvtLUCNZqRdb6Qh4asbXdnDYPSmVY7-KbqyUXNdquM84megADo2X-_aw29gEofLAO02KidudUwSiPkQU7juNzoEkvenNCNwTBwpmXspc2C_gxP709yqUyJjZzI9ibs47V61G4boW9yBoT4d8wTp-q6IV84hsD2C-bQ6-cw9AbfmRikYwhxoP0jaZLGh8-ADkWg&originToLandingJobPostings=4415682640
+                        - generic [ref=e631]:
+                          - generic [ref=e632]:
+                            - figure [ref=e633]
+                            - generic [ref=e637]:
+                              - paragraph [ref=e640]:
+                                - generic [ref=e641]: Software Engineer
+                              - paragraph [ref=e644]: Emonics LLC
+                              - paragraph [ref=e646]: Seattle, WA (On-site)
+                          - generic [ref=e648]:
+                            - paragraph [ref=e649]:
+                              - generic [ref=e650]: Posted 4 hours ago
+                              - text: 4 hours ago
+                            - paragraph [ref=e651]: ·
+                            - paragraph [ref=e652]:
+                              - img [ref=e654]
+                              - text: Easy Apply
+                      - link "Jobright.ai United States (Remote) 4 benefits Posted 4 hours ago · Easy Apply" [ref=e657] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=ZOnckRvK4p1awZGAT6zuww%3D%3D&currentJobId=4415689370&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVA_Bzpy1V-mgwE_Or4GRnZEF5RK6oKqmQ84r9hSB2C802AEOH6UsFlQ1OeDvuRoTzbMLDHwlqbktZ31v1ak414tfTng04rOE7jsylr68u4lL2lOZzem20Lmq5SUTLqFR2Hdll3f0Gwxj324QC-hK62es5TKz1zkvOGcFUuXz9uQ5oAqNuFiPxCTrQLwgWz7G09lamZiG9Ezc0AQ7PpdJ-_C17LLFH30PoqH7-HNvWZn0dx6OAqQ38XdprFxq5TPKXfugwhLQaisoZG3PSRMcvgae1_y6KT_q4tcsbrICecVwcDnRjWp7rs33lacK5vmCU2Ezm26W3_EuBUCjbds9Pb2z-ryX2BB_ZuOeduV1-DrDI2IMMVxeoOJsMmRsgfg-yqJdF7vPl69NG1zHJG0VAQdvSOafs1aMXwcCWIOHJNaQLK_VHXw7vXdZ468G1CS1krc&originToLandingJobPostings=4415689370
+                        - generic [ref=e658]:
+                          - generic [ref=e659]:
+                            - figure [ref=e660]
+                            - generic [ref=e661]:
+                              - generic [ref=e664]:
+                                - paragraph [ref=e667]:
+                                  - generic [ref=e670]:
+                                    - text: Software Engineer
+                                    - img [ref=e672]
+                                - paragraph [ref=e675]: Jobright.ai
+                                - paragraph [ref=e677]: United States (Remote)
+                              - paragraph [ref=e681]: 4 benefits
+                          - generic [ref=e682]:
+                            - paragraph [ref=e683]:
+                              - generic [ref=e684]: Posted 4 hours ago
+                              - text: 4 hours ago
+                            - paragraph [ref=e685]: ·
+                            - paragraph [ref=e686]:
+                              - img [ref=e688]
+                              - text: Easy Apply
+                      - link "Careerscape United States (Remote) $70K/yr - $100K/yr • Medical, Vision, Dental, 401(k), +3 benefits Posted 3 hours ago" [ref=e691] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=VKQxMutHU57Wzq7NDctCTA%3D%3D&currentJobId=4416277151&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVezKmVtHPnhJVnrmIDCxsORZOjTLVgGlnbuDwakx45DrVAmn-z2dgu3QbGhBz0OqXXMccr77DHH4Rp-4Pf8nS5UV0mwX_UKsXvtZgJuqTiPeC-WjgtZKjqIb0bWYzTO1jvXAjS3pxxh3a6Gz9My_bT9rwS2m5DnaCtUDR1nSSPKNAnGkJkBAbbd4CpVGUM0Jw1zZcC6Uo-ccgTlm10lGeZ9QJMCHXmFk-cG7bO9tyuRDkHZVkrfkn8YIYK4N6cjdBynjtSgdWRP7rW19EJMnaBkIzFKPaAxJtbHwInmIXlGXWe3mGtEDRrhKBQmXLkUnmuSHSgfjpwmaza2HEA6NWBspYdm-XlkvFls7r2WJCvzQ8ltyHUTijl49DxsA4IHbCt0owVpxeHeYoOpNfBIV8s-koFo5RdZefvdX19nWfYiPQj8iVCiJ-ApteLHfLu_c9NyVbXixonzejzpC3pz_0bklLf-kDz5c-qEN7K7noEBmMEwOGjcvnqDeFWZF&originToLandingJobPostings=4416277151
+                        - generic [ref=e692]:
+                          - generic [ref=e693]:
+                            - figure [ref=e694]
+                            - generic [ref=e695]:
+                              - generic [ref=e698]:
+                                - paragraph [ref=e701]:
+                                  - generic [ref=e702]: Junior Software Engineer
+                                - paragraph [ref=e705]: Careerscape
+                                - paragraph [ref=e707]: United States (Remote)
+                              - generic [ref=e709]:
+                                - paragraph [ref=e711]: $70K/yr - $100K/yr
+                                - paragraph [ref=e713]: •
+                                - paragraph [ref=e715]: Medical, Vision, Dental, 401(k), +3 benefits
+                          - paragraph [ref=e717]:
+                            - generic [ref=e718]: Posted 3 hours ago
+                            - text: 3 hours ago
+                      - link "Emonics LLC Austin, TX (On-site) Posted 3 hours ago · Easy Apply" [ref=e720] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=MUURBeQkHbBEAlkcdiFh7w%3D%3D&currentJobId=4415691078&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVTr_jz9almErc--5pmXJZET60AAh3X1XKTA-sB-cnXQUXmsR1oYax1mfT_n4-1tytwH658ERKfx99s7CDJ0P4vepNS2chyuCnTVKyS2k4gq0gE2KBi3jXLrEMdXyLZyzZo6NfoiONS2AuNJIavEiyvH-oTFpZwpKivPE8bppWeqIX0uDxAzkzWRs7eFkyjxSdNyjndcXor5XJrqyS-4ZdVHponE22AvTAvEfE2vWRkB6nU6Et4_Dy2Hr_aSqpj7rkPOZzkZj3ZcI275W-znIiqLCSy39IatlX5Ne_MKll_T78f-HmEybs0mZS1jy5Kzn6lzRU8b7FdiNWAaq94YNyLX_kpxMGF6DQ7QLyggfdc_IFCFj2FsjpYxoV_MredKsDiikK5TB2aGZBgZGFW07nynFO2EIDhm2FanzHNBhLesppLMomISHREj_xlSkmsI0kzc&originToLandingJobPostings=4415691078
+                        - generic [ref=e721]:
+                          - generic [ref=e722]:
+                            - figure [ref=e723]
+                            - generic [ref=e727]:
+                              - paragraph [ref=e730]:
+                                - generic [ref=e731]: Entry Level Software Engineer
+                              - paragraph [ref=e734]: Emonics LLC
+                              - paragraph [ref=e736]: Austin, TX (On-site)
+                          - generic [ref=e738]:
+                            - paragraph [ref=e739]:
+                              - generic [ref=e740]: Posted 3 hours ago
+                              - text: 3 hours ago
+                            - paragraph [ref=e741]: ·
+                            - paragraph [ref=e742]:
+                              - img [ref=e744]
+                              - text: Easy Apply
+                      - link "Helic & Co. United States (Remote) 7 benefits Posted 5 hours ago · Easy Apply" [ref=e747] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=O50K%2B89g0ly2e9RBCp8gwg%3D%3D&currentJobId=4416248581&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4416248581
+                        - generic [ref=e748]:
+                          - generic [ref=e749]:
+                            - figure [ref=e750]
+                            - generic [ref=e751]:
+                              - generic [ref=e754]:
+                                - paragraph [ref=e757]:
+                                  - generic [ref=e758]: Junior Software Engineer
+                                - paragraph [ref=e761]: Helic & Co.
+                                - paragraph [ref=e763]: United States (Remote)
+                              - paragraph [ref=e767]: 7 benefits
+                          - generic [ref=e768]:
+                            - paragraph [ref=e769]:
+                              - generic [ref=e770]: Posted 5 hours ago
+                              - text: 5 hours ago
+                            - paragraph [ref=e771]: ·
+                            - paragraph [ref=e772]:
+                              - img [ref=e774]
+                              - text: Easy Apply
+                      - link "Haystack San Diego Metropolitan Area (Hybrid) Posted 8 hours ago" [ref=e777] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=5sBogv%2ByK9yOFFuijbpdBQ%3D%3D&currentJobId=4415647575&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4415647575
+                        - generic [ref=e778]:
+                          - generic [ref=e779]:
+                            - figure [ref=e780]
+                            - generic [ref=e784]:
+                              - paragraph [ref=e787]:
+                                - generic [ref=e788]: Software Engineer
+                              - paragraph [ref=e791]: Haystack
+                              - paragraph [ref=e793]: San Diego Metropolitan Area (Hybrid)
+                          - paragraph [ref=e796]:
+                            - generic [ref=e797]: Posted 8 hours ago
+                            - text: 8 hours ago
+                      - link "Honeywell United States (Remote) 401(k) benefit 9 company alumni work here Posted 1 day ago" [ref=e799] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=6Dnif5ngK44VtOjEnlqqTg%3D%3D&currentJobId=4293209049&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4293209049
+                        - generic [ref=e800]:
+                          - generic [ref=e801]:
+                            - figure [ref=e802]
+                            - generic [ref=e803]:
+                              - generic [ref=e806]:
+                                - paragraph [ref=e809]:
+                                  - generic [ref=e812]:
+                                    - text: Embedded Engineer - Recent Grad/Full Time
+                                    - img [ref=e814]
+                                - paragraph [ref=e817]: Honeywell
+                                - paragraph [ref=e819]: United States (Remote)
+                              - generic [ref=e820]:
+                                - paragraph [ref=e823]: 401(k) benefit
+                                - generic [ref=e824]:
+                                  - figure [ref=e825]
+                                  - paragraph [ref=e827]: 9 company alumni work here
+                          - paragraph [ref=e829]:
+                            - generic [ref=e830]: Posted 1 day ago
+                            - text: 1 day ago
+                      - link "TalentAlly Greater Seattle Area (Remote) Posted 2 hours ago" [ref=e832] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=z%2FoMbOLKVTauEidk2Jay4A%3D%3D&currentJobId=4416274948&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVUmTGPmQyyIiZ5YGblPhv1XZCrl7SPATCNeelNBE-AvdCPKDbravWSLR52cu1VDFDRiHNbeStugva_xhpM0dMurBBRTN47kzi5RtFWmOCQIN5gvpg3ExZs_6t7xMZn9v5gglFx-t7302k4BlH3z3sZ78SwBiGQADWo_zHXqQNZjbYFWZbHXn4I75JZaOLFoOS_l6RGg7ZX1tORi8eP9ZD-2LUkv-_vw_aulb0j-OoqR_tWFMpJ3Cgcm16wx6ojLE6m9-bjRlltetUWxu7PbT3ddXFaecNNDQpsMxf6kK2OwYjDaUn1MULZ8Fi3AB8g55SFOiJ7Gfq6kJ5yuFkNjJizzPkmtumTEIIB7TmtPJKd7p8VzhSGkZxBFum64Dnw0PafOPxJlMMF-h0Ivw_Wk0lXbo01T5Px6P3I814BfxvJjcw1eRZ_3mGzumfKGCDAqALXQ&originToLandingJobPostings=4416274948
+                        - generic [ref=e833]:
+                          - generic [ref=e834]:
+                            - figure [ref=e835]
+                            - generic [ref=e839]:
+                              - paragraph [ref=e842]:
+                                - generic [ref=e843]: Software Engineer
+                              - paragraph [ref=e846]: TalentAlly
+                              - paragraph [ref=e848]: Greater Seattle Area (Remote)
+                          - paragraph [ref=e851]:
+                            - generic [ref=e852]: Posted 2 hours ago
+                            - text: 2 hours ago
+                      - link "Netflix Los Angeles, CA (On-site) 401(k) benefit 2 company alumni work here Posted 10 hours ago" [ref=e854] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=0yfBYB76KSrZUZ71tXE8KQ%3D%3D&currentJobId=4356952253&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=CwEAAAGePNGPVXXXk60Lp8biQOakksxLEIIG3NXTtzHlxMDleKk05pdcJefq5Z7mpsfNJ9_te6TKzU6VC6DYiIROA7BogeMaLQnocbP-O4yaWGeAqvh-9sjR7eljP6t_enOJKsGinCMGNOMSB0Q5b5ZRMtSzVD3LfudzrXZYz5XOReWaeqQN79-rl3J8JTc27RHSdcMLhDTW_XZbWPrsBX6O0t--AJhlcd0iy06q7woXiaTlzBOPgTYPcjS1JQkoY4GoTIVm5jSQuosYAkFN9JAdUp9fFa_CS3C0Qx0hSJ4gxpZY_DCfiGtMC2fibjhaN8mBj-mp7_62dKPgPxXTX3FQ6TdXN_No7C_aZ89BjKtsRvR8H5UnMlxw0SSzjC4e2Ont-O7jGU0u8O7JCRZqsiVkQ6fxJE02QyGw7_an7Yi7jopaU0Rnp6MXhrIsmqKhBsmH1oTziYIONEe6OsjKOlLGVd6U0A4aFzWbAbQq5eNUbgkYH7ETzs7mcjH15BpZ5DMZSLJ2&originToLandingJobPostings=4356952253
+                        - generic [ref=e855]:
+                          - generic [ref=e856]:
+                            - figure [ref=e857]
+                            - generic [ref=e858]:
+                              - generic [ref=e861]:
+                                - paragraph [ref=e864]:
+                                  - generic [ref=e867]:
+                                    - text: Solutions Software Engineer
+                                    - img [ref=e869]
+                                - paragraph [ref=e872]: Netflix
+                                - paragraph [ref=e874]: Los Angeles, CA (On-site)
+                              - generic [ref=e875]:
+                                - paragraph [ref=e878]: 401(k) benefit
+                                - generic [ref=e879]:
+                                  - figure [ref=e880]
+                                  - paragraph [ref=e882]: 2 company alumni work here
+                          - paragraph [ref=e884]:
+                            - generic [ref=e885]: Posted 10 hours ago
+                            - text: 10 hours ago
+                      - link "Hadrian Los Angeles, CA (On-site) 401(k) benefit Posted 2 days ago" [ref=e887] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=qk4lqn54DjcwV2r0cwcmJA%3D%3D&currentJobId=4412063840&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4412063840
+                        - generic [ref=e888]:
+                          - generic [ref=e889]:
+                            - figure [ref=e890]
+                            - generic [ref=e891]:
+                              - generic [ref=e894]:
+                                - paragraph [ref=e897]:
+                                  - generic [ref=e900]:
+                                    - text: Software Engineer Intern
+                                    - img [ref=e902]
+                                - paragraph [ref=e905]: Hadrian
+                                - paragraph [ref=e907]: Los Angeles, CA (On-site)
+                              - paragraph [ref=e911]: 401(k) benefit
+                          - paragraph [ref=e913]:
+                            - generic [ref=e914]: Posted 2 days ago
+                            - text: 2 days ago
+                      - link "Sundayy United States (Remote) Vision benefit Posted 27 minutes ago" [ref=e916] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&trackingId=S8MqeacrxX5tjiIwPU9BJw%3D%3D&currentJobId=4416094898&refId=oDDukqV5M39Xej6O9VD3Tw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4416094898
+                        - generic [ref=e917]:
+                          - generic [ref=e918]:
+                            - figure [ref=e919]
+                            - generic [ref=e920]:
+                              - generic [ref=e923]:
+                                - paragraph [ref=e926]:
+                                  - generic [ref=e927]: Backend Software Engineer (Java, Python)
+                                - paragraph [ref=e930]: Sundayy
+                                - paragraph [ref=e932]: United States (Remote)
+                              - paragraph [ref=e936]: Vision benefit
+                          - paragraph [ref=e938]:
+                            - generic [ref=e939]: Posted 27 minutes ago
+                            - text: 27 minutes ago
+                    - link "See more jobs like this" [ref=e940] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4402754670&currentJobId=4402754670
+                      - generic [ref=e941]:
+                        - img [ref=e942]
+                        - generic [ref=e944]: See more jobs like this
+            - complementary "Aside" [ref=e90]:
+              - generic [ref=e92]:
+                - generic [ref=e96]:
+                  - generic [ref=e97]:
+                    - paragraph [ref=e98]: Job search smarter with Premium
+                    - generic [ref=e99]:
+                      - img [ref=e945]
+                      - paragraph [ref=e102]: See jobs where you’d be a top applicant
+                    - generic [ref=e103]:
+                      - img [ref=e947]
+                      - paragraph [ref=e106]: Message hiring managers with InMail
+                    - generic [ref=e107]:
+                      - img [ref=e949]
+                      - paragraph [ref=e110]: Get personalized cover letter and resume tips
+                    - generic [ref=e111]:
+                      - img [ref=e951]
+                      - paragraph [ref=e114]: Plus! Get insider access to live talks with industry leaders.
+                    - generic [ref=e115]:
+                      - figure [ref=e116]
+                      - figure [ref=e117]
+                      - figure [ref=e118]
+                      - paragraph [ref=e119]: Kevin and millions of other members use Premium
+                    - link "Try Premium for $0" [ref=e120] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajob_right_rail_upsell%3AJob+Seeker%3AIn-Product&utype=job&referenceId=l0YffhhbSSyQR0wkvsoLhA%3D%3D&isSS=false&upsellSlotId=JOB_RIGHT_RAIL
+                      - generic [ref=e122]: Try Premium for $0
+                    - paragraph [ref=e123]: 1-month free trial. Cancel with ease. We’ll remind you 7 days before your trial ends.
+                  - button "Dismiss" [ref=e124] [cursor=pointer]:
+                    - img [ref=e953]
+                - generic [ref=e127]:
+                  - paragraph [ref=e128]: Can’t find top talent?
+                  - link "Post a job" [ref=e129] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/talent/job-posting-redirect/?trk=flagship3_job_detail
+                    - generic [ref=e131]: Post a job
+            - generic "Footer" [ref=e132]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - navigation [ref=e138]:
+                    - link "About" [ref=e139] [cursor=pointer]:
+                      - /url: https://about.linkedin.com/
+                      - paragraph [ref=e140]: About
+                    - link "Accessibility" [ref=e141] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/accessibility/
+                      - paragraph [ref=e142]: Accessibility
+                    - link "Talent Solutions" [ref=e143] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                      - paragraph [ref=e144]: Talent Solutions
+                    - link "Community Guidelines" [ref=e145] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/legal/professional-community-policies/
+                      - paragraph [ref=e146]: Community Guidelines
+                    - link "Careers" [ref=e147] [cursor=pointer]:
+                      - /url: https://careers.linkedin.com/
+                      - paragraph [ref=e148]: Careers
+                    - link "Marketing Solutions" [ref=e149] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/advertise?trk=n_nav_lms_f&src=li-footer
+                      - paragraph [ref=e150]: Marketing Solutions
+                    - button "Privacy & Terms" [ref=e151] [cursor=pointer]:
+                      - generic [ref=e152]:
+                        - paragraph [ref=e153]: Privacy & Terms
+                        - img [ref=e955]
+                    - link "Ad Choices" [ref=e155] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+                      - paragraph [ref=e156]: Ad Choices
+                    - link "Advertising" [ref=e157] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+                      - paragraph [ref=e158]: Advertising
+                    - link "Sales Solutions" [ref=e159] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                      - paragraph [ref=e160]: Sales Solutions
+                    - link "Mobile" [ref=e161] [cursor=pointer]:
+                      - /url: https://mobile.linkedin.com/
+                      - paragraph [ref=e162]: Mobile
+                    - link "Small Business" [ref=e163] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/grow?src=li-footer
+                      - paragraph [ref=e164]: Small Business
+                    - link "Safety Center" [ref=e165] [cursor=pointer]:
+                      - /url: https://safety.linkedin.com/
+                      - paragraph [ref=e166]: Safety Center
+                  - paragraph [ref=e168]: LinkedIn Corporation © 2026
+                - generic [ref=e169]:
+                  - list [ref=e170]:
+                    - listitem [ref=e171]:
+                      - generic [ref=e172]:
+                        - img [ref=e957]
+                        - generic [ref=e174]:
+                          - link "Questions?" [ref=e175] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/
+                            - paragraph [ref=e176]: Questions?
+                          - paragraph [ref=e177]: Visit our Help Center.
+                    - listitem [ref=e178]:
+                      - generic [ref=e179]:
+                        - img [ref=e959]
+                        - generic [ref=e181]:
+                          - link "Manage your account and privacy" [ref=e182] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/mypreferences/d/
+                            - paragraph [ref=e183]: Manage your account and privacy
+                          - paragraph [ref=e184]: Go to your Settings.
+                    - listitem [ref=e185]:
+                      - generic [ref=e186]:
+                        - img [ref=e961]
+                        - generic [ref=e188]:
+                          - link "Recommendation transparency" [ref=e189] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+                            - paragraph [ref=e190]: Recommendation transparency
+                          - paragraph [ref=e191]: Learn more about Recommended Content.
+                  - generic [ref=e193]:
+                    - paragraph [ref=e195]: Select language
+                    - generic [ref=e196]:
+                      - combobox "Select language" [ref=e197] [cursor=pointer]:
+                        - option "العربية (Arabic)"
+                        - option "বাংলা (Bangla)"
+                        - option "Čeština (Czech)"
+                        - option "Dansk (Danish)"
+                        - option "Deutsch (German)"
+                        - option "Ελληνικά (Greek)"
+                        - option "English (English)" [selected]
+                        - option "Español (Spanish)"
+                        - option "فارسی (Persian)"
+                        - option "Suomi (Finnish)"
+                        - option "Français (French)"
+                        - option "हिंदी (Hindi)"
+                        - option "Magyar (Hungarian)"
+                        - option "Bahasa Indonesia (Indonesian)"
+                        - option "Italiano (Italian)"
+                        - option "עברית (Hebrew)"
+                        - option "日本語 (Japanese)"
+                        - option "한국어 (Korean)"
+                        - option "मराठी (Marathi)"
+                        - option "Bahasa Malaysia (Malay)"
+                        - option "Nederlands (Dutch)"
+                        - option "Norsk (Norwegian)"
+                        - option "ਪੰਜਾਬੀ (Punjabi)"
+                        - option "Polski (Polish)"
+                        - option "Português (Portuguese)"
+                        - option "Română (Romanian)"
+                        - option "Русский (Russian)"
+                        - option "Svenska (Swedish)"
+                        - option "తెలుగు (Telugu)"
+                        - option "ภาษาไทย (Thai)"
+                        - option "Tagalog (Tagalog)"
+                        - option "Türkçe (Turkish)"
+                        - option "Українська (Ukrainian)"
+                        - option "Tiếng Việt (Vietnamese)"
+                        - option "简体中文 (Chinese (Simplified))"
+                        - option "正體中文 (Chinese (Traditional))"
+                      - img
+  - generic [active]:
+    - generic:
+      - dialog "Apply to Finpilot" [ref=e1019]:
+        - generic [ref=e1020]: Dialog content start.
+        - button "Dismiss" [ref=e1021] [cursor=pointer]:
+          - img [ref=e1022]
+        - heading "Apply to Finpilot" [level=2] [ref=e1026]
+        - region "Your job application progress is at 25 percent." [ref=e1075]:
+          - generic [ref=e1029]:
+            - progressbar [ref=e1032]: "Current value: 25"
+            - note "Your job application progress is at 25 percent." [ref=e1076]: 25%
+          - generic [ref=e1035]:
+            - generic [ref=e1077]:
+              - heading "Resume" [level=3] [ref=e1078]
+              - generic [ref=e1079]:
+                - generic [ref=e1080]: Be sure to include an updated resume *
+                - generic [ref=e1081]:
+                  - generic "Selected" [ref=e1082] [cursor=pointer]:
+                    - text: PDF
+                    - paragraph [ref=e1083]:
+                      - heading "resume.pdf" [level=3] [ref=e1118]
+                      - paragraph [ref=e1085]: 52 KB · Uploaded on 5/18/2026
+                    - generic [ref=e1136]:
+                      - button "Download resume resume.pdf" [ref=e1137]:
+                        - img [ref=e1138]
+                      - radio "Deselect resume resume.pdf" [checked]
+                      - generic [ref=e1143]: Deselect resume resume.pdf
+                  - generic "Select this resume" [ref=e1093] [cursor=pointer]:
+                    - text: DOC
+                    - paragraph [ref=e1094]:
+                      - heading "IGOR JANOTTI_Resume-most_uptodate.docx" [level=3] [ref=e1133]
+                      - paragraph [ref=e1096]: 25 KB · Last used on 9/15/2024
+                    - generic [ref=e1097]:
+                      - button "Download resume IGOR JANOTTI_Resume-most_uptodate.docx" [ref=e1134]:
+                        - img [ref=e1099]
+                      - radio "Select resume IGOR JANOTTI_Resume-most_uptodate.docx"
+                      - generic [ref=e1103]: Select resume IGOR JANOTTI_Resume-most_uptodate.docx
+                - generic [ref=e1104]:
+                  - generic [ref=e1105]:
+                    - button "Upload resume button. Only, DOC, DOCX, PDF formats are supported. Max file size is (2 MB)." [ref=e1107] [cursor=pointer]: Upload resume
+                    - paragraph [ref=e1108]: DOC, DOCX, PDF (2 MB)
+                  - button "Show 3 more resumes" [ref=e1135] [cursor=pointer]:
+                    - img [ref=e1111]
+                    - generic [ref=e1113]: Show 3 more resumes
+            - generic [ref=e1067]:
+              - paragraph [ref=e1068]: Submitting this application won’t change your LinkedIn profile.
+              - paragraph [ref=e1069]:
+                - text: Application powered by LinkedIn.
+                - link "Visit help center to know more" [ref=e1070] [cursor=pointer]:
+                  - /url: /help/linkedin/answer/71792?lang=en_US
+                  - text: Help Center
+            - generic [ref=e1071]:
+              - button "Back to previous step" [ref=e1114] [cursor=pointer]:
+                - generic [ref=e1115]: Back
+              - button "Continue to next step" [ref=e1072] [cursor=pointer]:
+                - generic [ref=e1073]: Next
+        - generic [ref=e1074]: Dialog content end.
+      - generic:
+        - generic:
+          - complementary:
+            - generic [ref=e993]:
+              - generic [ref=e995] [cursor=pointer]:
+                - generic [ref=e996]:
+                  - img "Igor Janotti" [ref=e997]
+                  - generic [ref=e999]: Status is online
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e1000]:
+                  - generic [ref=e1001]:
+                    - generic [ref=e1002]: Messaging
+                    - generic [ref=e1003]: You are on the messaging overlay. Press enter to open the list of conversations.
+              - generic [ref=e1004]:
+                - button "Open messenger dropdown menu" [ref=e1006] [cursor=pointer]:
+                  - img "Open messenger dropdown menu" [ref=e1007]
+                - button "Compose message" [ref=e1010] [cursor=pointer]:
+                  - img [ref=e1011]
+                  - generic [ref=e1013]: Compose message
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e1014] [cursor=pointer]:
+                  - img [ref=e1015]
+                  - generic [ref=e1017]: You are on the messaging overlay. Press enter to open the list of conversations.
+          - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe [ref=e422]:
+    - generic [active] [ref=f1e12]:
+      - generic:
+        - region "Toast message":
+          - heading "0 notifications total" [level=2] [ref=f1e14]
+          - alert
+      - generic [ref=f1e15]:
+        - generic [ref=f1e17]:
+          - button [ref=f1e321] [cursor=pointer]:
+            - generic [ref=f1e19]: Skip to search
+          - button [ref=f1e322] [cursor=pointer]:
+            - generic [ref=f1e21]: Skip to main content
+          - button [ref=f1e323] [cursor=pointer]:
+            - generic [ref=f1e23]: Keyboard shortcuts
+          - button [ref=f1e324] [cursor=pointer]:
+            - img [ref=f1e25]
+            - generic [ref=f1e27]: Close jump menu
+        - banner [ref=f1e325]:
+          - generic [ref=f1e29]:
+            - link [ref=f1e326] [cursor=pointer]:
+              - /url: https://www.linkedin.com/feed/?nis=true
+              - img [ref=f1e327]:
+                - img [ref=f1e34]
+            - generic [ref=f1e38]:
+              - combobox [ref=f1e328]
+              - generic:
+                - img
+            - navigation [ref=f1e329]:
+              - list [ref=f1e41]:
+                - listitem [ref=f1e42]:
+                  - link [ref=f1e330] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/feed/
+                    - generic [ref=f1e44]:
+                      - generic [ref=f1e47]: new feed updates notifications
+                      - img [ref=f1e132]
+                    - generic [ref=f1e331]: Home
+                - listitem [ref=f1e54]:
+                  - link [ref=f1e332] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork/?
+                    - img [ref=f1e135]
+                    - generic [ref=f1e333]: My Network
+                - listitem [ref=f1e62]:
+                  - link [ref=f1e334] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/?
+                    - img [ref=f1e138]
+                    - generic [ref=f1e335]: Jobs
+                - listitem [ref=f1e70]:
+                  - link [ref=f1e336] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/?
+                    - img [ref=f1e141]
+                    - generic [ref=f1e337]: Messaging
+                - listitem [ref=f1e78]:
+                  - link [ref=f1e338] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/?
+                    - generic [ref=f1e80]:
+                      - generic [ref=f1e81]:
+                        - generic [ref=f1e82]: "3"
+                        - generic [ref=f1e83]: 3 new notifications
+                      - img [ref=f1e144]
+                    - generic [ref=f1e339]: Notifications
+                - listitem [ref=f1e90]:
+                  - button [ref=f1e340] [cursor=pointer]:
+                    - img [ref=f1e341]
+                    - generic [ref=f1e94]:
+                      - text: Me
+                      - img [ref=f1e95]
+                - listitem [ref=f1e97]:
+                  - button [ref=f1e342] [cursor=pointer]:
+                    - img [ref=f1e103]
+                    - generic [ref=f1e343]:
+                      - text: For Business
+                      - img [ref=f1e106]
+                - listitem [ref=f1e108]:
+                  - link [ref=f1e344] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=f1e111]:
+                      - img [ref=f1e112]
+                      - generic [ref=f1e114]: Try Premium for $0
+        - generic [ref=f1e115]:
+          - generic [ref=f1e148]:
+            - main [ref=f1e149]:
+              - generic [ref=f1e152]:
+                - generic [ref=f1e156]:
+                  - generic [ref=f1e157]:
+                    - generic [ref=f1e158]:
+                      - link [ref=f1e345] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/finpilot-ai/life
+                        - img [ref=f1e346]
+                      - link [ref=f1e347] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/finpilot-ai/life
+                        - text: Finpilot
+                    - generic [ref=f1e165]:
+                      - button [ref=f1e348] [cursor=pointer]:
+                        - img [ref=f1e169]
+                        - generic [ref=f1e171]: Share
+                      - button [ref=f1e349] [cursor=pointer]:
+                        - img [ref=f1e174]
+                        - generic [ref=f1e176]: Show more options
+                  - heading [level=1] [ref=f1e350]: Software Engineer
+                  - generic [ref=f1e182]:
+                    - generic [ref=f1e351]: Seattle, WA
+                    - generic [ref=f1e352]: ·
+                    - generic [ref=f1e354]: 1 month ago
+                    - generic [ref=f1e355]: ·
+                    - generic [ref=f1e356]: Over 100 applicants
+                    - paragraph [ref=f1e357]:
+                      - generic [ref=f1e358]: Promoted by hirer
+                      - generic [ref=f1e359]: ·
+                      - strong [ref=f1e361]: Actively reviewing applicants
+                  - generic [ref=f1e194]:
+                    - button [ref=f1e362] [cursor=pointer]:
+                      - strong [ref=f1e365]:
+                        - img [ref=f1e367]
+                        - text: On-site
+                    - button [ref=f1e369] [cursor=pointer]:
+                      - strong [ref=f1e372]:
+                        - img [ref=f1e374]
+                        - text: Full-time
+                  - generic [ref=f1e210]:
+                    - button [ref=f1e376] [cursor=pointer]:
+                      - img [ref=f1e214]
+                      - generic [ref=f1e216]: Easy Apply
+                    - button [ref=f1e377] [cursor=pointer]:
+                      - generic [ref=f1e378]: Save
+                      - generic [ref=f1e379]: Save Software Engineer at Finpilot
+                - generic [ref=f1e380]:
+                  - heading [level=2] [ref=f1e381]: How your profile and resume fit this job
+                  - paragraph [ref=f1e382]:
+                    - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                    - link [ref=f1e383] [cursor=pointer]:
+                      - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=O%2Fbzfl24TtGp9eV9LnKWrQ%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                      - text: Try Premium for $0
+                  - list [ref=f1e388]:
+                    - listitem [ref=f1e389]:
+                      - button [ref=f1e390] [cursor=pointer]:
+                        - img [ref=f1e391]
+                        - generic [ref=f1e393]: Show match details
+                    - listitem [ref=f1e394]:
+                      - button [ref=f1e395] [cursor=pointer]:
+                        - img [ref=f1e396]
+                        - generic [ref=f1e398]: Tailor my resume
+                    - listitem [ref=f1e399]:
+                      - button [ref=f1e400] [cursor=pointer]:
+                        - img [ref=f1e401]
+                        - generic [ref=f1e403]: Help me stand out
+                - generic [ref=f1e220]:
+                  - article [ref=f1e221]:
+                    - generic [ref=f1e223]:
+                      - heading [level=2] [ref=f1e404]: About the job
+                      - paragraph [ref=f1e226]:
+                        - paragraph [ref=f1e228]: We've built an AI platform for finance and investment professionals that integrates with critical applications to create a unified intelligence layer. Our platform serves as the central nervous system for financial organizations, connecting disparate systems and workflows through a sophisticated AI layer.
+                        - paragraph [ref=f1e230]
+                        - paragraph [ref=f1e232]: Our platform empowers investment management professionals to streamline complex workflows through AI agents and intelligent automation, enabling better decision making and operational efficiency. We've solved two of the most complex problems applying AI to financial organizations. First is precision and accuracy which are non-negotiable in this industry. Second is building an AI system that deeply understands the entire organization, their data and workflows—both essential for building the modern investment office with AI.
+                        - paragraph [ref=f1e234]
+                        - paragraph [ref=f1e236]: We’re a seed-stage company funded by Madrona Venture Group. We work with some of the world's largest asset managers who manage trillions of dollars. We are a team with deep expertise in finance and technology and are growing fast. Our team brings decades of financial industry experience and has previously built fintech companies acquired by Nasdaq and ADP.
+                        - paragraph [ref=f1e238]
+                        - text: As a Software Engineer You'll
+                        - list [ref=f1e240]:
+                          - listitem [ref=f1e241]: Drive core product development across our full stack (Python, React/TypeScript, AWS, PostgreSQL, MongoDB)
+                          - listitem [ref=f1e242]: Build systems where financial accuracy is non-negotiable
+                          - listitem [ref=f1e243]: Improve retrieval and context systems to efficiently process financial information at enterprise scale
+                          - listitem [ref=f1e244]: Design agent architectures to coordinate complex financial tasks with high reliability
+                          - listitem [ref=f1e245]: Develop verification and auditability systems for AI outputs
+                          - listitem [ref=f1e246]: Build the central integration layer that connects with critical financial applications across the enterprise
+                        - text: What we're looking for
+                        - list [ref=f1e248]:
+                          - listitem [ref=f1e249]: Strong programming skills across the full stack
+                          - listitem [ref=f1e250]: Proven track record building impactful projects or production code
+                          - listitem [ref=f1e251]: "Experience with our tech stack: Python, React/TypeScript, AWS, PostgreSQL, MongoDB"
+                        - text: What we offer
+                        - list [ref=f1e253]:
+                          - listitem [ref=f1e254]: Competitive salary with fully covered health benefits (including dental and vision)
+                          - listitem [ref=f1e255]: Above-market equity
+                          - listitem [ref=f1e256]: Opportunity to shape AI products for the asset management industry
+                        - paragraph [ref=f1e258]
+                        - paragraph [ref=f1e260]: You'll be joining our small and talent dense team where your contributions will directly impact the future of our company. This is a chance to solve unique technical challenges at the intersection of AI and finance—building systems that serve as the operational backbone for large financial enterprises with their complex, interconnected infrastructures. You'll tackle problems where complete accuracy is essential and help define the next generation of financial systems powered by AI.
+                  - button [ref=f1e405] [cursor=pointer]:
+                    - img [ref=f1e263]
+                    - generic [ref=f1e265]: See more
+                - generic [ref=f1e267]:
+                  - generic [ref=f1e268]:
+                    - heading [level=2] [ref=f1e406]: Set alert for similar jobs
+                    - generic [ref=f1e271]: Software Engineer, Seattle, Washington, United States
+                  - generic [ref=f1e273] [cursor=pointer]:
+                    - generic [ref=f1e274]: "Off"
+                    - generic [ref=f1e275]: Set alert
+                    - switch
+                - generic [ref=f1e412]:
+                  - heading [level=3] [ref=f1e413]: Job search faster with Premium
+                  - paragraph [ref=f1e414]: Access company insights like strategic priorities, headcount trends, and more
+                  - generic [ref=f1e415]:
+                    - list [ref=f1e417]:
+                      - listitem [ref=f1e418]
+                      - listitem [ref=f1e420]
+                      - listitem [ref=f1e422]
+                    - paragraph [ref=f1e424]: Shannon and millions of other members use Premium
+                  - link [ref=f1e425] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_match_upsell%3AJob+Seeker%3AIn-Product&utype=job&referenceId=dqw2idQVQ4GBPTSX0L6ceg%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_MATCH&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4402754670%2F
+                    - text: Try Premium for $0
+                  - paragraph [ref=f1e426]: 1-month free trial. Cancel with ease. We’ll remind you 7 days before your trial ends.
+                - generic [ref=f1e428]:
+                  - generic [ref=f1e429]:
+                    - heading [level=2] [ref=f1e430]: About the company
+                    - generic [ref=f1e431]:
+                      - generic [ref=f1e432]:
+                        - link [ref=f1e434] [cursor=pointer]:
+                          - /url: /company/finpilot-ai/life/
+                          - img [ref=f1e435]
+                        - generic [ref=f1e436]:
+                          - link [ref=f1e438] [cursor=pointer]:
+                            - /url: /company/finpilot-ai/life/
+                            - text: Finpilot
+                          - generic [ref=f1e439]: 2,678 followers
+                      - button [ref=f1e440] [cursor=pointer]:
+                        - img [ref=f1e441]
+                        - generic [ref=f1e443]: Follow
+                    - generic [ref=f1e444]:
+                      - text: Technology, Information and Internet
+                      - generic [ref=f1e445]: • 2-10 employees
+                      - generic [ref=f1e446]: • 10 on LinkedIn
+                    - paragraph [ref=f1e447]:
+                      - generic [ref=f1e448]: Finpilot is building an AI copilot for finance professionals to save hours everyday and fly through their workday
+                  - link [ref=f1e450] [cursor=pointer]:
+                    - /url: /company/finpilot-ai/life/
+                    - text: Show more
+                - heading [level=2] [ref=f1e452]: More jobs
+                - list [ref=f1e454]:
+                  - listitem [ref=f1e455]:
+                    - link [ref=f1e457] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4405966622&referenceJobId=4402754670&originToLandingJobPostings=4405966622&trackingId=Ws3neRMi4MON4eZXyQ0Dqw%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=CwEAAAGePNIFqawGDnjFWk6iTXqasmUv_BbpzRLlu369Yb6gk4dj4_RUhP9JAr_qaHU_auktXvE7ATB5yrw2zS6QeuVGsgARBG3oFttUVU2dBJjyOjPC2OHF3qea1txB_94l_57wEC9_BjPvW_0xplbC5GV1YIF7joeJIeAKl2L4a6vY6vi9YwjvX3pkzN7hejfrgikLm7etb3IlLYShfapx_JBdJwXJNHsgKWZzEvvDnFuvfYZIZ51P0My68Zmr42SBJgI43266-Oc5PxMxKFmMWtADJOcXJZfVGIL0XyweAzPBZaQE5ubTCy-I9KhS5Hrk6atceOS9_k4_VlcpqZK7wk_5PTU-dBHbgp2LveOkFIOWTaginyaaBSqizfG-NAR9wfByYm8zm_BoO7yF7lJvAjARgmZBZz69eWAMoHyBqM2klMcG15YRa_xFlixkrulSMVv_JajnaqQ6M8SvZxpIEIMK0XgM2tdyFM5Z8ONq_R4WJPRHcUs_1K4VkpMNA73at2kYpu0
+                      - generic [ref=f1e459]:
+                        - img [ref=f1e464]
+                        - generic [ref=f1e465]:
+                          - generic [ref=f1e466]:
+                            - strong [ref=f1e469]: Entry-Level Software Engineer | Remote
+                            - generic [ref=f1e471]: Crossing Hurdles
+                            - generic [ref=f1e473]: United States (Remote)
+                            - generic [ref=f1e474]:
+                              - generic [ref=f1e475]: $180K/yr - $250K/yr
+                              - list [ref=f1e476]:
+                                - listitem [ref=f1e477]:
+                                  - img [ref=f1e480]
+                                  - generic [ref=f1e482]: Actively reviewing applicants
+                          - list [ref=f1e484]:
+                            - listitem [ref=f1e485]:
+                              - time [ref=f1e486]: 9 hours ago
+                            - listitem [ref=f1e487]:
+                              - img [ref=f1e488]:
+                                - img [ref=f1e489]
+                              - generic [ref=f1e491]: Easy Apply
+                  - listitem [ref=f1e492]:
+                    - link [ref=f1e494] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4415682640&referenceJobId=4402754670&originToLandingJobPostings=4415682640&trackingId=NhMhDcySZNYzEh6dXfVR9g%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=CwEAAAGePNIFqnlRASYOl7GtKu8TIyaEzJpMkNHQ6CvtHjouU-FVIjQsurMhUj4f4vtDo1s_G12CJ5Jk8-v5p_eD390TnIuHDWq3_iB5fmztarOdRVeaxgBuFkBJ4RVIEiITvjDfaCyOwNgeWfaHojCi4dnS8DssHfkFGB3sCfvckKLTPlk6Dgvb3FEWEBQx7d82XqfCtWtqDV5K_hf-DvA3Av5KhXcRKXovv_ECsCVv_L2GxvGbi_7cLnYtOFUqEpu2GRz6LYgEV19QlyFVy7rOs5xM6Adakaph1lHSvQlYkqIndVkRanIrWRs0SPmh0jcQAJZPRkazV7dtTPnubL_PPOXrunZDMJPY9UtkqhMzEfegfKfNU7EOjdlz7aoTw2QGOzJDw_kvEj2MLLYKk3_o64G94lGvVsTGe0c-PSTSqu2UrO3V3MDFmAS7ilnb1027VzcM4UyjJwt9nsuaPEQD8eCDmYimpAsT0A69IZSTSngV-9xDtmLClWOXVVl3wnBgnAvi
+                      - generic [ref=f1e496]:
+                        - img [ref=f1e501]
+                        - generic [ref=f1e502]:
+                          - generic [ref=f1e503]:
+                            - strong [ref=f1e506]: Software Engineer
+                            - generic [ref=f1e508]: Emonics LLC
+                            - generic [ref=f1e510]: Seattle, WA (On-site)
+                          - list [ref=f1e512]:
+                            - listitem [ref=f1e513]:
+                              - time [ref=f1e514]: 4 hours ago
+                            - listitem [ref=f1e515]:
+                              - img [ref=f1e516]:
+                                - img [ref=f1e517]
+                              - generic [ref=f1e519]: Easy Apply
+                  - listitem [ref=f1e520]:
+                    - link [ref=f1e522] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4416277151&referenceJobId=4402754670&originToLandingJobPostings=4416277151&trackingId=qMEnK%2FNprp3ue96v9aiouw%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=CwEAAAGePNIFqhof2KCpWdlVOdXgC6YVyPbDPi5tEFcBXD2zLQTsjHy0gy6r-Elg_HKZXbyO6RMJ8kquAFwTZWub1kQmvWaHyBhFhMAkENyzLGUBlMh-SLdEh-VfpuFwiK6NZcxyTUn3SY-Nov02snEShsirdPNXWWZdLqAgHgruzuxPqJeU6v9-1NmCUozxn-dedi0G7jjVITARV2JxD29RF9eZwTS1dx23CkQriRt12P1y_11GsuiTGrqZ8i_cHYWHDRIBkzgvfxVBfrCdL9MV47rw12ebyjqsbi3kzuM163cMHlZgCAQzKlZ3SspOvWtoB3F1b2fZVISzNv2dhRbbUj3sZkyqepdk22Nu5gMCkkri8AqDY87c-1a09ynFy3Ci5GU6ACcHDd-_YpsfFXqFW-h0wcUrws1cTI6VEHiQu_6AXTQ5CFttMTsPa7Zlnb7kjG7jRm_cTOWohg
+                      - generic [ref=f1e524]:
+                        - img [ref=f1e529]
+                        - generic [ref=f1e530]:
+                          - generic [ref=f1e531]:
+                            - strong [ref=f1e534]: Junior Software Engineer
+                            - generic [ref=f1e536]: Careerscape
+                            - generic [ref=f1e538]: United States (Remote)
+                            - generic [ref=f1e540]: $70K/yr - $100K/yr · 401(k), +6 benefits
+                          - list [ref=f1e542]:
+                            - listitem [ref=f1e543]:
+                              - time [ref=f1e544]: 3 hours ago
+                  - listitem [ref=f1e545]:
+                    - link [ref=f1e547] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4415691078&referenceJobId=4402754670&originToLandingJobPostings=4415691078&trackingId=82KEP5KZio%2B42%2BnQEgxI%2Bg%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=CwEAAAGePNIFqpolBFW9uyECHAf-fZe5f0Uw1Fql-F3zn7ld1tYWoqzLHAI8upsRbJ5zUw7j-OiEVkSMIMiP8VLTUH6_sEzJsAiZIOVvtoWHPVfh1-TbAHHrjBJ_rM1p0_ik3OOf-EwR_8mNouL2-iH1RxDP9_ywD18Fl01bwuR6aGpgKDngl9BAUE0jzFFBuQjFYZtHPc6qPexXrL3OeYf5EORq_gpz4WgHDTgUyoU7_OKXYC-DAacGGvTAcDpYgLDj8OmYBTkDPB9XxaGV_iRdOb__Fwk-u_xSVwrxw5l7hMN19CjY8Xmtnt70vMtLFxYG4BEZZ4_lMOF2m3GYoe-a8V8TuXW3aAya0FabFiTSr0d8jU9MqAPojYVeTC88ne17YRTGkJn1ERGp0lngaq38_2PKZrr8pfAiZT1VuRkCjr_pl4eFbm5Y1kWQwSlu2v9DJzh8V-_PhZNaHw
+                      - generic [ref=f1e549]:
+                        - img [ref=f1e554]
+                        - generic [ref=f1e555]:
+                          - generic [ref=f1e556]:
+                            - strong [ref=f1e559]: Entry Level Software Engineer
+                            - generic [ref=f1e561]: Emonics LLC
+                            - generic [ref=f1e563]: Austin, TX (On-site)
+                          - list [ref=f1e565]:
+                            - listitem [ref=f1e566]:
+                              - time [ref=f1e567]: 4 hours ago
+                            - listitem [ref=f1e568]:
+                              - img [ref=f1e569]:
+                                - img [ref=f1e570]
+                              - generic [ref=f1e572]: Easy Apply
+                  - listitem [ref=f1e573]:
+                    - link [ref=f1e575] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4416248581&referenceJobId=4402754670&originToLandingJobPostings=4416248581&trackingId=FidZV9bDke2AjeJLZE2q0g%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f1e577]:
+                        - img [ref=f1e582]
+                        - generic [ref=f1e583]:
+                          - generic [ref=f1e584]:
+                            - strong [ref=f1e587]: Junior Software Engineer
+                            - generic [ref=f1e589]: Helic & Co.
+                            - generic [ref=f1e591]: United States (Remote)
+                            - generic [ref=f1e593]: 7 benefits
+                          - list [ref=f1e595]:
+                            - listitem [ref=f1e596]:
+                              - time [ref=f1e597]: 5 hours ago
+                            - listitem [ref=f1e598]:
+                              - img [ref=f1e599]:
+                                - img [ref=f1e600]
+                              - generic [ref=f1e602]: Easy Apply
+                  - listitem [ref=f1e603]:
+                    - link [ref=f1e605] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4415647575&referenceJobId=4402754670&originToLandingJobPostings=4415647575&trackingId=%2BPQ%2BFBVOvfFB8%2B7n3ixzmg%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f1e607]:
+                        - img [ref=f1e612]
+                        - generic [ref=f1e613]:
+                          - generic [ref=f1e614]:
+                            - strong [ref=f1e617]: Software Engineer
+                            - generic [ref=f1e619]: Haystack
+                            - generic [ref=f1e621]: San Diego Metropolitan Area (Hybrid)
+                          - list [ref=f1e623]:
+                            - listitem [ref=f1e624]:
+                              - time [ref=f1e625]: 8 hours ago
+                  - listitem [ref=f1e626]:
+                    - link [ref=f1e628] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4293209049&referenceJobId=4402754670&originToLandingJobPostings=4293209049&trackingId=3zdrgTay84rjBySLt4nc5w%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f1e630]:
+                        - img [ref=f1e635]
+                        - generic [ref=f1e636]:
+                          - generic [ref=f1e637]:
+                            - generic [ref=f1e639]:
+                              - strong [ref=f1e640]: Embedded Engineer - Recent Grad/Full Time
+                              - img [ref=f1e642]
+                            - generic [ref=f1e645]: Honeywell
+                            - generic [ref=f1e647]: United States (Remote)
+                            - generic [ref=f1e648]:
+                              - generic [ref=f1e649]: 401(k) benefit
+                              - list [ref=f1e650]:
+                                - listitem [ref=f1e651]:
+                                  - generic [ref=f1e655]: 16 school alumni work here
+                          - list [ref=f1e657]:
+                            - listitem [ref=f1e658]:
+                              - time [ref=f1e659]: 1 day ago
+                  - listitem [ref=f1e660]:
+                    - link [ref=f1e662] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4416274948&referenceJobId=4402754670&originToLandingJobPostings=4416274948&trackingId=CQ12Ww9wjwNl%2Fh2cq55Gkg%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=CwEAAAGePNIFqv_cHjkEHmbcCJQkF40D2ZgMGaTtUPhz7u4KWA6yhVEI2KGit5vlUc6CU6YIFLDbmiznAKB6m4w0itjtKPvRY5kWmiAFNTt-spnqgp7RUTVivDbljxDU98AL_BfkdUqAIBBBi8nSV2Pj0044ga4_apRHheq_FunrYMKgFLVx4uJPplxDN57XpvZZVvSK8fLazspyLMf_w5vJzvnGPA-WXSlYtjZLUHFW6QtPLDzdf-27WA7F93JJpeWnCzMvoPQ4da2qi74q3duh_Zkw-HcwwyMp_B8iFuHsgYFLVUCWFkoJtEJCDuzSeKcwKl_bG7g4U3ZyRD_QhCKjcbIBddBasY3zgDM8K5XdeMpngxRRyjcWIiZTl-GOeCfccKZnIHO2Qr1uWak2-BB1T0lvO3gS2G-5FCq53a1WD0hhvlhyfASc96h4DjpevxqN4k0XmeS4dTIutQ
+                      - generic [ref=f1e664]:
+                        - img [ref=f1e669]
+                        - generic [ref=f1e670]:
+                          - generic [ref=f1e671]:
+                            - strong [ref=f1e674]: Software Engineer
+                            - generic [ref=f1e676]: TalentAlly
+                            - generic [ref=f1e678]: Greater Seattle Area (Remote)
+                          - list [ref=f1e680]:
+                            - listitem [ref=f1e681]:
+                              - time [ref=f1e682]: 2 hours ago
+                  - listitem [ref=f1e683]:
+                    - link [ref=f1e685] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4356952253&referenceJobId=4402754670&originToLandingJobPostings=4356952253&trackingId=gGtOIjwfJHyRiIlQazDLDA%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=CwEAAAGePNIFqhNnQ6jL9pSoPYH46MuCvp1hcOklKQwq2ZWty-XdNjrTivXI8Ow_ib_Fbv34o1oLPavAD-3qEFqKB1CNdKaQ6WItkEAS07lY9TbIVB6CvNcbnuYPc8k3lyLLyG-jMPXzROKkMDw4mp7g4YJu6Ono13LoSmh33nrNU4o37Po9jjqTSBsOAHBeN0rA9brVgkD4mQau1Dz18Hkg7QowFjgMM_gDypY1KaEzcV00QYOev5nI1HDyNyhnbUGQMKobJP0RgFWeS4PVItLNU3QBTOziRCUBbneBfJc1LCr6YVWNLiAk4-0g_ncNmK_MJ22GbkMDyZ-kMn9P_H77K9rP9HEktG2ZzEMzeERnx-m71vaYegBPsgnZpAhNmVH7gJi1LYv72-UuTR-5Jte1Y4v-vGGIXmtn6MGBuI3DKDMniG8XPyO10ot8G0C7J4979JEOextTubM_rtRiev-drvhVVjNEfSk_gulUyKqgmtEcBTh1aOHJ2XWHVMs488xuorApv1Q
+                      - generic [ref=f1e687]:
+                        - img [ref=f1e692]
+                        - generic [ref=f1e693]:
+                          - generic [ref=f1e694]:
+                            - generic [ref=f1e696]:
+                              - strong [ref=f1e697]: Solutions Software Engineer
+                              - img [ref=f1e699]
+                            - generic [ref=f1e702]: Netflix
+                            - generic [ref=f1e704]: Los Angeles, CA (On-site)
+                            - generic [ref=f1e705]:
+                              - generic [ref=f1e706]: 401(k) benefit
+                              - list [ref=f1e707]:
+                                - listitem [ref=f1e708]:
+                                  - generic [ref=f1e712]: 2 company alumni work here
+                          - list [ref=f1e714]:
+                            - listitem [ref=f1e715]:
+                              - time [ref=f1e716]: 10 hours ago
+                  - listitem [ref=f1e717]:
+                    - link [ref=f1e719] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4415709139&referenceJobId=4402754670&originToLandingJobPostings=4415709139&trackingId=exsU0PLtpy4H1B8Lz8voZA%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f1e721]:
+                        - img [ref=f1e726]
+                        - generic [ref=f1e727]:
+                          - generic [ref=f1e728]:
+                            - generic [ref=f1e730]:
+                              - strong [ref=f1e731]: Software Engineer (Node.js, Python, Go, Azure)
+                              - img [ref=f1e733]
+                            - generic [ref=f1e736]: Lenovo
+                            - generic [ref=f1e738]: Chicago, IL (Hybrid)
+                            - list [ref=f1e740]:
+                              - listitem [ref=f1e741]:
+                                - generic [ref=f1e745]: 1 company alum works here
+                          - list [ref=f1e747]:
+                            - listitem [ref=f1e748]:
+                              - time [ref=f1e749]: 2 hours ago
+                  - listitem [ref=f1e750]:
+                    - link [ref=f1e752] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4412063840&referenceJobId=4402754670&originToLandingJobPostings=4412063840&trackingId=xykzGl0%2BoxWd0DyV5fcjIg%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f1e754]:
+                        - img [ref=f1e759]
+                        - generic [ref=f1e760]:
+                          - generic [ref=f1e761]:
+                            - generic [ref=f1e763]:
+                              - strong [ref=f1e764]: Software Engineer Intern
+                              - img [ref=f1e766]
+                            - generic [ref=f1e769]: Hadrian
+                            - generic [ref=f1e771]: Los Angeles, CA (On-site)
+                            - generic [ref=f1e773]: 401(k) benefit
+                          - list [ref=f1e775]:
+                            - listitem [ref=f1e776]:
+                              - time [ref=f1e777]: 2 days ago
+                  - listitem [ref=f1e778]:
+                    - link [ref=f1e780] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4416094898&referenceJobId=4402754670&originToLandingJobPostings=4416094898&trackingId=OU4gDZaKHYjN4XU1Kxcz8A%3D%3D&refId=bwxpMyG1hVSoPt%2Bukms6Iw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f1e782]:
+                        - img [ref=f1e787]
+                        - generic [ref=f1e788]:
+                          - generic [ref=f1e789]:
+                            - strong [ref=f1e792]: Backend Software Engineer (Java, Python)
+                            - generic [ref=f1e794]: Sundayy
+                            - generic [ref=f1e796]: United States (Remote)
+                            - generic [ref=f1e798]: Vision benefit
+                          - list [ref=f1e800]:
+                            - listitem [ref=f1e801]:
+                              - time [ref=f1e802]: 28 minutes ago
+                - link [ref=f1e804] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?referenceJobId=4402754670
+                  - text: See more jobs like this
+            - complementary [ref=f1e291]:
+              - generic [ref=f1e292]:
+                - generic [ref=f1e805]:
+                  - generic [ref=f1e807]:
+                    - heading [level=3] [ref=f1e808]: Job search smarter with Premium
+                    - list [ref=f1e809]:
+                      - listitem [ref=f1e810]:
+                        - img [ref=f1e814]
+                        - generic [ref=f1e817]: See jobs where you’d be a top applicant
+                      - listitem [ref=f1e818]:
+                        - img [ref=f1e822]
+                        - generic [ref=f1e825]: Message hiring managers with InMail
+                      - listitem [ref=f1e826]:
+                        - img [ref=f1e830]
+                        - generic [ref=f1e833]: Get personalized cover letter and resume tips
+                      - listitem [ref=f1e834]:
+                        - img [ref=f1e838]
+                        - generic [ref=f1e841]: Plus! Get insider access to live talks with industry leaders.
+                    - generic [ref=f1e842]:
+                      - list [ref=f1e844]:
+                        - listitem [ref=f1e845]
+                        - listitem [ref=f1e847]
+                        - listitem [ref=f1e849]
+                      - paragraph [ref=f1e851]: Shannon and millions of other members use Premium
+                    - link [ref=f1e852] [cursor=pointer]:
+                      - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajob_right_rail_upsell%3AJob+Seeker%3AIn-Product&utype=job&referenceId=uglDK9RLS5KSyTDigvsziA%3D%3D&isSS=false&upsellSlotId=JOB_RIGHT_RAIL&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4402754670%2F
+                      - text: Try Premium for $0
+                    - paragraph [ref=f1e853]: 1-month free trial. Cancel with ease. We’ll remind you 7 days before your trial ends.
+                  - button [ref=f1e854] [cursor=pointer]:
+                    - img [ref=f1e855]
+                    - generic [ref=f1e857]: Dismiss premium promotion
+                - generic [ref=f1e858]:
+                  - paragraph [ref=f1e859]: Looking for talent?
+                  - link [ref=f1e860] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/talent/job-posting-redirect?trk=flagship3_job_detail
+                    - text: Post a job
+          - contentinfo [ref=f1e294]:
+            - generic [ref=f1e296]:
+              - generic [ref=f1e297]:
+                - navigation [ref=f1e298]:
+                  - list [ref=f1e861]:
+                    - listitem [ref=f1e862]:
+                      - link [ref=f1e863] [cursor=pointer]:
+                        - /url: https://about.linkedin.com/
+                        - text: About
+                    - listitem [ref=f1e864]:
+                      - link [ref=f1e865] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/accessibility
+                        - text: Accessibility
+                    - listitem [ref=f1e866]:
+                      - link [ref=f1e867] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                        - text: Talent Solutions
+                    - listitem [ref=f1e868]:
+                      - link [ref=f1e869] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/legal/professional-community-policies
+                        - text: Professional Community Policies
+                    - listitem [ref=f1e870]:
+                      - link [ref=f1e871] [cursor=pointer]:
+                        - /url: https://careers.linkedin.com/
+                        - text: Careers
+                    - listitem [ref=f1e872]:
+                      - link [ref=f1e873] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/marketing-solutions?trk=n_nav_lms_f&src=li-footer
+                        - text: Marketing Solutions
+                    - listitem [ref=f1e874]:
+                      - button [ref=f1e876] [cursor=pointer]:
+                        - generic [ref=f1e878]:
+                          - text: Privacy & Terms
+                          - img [ref=f1e879]
+                    - listitem [ref=f1e881]:
+                      - link [ref=f1e882] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/help/linkedin/answer/62931
+                        - text: Ad Choices
+                    - listitem [ref=f1e883]:
+                      - link [ref=f1e884] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/marketing-solutions/ads?trk=n_nav_ads_f
+                        - text: Advertising
+                    - listitem [ref=f1e885]:
+                      - link [ref=f1e886] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                        - text: Sales Solutions
+                    - listitem [ref=f1e887]:
+                      - link [ref=f1e888] [cursor=pointer]:
+                        - /url: https://mobile.linkedin.com/
+                        - text: Mobile
+                    - listitem [ref=f1e889]:
+                      - link [ref=f1e890] [cursor=pointer]:
+                        - /url: https://smallbusiness.linkedin.com?&src=li-footer
+                        - text: Small Business
+                    - listitem [ref=f1e891]:
+                      - link [ref=f1e892] [cursor=pointer]:
+                        - /url: https://safety.linkedin.com
+                        - text: Safety Center
+                - generic [ref=f1e300]:
+                  - list [ref=f1e301]:
+                    - listitem [ref=f1e302]:
+                      - img [ref=f1e303]
+                      - generic [ref=f1e304]:
+                        - link [ref=f1e894] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/help/linkedin?trk=d_flagship3_job_details
+                          - text: Questions?
+                        - paragraph [ref=f1e306]: Visit our Help Center.
+                    - listitem [ref=f1e307]:
+                      - img [ref=f1e308]
+                      - generic [ref=f1e309]:
+                        - link [ref=f1e896] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/psettings/
+                          - text: Manage your account and privacy
+                        - paragraph [ref=f1e311]: Go to your Settings.
+                    - listitem [ref=f1e312]:
+                      - img [ref=f1e313]
+                      - generic [ref=f1e314]:
+                        - link [ref=f1e898] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/help/linkedin/answer/a1339724
+                          - text: Recommendation transparency
+                        - paragraph [ref=f1e316]: Learn more about Recommended Content.
+                  - generic [ref=f1e317]:
+                    - generic [ref=f1e318]: Select Language
+                    - combobox [ref=f1e899]
+              - paragraph [ref=f1e320]: LinkedIn Corporation © 2026
+      - region [ref=f1e130]

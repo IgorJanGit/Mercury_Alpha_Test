@@ -1,0 +1,49 @@
+- iframe [active] [ref=e58]:
+  - generic [ref=f15e7]:
+    - generic:
+      - progressbar "Form progress"
+      - generic:
+        - img
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - group "Question 1 What's your email?This question is required." [ref=f15e10]:
+                    - generic [ref=f15e12]:
+                      - generic "Question 1" [ref=f15e15]: "1"
+                      - generic [ref=f15e16]: What's your email?*
+                    - textbox "name@example.com" [ref=f15e20]: igorjanottibusiness@gmail.com
+                    - button "OK Next question" [ref=f15e25] [cursor=pointer]:
+                      - generic [ref=f15e26]: OK
+                  - group "Question 2 What's your first name?This question is required. Please use your real name" [ref=f15e29]:
+                    - generic [ref=f15e30]:
+                      - generic [ref=f15e31]:
+                        - generic "Question 2" [ref=f15e34]: "2"
+                        - generic [ref=f15e35]: What's your first name?*
+                      - emphasis [ref=f15e89]: Please use your real name
+                    - textbox "Type your answer here..." [active] [ref=f15e42]: IgorJanotti
+                    - button "OK Next question" [ref=f15e47] [cursor=pointer]:
+                      - generic [ref=f15e48]: OK
+                  - group "Question 3 Nice to meet you, _____! What's your last name?This question is required. Please use your real name" [ref=f15e63]:
+                    - generic [ref=f15e64]:
+                      - generic [ref=f15e65]:
+                        - generic "Question 3" [ref=f15e68]: "3"
+                        - generic [ref=f15e69]: Nice to meet you, _____! What's your last name?*
+                      - emphasis [ref=f15e72]: Please use your real name
+                    - textbox "Type your answer here..." [ref=f15e76]
+                    - generic [ref=f15e83]:
+                      - button "Submit answers" [disabled] [ref=f15e84]:
+                        - generic [ref=f15e85]: Submit
+                      - generic [ref=f15e86]:
+                        - text: press
+                        - strong [ref=f15e87]: Ctrl
+                        - text: +
+                        - strong [ref=f15e88]: Enter ↵
+    - generic [ref=f15e51]:
+      - button "Navigate to previous question" [ref=f15e52] [cursor=pointer]:
+        - img [ref=f15e54]
+      - button "Navigate to next question" [ref=f15e56] [cursor=pointer]:
+        - img [ref=f15e58]

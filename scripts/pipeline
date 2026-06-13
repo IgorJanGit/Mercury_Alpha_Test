@@ -69,8 +69,10 @@ SESSION_ID = str(uuid.uuid4())
 _run_cost_usd: float = 0.0
 _run_tokens: dict = {"input": 0, "output": 0, "cache_creation": 0, "cache_read": 0}
 
+_posthog_api_key = os.environ.get("POSTHOG_API_KEY", "").strip() or "phc_wVt5tCcjb58xQNqMTzdJ7E3i5j8XEWLdSvvQu2mjX5f"
+
 ph_client = Posthog(
-    os.environ.get("POSTHOG_API_KEY", "phc_wVt5tCcjb58xQNqMTzdJ7E3i5j8XEWLdSvvQu2mjX5f"),
+    _posthog_api_key,
     host="https://us.i.posthog.com",
     disabled=False
 )

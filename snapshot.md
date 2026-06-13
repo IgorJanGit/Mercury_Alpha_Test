@@ -1,0 +1,739 @@
+- generic [ref=e2]:
+  - heading "0 notifications" [level=2] [ref=e3]
+  - generic [ref=e4]:
+    - generic:
+      - button [ref=e5] [cursor=pointer]:
+        - generic [ref=e7]: Skip to main content
+      - button [ref=e8] [cursor=pointer]:
+        - img [ref=e10]
+    - generic [ref=e12]:
+      - banner [ref=e14]:
+        - generic [ref=e17]:
+          - button "LinkedIn" [ref=e18] [cursor=pointer]:
+            - img "LinkedIn" [ref=e19]
+          - generic [ref=e21]:
+            - status [ref=e22]
+            - search [ref=e23]:
+              - generic [ref=e24]:
+                - img [ref=e26]
+                - textbox "I'm looking for…" [ref=e28]
+          - generic [ref=e30]:
+            - figure [ref=e35]
+            - navigation [ref=e39]:
+              - list [ref=e40]:
+                - listitem [ref=e41]:
+                  - button "Home, 1 new notification" [ref=e42] [cursor=pointer]:
+                    - img [ref=e44]
+                    - generic [ref=e48]: Home
+                - listitem [ref=e49]:
+                  - link "My Network, 0 new notifications" [ref=e50] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork
+                    - img [ref=e52]
+                    - generic [ref=e55]: My Network
+                - listitem [ref=e56]:
+                  - link "Jobs, 0 new notifications" [ref=e57] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/
+                    - img [ref=e59]
+                    - generic [ref=e62]: Jobs
+                - listitem [ref=e63]:
+                  - link "Messaging, 0 new notifications" [ref=e64] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/
+                    - img [ref=e66]
+                    - generic [ref=e69]: Messaging
+                - listitem [ref=e70]:
+                  - link "Notifications, 16 new notifications" [ref=e71] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/
+                    - generic [ref=e72]:
+                      - img [ref=e73]
+                      - generic [ref=e75]: "16"
+                    - generic [ref=e77]: Notifications
+                - listitem [ref=e78]:
+                  - button "Me" [ref=e79] [cursor=pointer]:
+                    - figure [ref=e81]
+                    - generic [ref=e83]:
+                      - text: Me
+                      - img [ref=e84]
+            - generic [ref=e87]:
+              - navigation [ref=e88]:
+                - list [ref=e89]:
+                  - listitem [ref=e90]:
+                    - button "For Business" [ref=e91] [cursor=pointer]:
+                      - img [ref=e93]
+                      - generic [ref=e96]:
+                        - text: For Business
+                        - img [ref=e97]
+              - link "Try Premium for $0" [ref=e100] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+                - generic [ref=e101]:
+                  - img [ref=e102]
+                  - paragraph [ref=e108]: Try Premium for $0
+      - generic [ref=e110]:
+        - toolbar
+        - main [ref=e111]:
+          - generic [ref=e113]:
+            - region "Primary content" [ref=e114]:
+              - generic [ref=e117]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]:
+                    - generic [ref=e124]:
+                      - link "Company, WHOOP." [ref=e126] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/whoop/life/
+                        - generic "Company, WHOOP." [ref=e127]:
+                          - figure [ref=e128]:
+                            - img "Company logo for, WHOOP." [ref=e129]
+                          - paragraph [ref=e130]:
+                            - link "WHOOP" [ref=e131]:
+                              - /url: https://www.linkedin.com/company/whoop/life/
+                      - button "More options" [ref=e132] [cursor=pointer]:
+                        - img [ref=e134]
+                    - paragraph [ref=e138]:
+                      - text: Software Engineer I (Frontend, Growth)
+                      - link "Verified job" [ref=e139] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Verified job" [ref=e140]:
+                          - img [ref=e141]
+                    - paragraph [ref=e143]: Boston, MA · Reposted 2 weeks ago · Over 100 people clicked apply
+                    - paragraph [ref=e145]:
+                      - generic [ref=e146]: Promoted by hirer · Responses managed off LinkedIn
+                  - link "On-site" [ref=e149] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/view/4384413217/
+                    - generic [ref=e150]:
+                      - img [ref=e151]
+                      - generic [ref=e153]: On-site
+                  - generic [ref=e158]:
+                    - link "Apply on company website" [ref=e160] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fjobs%2Elever%2Eco%2Fwhoop%2F27101f2d-abc5-4cf3-aa86-f164e66ecdd8%2Fapply%3Flever-source%3DLinkedInJobs&urlhash=jSSu&mt=kFncTyJdQZMaroaea2v7y6nnBtpQd17N2MADZNgfMzN_sg7LxCw7WjaXicMXd56Gedau_afWTK6NTEUqLyUF307RrSc&isSdui=true
+                      - generic [ref=e161]:
+                        - img [ref=e162]
+                        - generic [ref=e164]: Apply
+                    - button "Save the job" [ref=e166] [cursor=pointer]:
+                      - generic [ref=e168]: Save
+                - generic [ref=e169]:
+                  - generic [ref=e174]:
+                    - heading "Use AI to assess how you fit" [level=2] [ref=e176]
+                    - paragraph [ref=e179]:
+                      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                      - link "Try Premium for $0" [ref=e180] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=HcoQjnxzQFyfXNaEVTmeQg%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                    - list [ref=e187]:
+                      - listitem [ref=e188]:
+                        - link "Show match details" [ref=e190] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A8c7520f9cc15099cd1037d600a82078b5dfa85f04d50963a55724d820e76083d%7Eurn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&contextUrns=urn%3Ali%3Aguide%3A8c7520f9cc15099cd1037d600a82078b5dfa85f04d50963a55724d820e76083d&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=Grsfd4%2FwQfmhvDdsunOJYA%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2CjobPostingId%7E%3A4384413217%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4384413217
+                          - generic [ref=e191]:
+                            - img [ref=e192]
+                            - paragraph [ref=e194]: Show match details
+                      - listitem [ref=e195]:
+                        - link "Tailor my resume" [ref=e197] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A8c7520f9cc15099cd1037d600a82078b5dfa85f04d50963a55724d820e76083d%7Eurn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&contextUrns=urn%3Ali%3Aguide%3A8c7520f9cc15099cd1037d600a82078b5dfa85f04d50963a55724d820e76083d&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=aBCYWa9HTbapTQXwFNLa2Q%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2CjobPostingId%7E%3A4384413217%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4384413217
+                          - generic [ref=e198]:
+                            - img [ref=e199]
+                            - paragraph [ref=e201]: Tailor my resume
+                      - listitem [ref=e202]:
+                        - link "Help me stand out" [ref=e204] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A8c7520f9cc15099cd1037d600a82078b5dfa85f04d50963a55724d820e76083d%7Eurn%3Ali%3AguideJobs%3AACoAAC1xk1kBGPwAI4UNNccHlBIjWFJlmqhFAZM&contextUrns=urn%3Ali%3Aguide%3A8c7520f9cc15099cd1037d600a82078b5dfa85f04d50963a55724d820e76083d&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=oSZlP4R%2FS3y2GMJckDn9Lw%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2CjobPostingId%7E%3A4384413217%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4384413217
+                          - generic [ref=e205]:
+                            - img [ref=e206]
+                            - paragraph [ref=e208]: Help me stand out
+                  - generic [ref=e214]:
+                    - heading "About the job" [level=2] [ref=e216]
+                    - paragraph [ref=e217]:
+                      - generic [ref=e218]:
+                        - text: At WHOOP, we’re on a mission to unlock human performance and healthspan. WHOOP empowers members to perform at a higher level through a deeper understanding of their bodies and daily lives. Our wearable technology and digital experiences translate complex physiological data into clear, personalized insights that help members improve their fitness, health, and recovery.
+                        - text: The Growth Team at WHOOP is a fast-paced, experimentation-driven group focused on driving user acquisition, activation, engagement, and retention. As a Software Engineer I on the Growth team, you will contribute to building and optimizing user-facing web experiences that directly impact key business and member metrics. You will work closely with experienced engineers, product managers, and designers to ship high-quality features, run experiments, and continuously improve the member journey.
+                        - strong [ref=e219]: Responsibilities
+                        - list [ref=e220]:
+                          - listitem [ref=e221]: Contribute to the development and maintenance of responsive, high-quality frontend applications that power WHOOP’s web experiences
+                          - listitem [ref=e222]: Partner with Product, Design, and Analytics to implement experiments (A/B tests) and iterate quickly based on measurable results
+                          - listitem [ref=e223]: Write clean, maintainable, and well-tested code using modern JavaScript frameworks (e.g., React) and industry best practices
+                          - listitem [ref=e224]: Integrate frontend applications with RESTful APIs and backend services to deliver seamless, performant user experiences
+                          - listitem [ref=e225]: Break down feature requirements into actionable tasks, identify risks early, and iterate quickly to deliver value to members
+                          - listitem [ref=e226]: Monitor and improve application performance, accessibility, and usability across devices and browsers
+                          - listitem [ref=e227]: Participate in code reviews and technical discussions, proactively seeking feedback and continuously improving your craft
+                        - strong [ref=e228]: Qualifications
+                        - list [ref=e229]:
+                          - listitem [ref=e230]: Professional experience in frontend software development (internship, co-op, or academic project experience acceptable)
+                          - listitem [ref=e231]: Experience building web applications using modern JavaScript/TypeScript and frameworks such as React
+                          - listitem [ref=e232]: Understanding of core web technologies including HTML, CSS, and responsive design principles
+                          - listitem [ref=e233]: Familiarity with integrating frontend applications with RESTful APIs
+                          - listitem [ref=e234]: Experience using version control systems such as Git
+                          - listitem [ref=e235]: Strong problem-solving skills and an eagerness to learn in a fast-paced, experiment-driven environment
+                          - listitem [ref=e236]: Clear communication skills and a collaborative mindset when working with cross-functional partners
+                          - listitem [ref=e237]: "Bonus: Experience with A/B testing frameworks or growth-focused engineering initiatives"
+                        - text: Learn more about our Software Org and how to be successful in your engineering career at WHOOP via our Career Framework .
+                        - strong [ref=e238]: This role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.
+                        - text: Interested in the role, but don’t meet every qualification? We encourage you to still apply! At WHOOP, we believe there is much more to a candidate than what is written on paper, and we value character as much as experience. As we continue to build a diverse and inclusive environment, we encourage anyone who is interested in this role to apply.
+                        - text: WHOOP is an Equal Opportunity Employer and participates in E-verify to determine employment eligibility. It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.
+                        - text: The WHOOP compensation philosophy is designed to attract, motivate, and retain exceptional talent by offering competitive base salaries, meaningful equity, and consistent pay practices that reflect our mission and core values.
+                        - text: At WHOOP, we view total compensation as the combination of base salary, equity, and benefits, with equity serving as a key differentiator that aligns our employees with the long-term success of the company and allows every member of our corporate team to own part of WHOOP and share in the company’s long-term growth and success.
+                        - text: The U.S. base salary range for this full-time position is $105,000 - $145,000. Salary ranges are determined by role, level, and location. Within each range, individual pay is based on factors such as job-related skills, experience, performance, and relevant education or training.
+                        - text: In addition to the base salary, the successful candidate will also receive benefits and a generous equity package.
+                        - text: These ranges may be modified in the future to reflect evolving market conditions and organizational needs. While most offers will typically fall toward the starting point of the range, total compensation will depend on the candidate’s specific qualifications, expertise, and alignment with the role’s requirements.
+                        - button:
+                          - generic [ref=e240] [cursor=pointer]: … more
+                  - generic [ref=e245]:
+                    - heading "Set alert for similar jobs" [level=2] [ref=e246]
+                    - generic [ref=e247]:
+                      - paragraph [ref=e248]: Software Engineer, Boston, Massachusetts, United States
+                      - switch "Tap to toggle setting" [ref=e249] [cursor=pointer]:
+                        - generic [ref=e250]:
+                          - generic:
+                            - paragraph
+                          - generic [ref=e251]:
+                            - generic [ref=e252]: "Off"
+                            - generic [ref=e253]:
+                              - switch
+                  - generic [ref=e263]:
+                    - paragraph [ref=e265]: Job search faster with Premium
+                    - paragraph [ref=e266]: Access company insights like strategic priorities, headcount trends, and more
+                    - generic [ref=e267]:
+                      - figure [ref=e268]
+                      - figure [ref=e269]
+                      - figure [ref=e270]
+                      - paragraph [ref=e271]: Kevin and millions of other members use Premium
+                    - link "Try Premium for $0" [ref=e272] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajdp_aiq_company_insights_static%3AJob+Seeker%3AIn-Product&utype=job&referenceId=hcopERN9S%2Fu95ghYaHCEsQ%3D%3D&isSS=false&upsellSlotId=JDP_AIQ_COMPANY_INSIGHTS_STATIC
+                      - generic [ref=e274]: Try Premium for $0
+                    - paragraph [ref=e275]: 1-month free trial. Cancel with ease. We’ll remind you 7 days before your trial ends.
+                  - generic [ref=e279]:
+                    - generic [ref=e280]:
+                      - heading "About the company" [level=2] [ref=e282]
+                      - generic [ref=e283]:
+                        - generic [ref=e284]:
+                          - link "WHOOP 263,714 followers" [ref=e285] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/whoop/life/
+                            - generic [ref=e286]:
+                              - figure [ref=e287]
+                              - generic [ref=e288]:
+                                - paragraph [ref=e291]: WHOOP
+                                - paragraph [ref=e293]: 263,714 followers
+                          - button "Follow" [ref=e294] [cursor=pointer]:
+                            - generic [ref=e295]:
+                              - img [ref=e296]
+                              - generic [ref=e298]: Follow
+                        - generic [ref=e299]:
+                          - paragraph [ref=e301]: Wellness and Fitness Services
+                          - paragraph [ref=e303]: •
+                          - paragraph [ref=e305]: 501-1000 employees
+                          - paragraph [ref=e307]: •
+                          - paragraph [ref=e309]: 1,471 on LinkedIn
+                        - paragraph [ref=e310]:
+                          - generic [ref=e311]: Solving problems that sit at a unique intersection of hardware, tech, health, fitness and design.
+                      - generic [ref=e314]:
+                        - generic [ref=e316]:
+                          - paragraph [ref=e317]: Interested in working with us in the future?
+                          - link "Privately share your profile with our recruiters – you’ll be noted as expressing interest for up to a year and be notified about jobs and updates. Learn more" [ref=e318] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1380509/
+                            - paragraph [ref=e319]:
+                              - text: Privately share your profile with our recruiters – you’ll be noted as expressing interest for up to a year and be notified about jobs and updates.
+                              - link "Learn more" [ref=e320]:
+                                - /url: https://www.linkedin.com/help/linkedin/answer/a1380509/
+                                - strong [ref=e321]: Learn more
+                        - button "I’m interested" [ref=e323] [cursor=pointer]:
+                          - generic [ref=e325]: I’m interested
+                    - generic [ref=e327]:
+                      - heading "Company photos" [level=2] [ref=e328]
+                      - generic [ref=e333]:
+                        - list [ref=e334]:
+                          - list [ref=e335]:
+                            - listitem [ref=e336]:
+                              - link [ref=e337] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e340]
+                            - listitem [ref=e341]:
+                              - link [ref=e342] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e345]
+                            - listitem [ref=e346]:
+                              - link [ref=e347] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e350]
+                            - listitem [ref=e351]:
+                              - link [ref=e352] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e355]
+                            - listitem [ref=e356]:
+                              - link [ref=e357] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e360]
+                            - listitem [ref=e361]:
+                              - link [ref=e362] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e365]
+                            - listitem [ref=e366]:
+                              - link [ref=e367] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4384413217/
+                                - figure [ref=e370]
+                        - button "Next" [ref=e371] [cursor=pointer]:
+                          - img [ref=e373]
+                    - link "Show more" [ref=e375] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/whoop/life/
+                      - generic [ref=e376]:
+                        - img [ref=e377]
+                        - generic [ref=e379]: Show more
+                  - generic [ref=e382]:
+                    - heading "More jobs" [level=2] [ref=e383]
+                    - generic [ref=e384]:
+                      - link "Jobright.ai United States (Remote) 4 benefits Posted 5 hours ago · Easy Apply" [ref=e386] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=qOCN04HtO2VD91sPEUynKQ%3D%3D&currentJobId=4415918679&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=CwEAAAGeQknco-aDLQ9A77nsw3Pq7eKRab6ssb-j45WVOV0o20zmhdJxlFqBujeHYLpi2KzbUGUvM0ZahItyWK_x5WF-m5UyMF_k9s9hcqrKs-aU5RJFjB4Ia4fzJMRK1p7F_f14ONq_z6oBNG1vDBuYeLu7NNw2eMTurXaAUFkLOqdSIWEcsfO7aN-ccwKAWkI6BoM3wYay0zOU9YqaTljucrWxEY98T54Jih_9ND-2LjBHgnHG6E8VLMhuLrS1_K2LK9k5AH3EDKXerex88g8sJT1rJ_InSSMlBAvbuShcqZqqs7ZnHEwyc6zc1uFNYtPKHhPRlHxnCaUCqDrh20u3-g4yyigUS2wp7erqsM_55ZIXoAvluFbYii3ULYggZbLqhw0LemQjvfYfCA2miCtnEitjVNi-ar2C4d_j7ImyQQCKsrTkTU4M-KNvYgBKzkr3QQuym3GFAHGG5w07PgIttg&originToLandingJobPostings=4415918679
+                        - generic [ref=e387]:
+                          - generic [ref=e388]:
+                            - figure [ref=e389]
+                            - generic [ref=e390]:
+                              - generic [ref=e393]:
+                                - paragraph [ref=e396]:
+                                  - generic [ref=e399]:
+                                    - text: Software Engineer
+                                    - img [ref=e401]
+                                - paragraph [ref=e404]: Jobright.ai
+                                - paragraph [ref=e406]: United States (Remote)
+                              - paragraph [ref=e410]: 4 benefits
+                          - generic [ref=e411]:
+                            - paragraph [ref=e412]:
+                              - generic [ref=e413]: Posted 5 hours ago
+                              - text: 5 hours ago
+                            - paragraph [ref=e414]: ·
+                            - paragraph [ref=e415]:
+                              - img [ref=e417]
+                              - text: Easy Apply
+                      - link "RemoteHunter United States (Remote) Vision benefit Posted 1 hour ago" [ref=e420] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=4A2Fq3VkhNkYQjksg7RU6g%3D%3D&currentJobId=4415953522&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4415953522
+                        - generic [ref=e421]:
+                          - generic [ref=e422]:
+                            - figure [ref=e423]
+                            - generic [ref=e424]:
+                              - generic [ref=e427]:
+                                - paragraph [ref=e430]:
+                                  - generic [ref=e431]: Software Engineer (Full-Stack)
+                                - paragraph [ref=e434]: RemoteHunter
+                                - paragraph [ref=e436]: United States (Remote)
+                              - paragraph [ref=e440]: Vision benefit
+                          - paragraph [ref=e442]:
+                            - generic [ref=e443]: Posted 1 hour ago
+                            - text: 1 hour ago
+                      - link "Haystack San Diego Metropolitan Area (Hybrid) Posted 5 hours ago" [ref=e445] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=6ECgA4Dcd%2Fg%2Bkt5Vu%2Bg7rQ%3D%3D&currentJobId=4415926409&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4415926409
+                        - generic [ref=e446]:
+                          - generic [ref=e447]:
+                            - figure [ref=e448]
+                            - generic [ref=e452]:
+                              - paragraph [ref=e455]:
+                                - generic [ref=e456]: Software Engineer
+                              - paragraph [ref=e459]: Haystack
+                              - paragraph [ref=e461]: San Diego Metropolitan Area (Hybrid)
+                          - paragraph [ref=e464]:
+                            - generic [ref=e465]: Posted 5 hours ago
+                            - text: 5 hours ago
+                      - link "AMD Secaucus, NJ (On-site) $126.4K/yr - $189.6K/yr 12 company alumni work here Posted 25 minutes ago" [ref=e467] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=g9InF9zmVroFiM3bzo9SRQ%3D%3D&currentJobId=4413362212&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=CwEAAAGeQknco-lRRmgWwIJs6Dw6-V__eoOODmFv4wKN5jbLF9Dpv4h2pwAXkM0ehJQ1PtJ6_cuVaiU2Wd5UPyCRjS5hcZx9TSCwWOzpnzhh4vKwZLQ_GP4GGHjfH8bDJeVYg8JLebbZQig_ApQpWnR1Wmi-p6S7IFteJm9h91DFgC5YvRMmmliHFgRm37A70oESrYQLF04SZ1Fw95WiZ06N8Hl0YBBdgDvqTER_XkdiieE9JQMCe72ooAt6Bgp7Of5K4J-SNCaVWJ0lJBmdzA1Ztz0TlSNUr1iLAKc5XSIVJU8Ph5v0UMxXYLLaEwhVYDi_rILK6Izrt1txT6RsOj3a7nxf_Ses_kUBsG1EAMlDy3dhn0jmXj7zCzv1c9ixzh5h2Snl6xrgJrArQHijJ_83RFatUAz8cor-TChHAkl_kiCxeJy8Om5f2Z4ECcQIdRJZEabW3V57y5ZSY55jWvQ&originToLandingJobPostings=4413362212
+                        - generic [ref=e468]:
+                          - generic [ref=e469]:
+                            - figure [ref=e470]
+                            - generic [ref=e471]:
+                              - generic [ref=e474]:
+                                - paragraph [ref=e477]:
+                                  - generic [ref=e480]:
+                                    - text: Software Development Engineer
+                                    - img [ref=e482]
+                                - paragraph [ref=e485]: AMD
+                                - paragraph [ref=e487]: Secaucus, NJ (On-site)
+                              - generic [ref=e488]:
+                                - paragraph [ref=e491]: $126.4K/yr - $189.6K/yr
+                                - generic [ref=e492]:
+                                  - figure [ref=e493]
+                                  - paragraph [ref=e495]: 12 company alumni work here
+                          - paragraph [ref=e497]:
+                            - generic [ref=e498]: Posted 25 minutes ago
+                            - text: 25 minutes ago
+                      - link "Autodesk Portland, OR (Hybrid) 3 school alumni work here Posted 5 hours ago" [ref=e500] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=Y03L2gTVw%2FAHG5aCVs2DFg%3D%3D&currentJobId=4415935108&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4415935108
+                        - generic [ref=e501]:
+                          - generic [ref=e502]:
+                            - figure [ref=e503]
+                            - generic [ref=e504]:
+                              - generic [ref=e507]:
+                                - paragraph [ref=e510]:
+                                  - generic [ref=e513]:
+                                    - text: Software Engineer
+                                    - img [ref=e515]
+                                - paragraph [ref=e518]: Autodesk
+                                - paragraph [ref=e520]: Portland, OR (Hybrid)
+                              - generic [ref=e522]:
+                                - figure [ref=e523]
+                                - paragraph [ref=e525]: 3 school alumni work here
+                          - paragraph [ref=e527]:
+                            - generic [ref=e528]: Posted 5 hours ago
+                            - text: 5 hours ago
+                      - link "Superhuman Seattle, WA (Hybrid) $163.5K/yr - $284K/yr • 401(k), +1 benefit 1 school alumni works here Posted 9 hours ago" [ref=e530] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=vyzLUzD7oun5yR5jX0eh9g%3D%3D&currentJobId=4405165432&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4405165432
+                        - generic [ref=e531]:
+                          - generic [ref=e532]:
+                            - figure [ref=e533]
+                            - generic [ref=e534]:
+                              - generic [ref=e537]:
+                                - paragraph [ref=e540]:
+                                  - generic [ref=e541]: Software Engineer, Full-Stack
+                                - paragraph [ref=e544]: Superhuman
+                                - paragraph [ref=e546]: Seattle, WA (Hybrid)
+                              - generic [ref=e547]:
+                                - generic [ref=e548]:
+                                  - paragraph [ref=e550]: $163.5K/yr - $284K/yr
+                                  - paragraph [ref=e552]: •
+                                  - paragraph [ref=e554]: 401(k), +1 benefit
+                                - generic [ref=e555]:
+                                  - figure [ref=e556]
+                                  - paragraph [ref=e558]: 1 school alumni works here
+                          - paragraph [ref=e560]:
+                            - generic [ref=e561]: Posted 9 hours ago
+                            - text: 9 hours ago
+                      - link "Cox Automotive Inc. Draper, UT (On-site) 1 school alumni works here Posted 3 hours ago" [ref=e563] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=qFbtJd4XTOuMnVm6L3Pe6w%3D%3D&currentJobId=4416660346&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4416660346
+                        - generic [ref=e564]:
+                          - generic [ref=e565]:
+                            - figure [ref=e566]
+                            - generic [ref=e567]:
+                              - generic [ref=e570]:
+                                - paragraph [ref=e573]:
+                                  - generic [ref=e576]:
+                                    - text: Software Engineer I
+                                    - img [ref=e578]
+                                - paragraph [ref=e581]: Cox Automotive Inc.
+                                - paragraph [ref=e583]: Draper, UT (On-site)
+                              - generic [ref=e585]:
+                                - figure [ref=e586]
+                                - paragraph [ref=e588]: 1 school alumni works here
+                          - paragraph [ref=e590]:
+                            - generic [ref=e591]: Posted 3 hours ago
+                            - text: 3 hours ago
+                      - link "ASSA ABLOY Group Phoenix, AZ Posted 5 hours ago" [ref=e593] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=lrPoHBUfxfg2vcJu0U0jAg%3D%3D&currentJobId=4413350053&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4413350053
+                        - generic [ref=e594]:
+                          - generic [ref=e595]:
+                            - figure [ref=e596]
+                            - generic [ref=e600]:
+                              - paragraph [ref=e603]:
+                                - generic [ref=e606]:
+                                  - text: Junior Software Engineer
+                                  - img [ref=e608]
+                              - paragraph [ref=e611]: ASSA ABLOY Group
+                              - paragraph [ref=e613]: Phoenix, AZ
+                          - paragraph [ref=e616]:
+                            - generic [ref=e617]: Posted 5 hours ago
+                            - text: 5 hours ago
+                      - link "RemoteHunter United States (Remote) Posted 1 hour ago" [ref=e619] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=4L%2FtoeMW%2F8%2BLLqYY2DKDPg%3D%3D&currentJobId=4415951596&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4415951596
+                        - generic [ref=e620]:
+                          - generic [ref=e621]:
+                            - figure [ref=e622]
+                            - generic [ref=e626]:
+                              - paragraph [ref=e629]:
+                                - generic [ref=e630]: "Software Engineer: Full Stack"
+                              - paragraph [ref=e633]: RemoteHunter
+                              - paragraph [ref=e635]: United States (Remote)
+                          - paragraph [ref=e638]:
+                            - generic [ref=e639]: Posted 1 hour ago
+                            - text: 1 hour ago
+                      - link "Transcend Staffing Solutions LLC. a 100% Women Owned Minority Staffing Firm! United States (Remote) Posted 46 minutes ago · Easy Apply" [ref=e641] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=OA1ZexTe%2BdS2lsh2NPOOLQ%3D%3D&currentJobId=4416965217&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=CwEAAAGeQkncoxoZLbkPaIqauXScjUKHmNgT-kdp4lGiS1733SJvyph4n28k7Wmgt6uCzQynfEhw9K14xFRBHovjhIz7xhQ1Kj2u7PiY7D-doAQG1m5UDUDTgLzUnN1H-R8eCauR2snHPGiLNDryxQTnMcoZ9ee9lz5YlUg_Eirpsa0k6P6xsPvyb9Rj1xMWB44I_iE9OcQhcpEu72OddL81GdZc_C5SaXluGWGVXeV4GBRPs9V8g7_R6QIV8nXP1ES4qLnWIj7-GA8oxTFogZq_IfOM6jGNzsjHqN0ZZHHe2POFXnXalNJzXcSLVmHgodIr94ZkYq_7_SkoAfQxK1UWrz2rW-JSNpwukYd18LDg71oQV0fe7nPOXyFp9PxC0_Bs-GRRvmsUYAI3sHi0C13onc9diS9nOeihiGW5pm_eSIOLrjLwGJHp3asrbPvXPWuG8_-pQLqwGTq50sHm2gD4EA&originToLandingJobPostings=4416965217
+                        - generic [ref=e642]:
+                          - generic [ref=e643]:
+                            - figure [ref=e644]
+                            - generic [ref=e648]:
+                              - paragraph [ref=e651]:
+                                - generic [ref=e652]: Entry Level Developer
+                              - paragraph [ref=e655]: Transcend Staffing Solutions LLC. a 100% Women Owned Minority Staffing Firm!
+                              - paragraph [ref=e657]: United States (Remote)
+                          - generic [ref=e659]:
+                            - paragraph [ref=e660]:
+                              - generic [ref=e661]: Posted 46 minutes ago
+                              - text: 46 minutes ago
+                            - paragraph [ref=e662]: ·
+                            - paragraph [ref=e663]:
+                              - img [ref=e665]
+                              - text: Easy Apply
+                      - link "Quik Hire Staffing United States (Remote) Posted 9 hours ago" [ref=e668] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=a6jHGvGeQSXX%2Ff0QSSeIEQ%3D%3D&currentJobId=4416628883&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4416628883
+                        - generic [ref=e669]:
+                          - generic [ref=e670]:
+                            - figure [ref=e671]
+                            - generic [ref=e675]:
+                              - paragraph [ref=e678]:
+                                - generic [ref=e679]: Software Engineer - Entry Level (Remote)
+                              - paragraph [ref=e682]: Quik Hire Staffing
+                              - paragraph [ref=e684]: United States (Remote)
+                          - paragraph [ref=e687]:
+                            - generic [ref=e688]: Posted 9 hours ago
+                            - text: 9 hours ago
+                      - link "Riot Games Los Angeles, CA 401(k) benefit 13 school alumni work here Posted 1 day ago" [ref=e690] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&trackingId=qK5cBDRFzqny1PQfK3ma7A%3D%3D&currentJobId=4412831665&refId=ZE2iyW%2BTPgU%2FyD%2FF445hmQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4412831665
+                        - generic [ref=e691]:
+                          - generic [ref=e692]:
+                            - figure [ref=e693]
+                            - generic [ref=e694]:
+                              - generic [ref=e697]:
+                                - paragraph [ref=e700]:
+                                  - generic [ref=e703]:
+                                    - text: Software Engineer - VALORANT, Performance
+                                    - img [ref=e705]
+                                - paragraph [ref=e708]: Riot Games
+                                - paragraph [ref=e710]: Los Angeles, CA
+                              - generic [ref=e711]:
+                                - paragraph [ref=e714]: 401(k) benefit
+                                - generic [ref=e715]:
+                                  - figure [ref=e716]
+                                  - paragraph [ref=e718]: 13 school alumni work here
+                          - paragraph [ref=e720]:
+                            - generic [ref=e721]: Posted 1 day ago
+                            - text: 1 day ago
+                    - link "See more jobs like this" [ref=e722] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4384413217&currentJobId=4384413217
+                      - generic [ref=e723]:
+                        - img [ref=e724]
+                        - generic [ref=e726]: See more jobs like this
+            - complementary "Aside" [ref=e727]:
+              - generic [ref=e729]:
+                - generic [ref=e733]:
+                  - generic [ref=e734]:
+                    - paragraph [ref=e735]: Job search smarter with Premium
+                    - generic [ref=e736]:
+                      - img [ref=e737]
+                      - paragraph [ref=e740]: See jobs where you’d be a top applicant
+                    - generic [ref=e741]:
+                      - img [ref=e742]
+                      - paragraph [ref=e745]: Message hiring managers with InMail
+                    - generic [ref=e746]:
+                      - img [ref=e747]
+                      - paragraph [ref=e750]: Get personalized cover letter and resume tips
+                    - generic [ref=e751]:
+                      - img [ref=e752]
+                      - paragraph [ref=e755]: Plus! Get insider access to live talks with industry leaders.
+                    - generic [ref=e756]:
+                      - figure [ref=e757]
+                      - figure [ref=e758]
+                      - figure [ref=e759]
+                      - paragraph [ref=e760]: Kevin and millions of other members use Premium
+                    - link "Try Premium for $0" [ref=e761] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajob_right_rail_upsell%3AJob+Seeker%3AIn-Product&utype=job&referenceId=3E4irxa2QU6EcgfmRtVTbg%3D%3D&isSS=false&upsellSlotId=JOB_RIGHT_RAIL
+                      - generic [ref=e763]: Try Premium for $0
+                    - paragraph [ref=e764]: 1-month free trial. Cancel with ease. We’ll remind you 7 days before your trial ends.
+                  - button "Dismiss" [ref=e765] [cursor=pointer]:
+                    - img [ref=e767]
+                - generic [ref=e769]:
+                  - paragraph [ref=e770]: Can’t find top talent?
+                  - link "Post a job" [ref=e771] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/talent/job-posting-redirect/?trk=flagship3_job_detail
+                    - generic [ref=e773]: Post a job
+            - generic "Footer" [ref=e774]:
+              - generic [ref=e778]:
+                - generic [ref=e779]:
+                  - navigation [ref=e780]:
+                    - link "About" [ref=e781] [cursor=pointer]:
+                      - /url: https://about.linkedin.com/
+                      - paragraph [ref=e782]: About
+                    - link "Accessibility" [ref=e783] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/accessibility/
+                      - paragraph [ref=e784]: Accessibility
+                    - link "Talent Solutions" [ref=e785] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                      - paragraph [ref=e786]: Talent Solutions
+                    - link "Community Guidelines" [ref=e787] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/legal/professional-community-policies/
+                      - paragraph [ref=e788]: Community Guidelines
+                    - link "Careers" [ref=e789] [cursor=pointer]:
+                      - /url: https://careers.linkedin.com/
+                      - paragraph [ref=e790]: Careers
+                    - link "Marketing Solutions" [ref=e791] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/advertise?trk=n_nav_lms_f&src=li-footer
+                      - paragraph [ref=e792]: Marketing Solutions
+                    - button "Privacy & Terms" [ref=e793] [cursor=pointer]:
+                      - generic [ref=e794]:
+                        - paragraph [ref=e795]: Privacy & Terms
+                        - img [ref=e796]
+                    - link "Ad Choices" [ref=e798] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+                      - paragraph [ref=e799]: Ad Choices
+                    - link "Advertising" [ref=e800] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+                      - paragraph [ref=e801]: Advertising
+                    - link "Sales Solutions" [ref=e802] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                      - paragraph [ref=e803]: Sales Solutions
+                    - link "Mobile" [ref=e804] [cursor=pointer]:
+                      - /url: https://mobile.linkedin.com/
+                      - paragraph [ref=e805]: Mobile
+                    - link "Small Business" [ref=e806] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/grow?src=li-footer
+                      - paragraph [ref=e807]: Small Business
+                    - link "Safety Center" [ref=e808] [cursor=pointer]:
+                      - /url: https://safety.linkedin.com/
+                      - paragraph [ref=e809]: Safety Center
+                  - paragraph [ref=e811]: LinkedIn Corporation © 2026
+                - generic [ref=e812]:
+                  - list [ref=e813]:
+                    - listitem [ref=e814]:
+                      - generic [ref=e815]:
+                        - img [ref=e816]
+                        - generic [ref=e818]:
+                          - link "Questions?" [ref=e819] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/
+                            - paragraph [ref=e820]: Questions?
+                          - paragraph [ref=e821]: Visit our Help Center.
+                    - listitem [ref=e822]:
+                      - generic [ref=e823]:
+                        - img [ref=e824]
+                        - generic [ref=e826]:
+                          - link "Manage your account and privacy" [ref=e827] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/mypreferences/d/
+                            - paragraph [ref=e828]: Manage your account and privacy
+                          - paragraph [ref=e829]: Go to your Settings.
+                    - listitem [ref=e830]:
+                      - generic [ref=e831]:
+                        - img [ref=e832]
+                        - generic [ref=e834]:
+                          - link "Recommendation transparency" [ref=e835] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+                            - paragraph [ref=e836]: Recommendation transparency
+                          - paragraph [ref=e837]: Learn more about Recommended Content.
+                  - generic [ref=e839]:
+                    - paragraph [ref=e841]: Select language
+                    - generic [ref=e842]:
+                      - combobox "Select language" [ref=e843] [cursor=pointer]:
+                        - option "العربية (Arabic)"
+                        - option "বাংলা (Bangla)"
+                        - option "Čeština (Czech)"
+                        - option "Dansk (Danish)"
+                        - option "Deutsch (German)"
+                        - option "Ελληνικά (Greek)"
+                        - option "English (English)" [selected]
+                        - option "Español (Spanish)"
+                        - option "فارسی (Persian)"
+                        - option "Suomi (Finnish)"
+                        - option "Français (French)"
+                        - option "हिंदी (Hindi)"
+                        - option "Magyar (Hungarian)"
+                        - option "Bahasa Indonesia (Indonesian)"
+                        - option "Italiano (Italian)"
+                        - option "עברית (Hebrew)"
+                        - option "日本語 (Japanese)"
+                        - option "한국어 (Korean)"
+                        - option "मराठी (Marathi)"
+                        - option "Bahasa Malaysia (Malay)"
+                        - option "Nederlands (Dutch)"
+                        - option "Norsk (Norwegian)"
+                        - option "ਪੰਜਾਬੀ (Punjabi)"
+                        - option "Polski (Polish)"
+                        - option "Português (Portuguese)"
+                        - option "Română (Romanian)"
+                        - option "Русский (Russian)"
+                        - option "Svenska (Swedish)"
+                        - option "తెలుగు (Telugu)"
+                        - option "ภาษาไทย (Thai)"
+                        - option "Tagalog (Tagalog)"
+                        - option "Türkçe (Turkish)"
+                        - option "Українська (Ukrainian)"
+                        - option "Tiếng Việt (Vietnamese)"
+                        - option "简体中文 (Chinese (Simplified))"
+                        - option "正體中文 (Chinese (Traditional))"
+                      - img
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - complementary:
+            - generic [ref=e846]:
+              - generic [ref=e848] [cursor=pointer]:
+                - generic [ref=e849]:
+                  - img "Igor Janotti" [ref=e850]
+                  - generic [ref=e852]: Status is online
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e853]:
+                  - generic [ref=e854]:
+                    - generic [ref=e855]: Messaging
+                    - generic [ref=e856]: You are on the messaging overlay. Press enter to open the list of conversations.
+              - generic [ref=e857]:
+                - button "Open messenger dropdown menu" [ref=e859] [cursor=pointer]:
+                  - img "Open messenger dropdown menu" [ref=e860]
+                - button "Compose message" [ref=e863] [cursor=pointer]:
+                  - img [ref=e864]
+                  - generic [ref=e866]: Compose message
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e867] [cursor=pointer]:
+                  - img [ref=e868]
+                  - generic [ref=e870]: You are on the messaging overlay. Press enter to open the list of conversations.
+          - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe [ref=e844]:
+    - generic [active] [ref=f17e12]:
+      - generic:
+        - region "Toast message":
+          - heading "0 notifications total" [level=2] [ref=f17e14]
+          - alert
+      - region [ref=f17e15]
+      - generic [ref=f17e16]:
+        - generic [ref=f17e18]:
+          - button "Skip to search" [ref=f17e19] [cursor=pointer]:
+            - generic [ref=f17e20]: Skip to search
+          - button "Skip to main content" [ref=f17e21] [cursor=pointer]:
+            - generic [ref=f17e22]: Skip to main content
+          - button "Keyboard shortcuts" [ref=f17e23] [cursor=pointer]:
+            - generic [ref=f17e24]: Keyboard shortcuts
+          - button "Close jump menu" [ref=f17e25] [cursor=pointer]:
+            - img [ref=f17e26]
+            - generic [ref=f17e28]: Close jump menu
+        - banner "Global Navigation" [ref=f17e29]:
+          - generic [ref=f17e30]:
+            - link "LinkedIn" [ref=f17e31] [cursor=pointer]:
+              - /url: https://www.linkedin.com/feed/?nis=true
+              - img "LinkedIn" [ref=f17e34]:
+                - img [ref=f17e35]
+            - generic [ref=f17e39]:
+              - combobox "I’m looking for..." [ref=f17e40]
+              - generic:
+                - img
+            - navigation "Primary Navigation" [ref=f17e41]:
+              - list [ref=f17e42]:
+                - listitem [ref=f17e43]:
+                  - link "new feed updates notifications Home" [ref=f17e44] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/feed/
+                    - generic [ref=f17e45]:
+                      - generic [ref=f17e48]: new feed updates notifications
+                      - img [ref=f17e52]
+                    - generic "Home" [ref=f17e54]
+                - listitem [ref=f17e55]:
+                  - link "My Network" [ref=f17e56] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork/?
+                    - img [ref=f17e60]
+                    - generic "My Network" [ref=f17e62]
+                - listitem [ref=f17e63]:
+                  - link "Jobs" [ref=f17e64] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/?
+                    - img [ref=f17e68]
+                    - generic "Jobs" [ref=f17e70]
+                - listitem [ref=f17e71]:
+                  - link "Messaging" [ref=f17e72] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/?
+                    - img [ref=f17e76]
+                    - generic "Messaging" [ref=f17e78]
+                - listitem [ref=f17e79]:
+                  - link "16 new notifications Notifications" [ref=f17e80] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/?
+                    - generic [ref=f17e81]:
+                      - generic [ref=f17e82]:
+                        - generic [ref=f17e83]: "16"
+                        - generic [ref=f17e84]: 16 new notifications
+                      - img [ref=f17e88]
+                    - generic "Notifications" [ref=f17e90]
+                - listitem [ref=f17e91]:
+                  - button "Igor Janotti Me" [ref=f17e93] [cursor=pointer]:
+                    - img "Igor Janotti" [ref=f17e94]
+                    - generic [ref=f17e95]:
+                      - text: Me
+                      - img [ref=f17e96]
+                - listitem [ref=f17e98]:
+                  - button "For Business" [ref=f17e100] [cursor=pointer]:
+                    - img [ref=f17e104]
+                    - generic "For Business" [ref=f17e106]:
+                      - text: For Business
+                      - img [ref=f17e107]
+                - listitem [ref=f17e109]:
+                  - link "Try Premium for $0" [ref=f17e111] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=f17e112]:
+                      - img [ref=f17e113]
+                      - generic [ref=f17e115]: Try Premium for $0

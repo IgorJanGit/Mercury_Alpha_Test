@@ -1,0 +1,39 @@
+name: "AI-Powered CLI Tooling"
+dates: "TODO: add project dates"
+link: "TODO: add GitHub or live URL if available"
+type: "personal"
+summary: >-
+  A structured command-line tooling system with AI-driven command execution, input validation,
+  and deterministic behavior designed for safe and predictable system interaction.
+
+tech_stack:
+  languages: ["Python"]
+  frameworks: []
+  infrastructure: []
+
+contributions:
+  - "Developed structured command execution system with validation logic for deterministic behavior"
+  - "Focused on safe execution patterns and predictable system interaction with AI-generated commands"
+
+bullets:
+  - "Developed structured command execution system with validation and deterministic behavior"
+  - "Focused on safe execution and predictable system interaction"
+
+bullet_variants:
+  technical:
+    - "Built Python CLI tooling system with structured command parsing and validation layer to ensure deterministic execution of AI-generated instructions"
+    - "Engineered safe execution pipeline with input validation and controlled system interaction, preventing unintended side effects from AI-driven command generation"
+  impact:
+    - "Improved reliability of AI-generated command execution by enforcing structured validation and deterministic behavior before system interaction"
+    - "Reduced risk of unsafe system modifications by designing a controlled execution layer between AI outputs and system calls"
+  leadership:
+    - "Sole developer of AI-powered CLI tooling — designed validation architecture and safe execution patterns end to end"
+    - "Made design decisions around safety and predictability constraints for AI command execution, prioritizing controlled system interaction over flexibility"
+
+keywords:
+  - "Python"
+  - "CLI"
+  - "AI tool use"
+  - "Systems Programming"
+  - "backend engineer"
+  - "systems programmer"

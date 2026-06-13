@@ -1,0 +1,41 @@
+name: "Cloud-Based License Plate Processing System"
+dates: "TODO: add project dates"
+link: "TODO: add GitHub or live URL if available"
+type: "personal"
+summary: >-
+  A distributed event-driven pipeline built on AWS for real-time license plate image ingestion,
+  processing, and storage using asynchronous workflows across multiple cloud services.
+
+tech_stack:
+  languages: ["C#"]
+  frameworks: []
+  infrastructure: ["AWS Lambda", "AWS DynamoDB", "AWS S3", "AWS SNS"]
+
+contributions:
+  - "Designed the distributed event-driven pipeline architecture using AWS services for real-time data processing"
+  - "Built asynchronous workflows coordinating ingestion, processing, and storage across multiple AWS services"
+
+bullets:
+  - "Designed distributed event-driven pipeline using AWS services for real-time data processing"
+  - "Built asynchronous workflows for ingestion, processing, and storage across multiple services"
+
+bullet_variants:
+  technical:
+    - "Designed distributed event-driven pipeline in C# using AWS Lambda, S3, SNS, and DynamoDB to process license plate images in real time"
+    - "Built asynchronous multi-stage workflows coordinating image ingestion, processing, and persistence across decoupled AWS services using event triggers"
+  impact:
+    - "Delivered real-time license plate processing pipeline on AWS, enabling scalable image ingestion and storage without synchronous bottlenecks"
+    - "Reduced processing coupling by building asynchronous event-driven workflows, improving fault isolation across ingestion, processing, and storage stages"
+  leadership:
+    - "Sole architect and developer of cloud license plate processing pipeline — made all infrastructure and workflow design decisions using AWS managed services"
+    - "Designed end-to-end asynchronous pipeline architecture, selecting AWS Lambda and SNS event triggers to decouple processing stages and improve scalability"
+
+keywords:
+  - "C#"
+  - "AWS"
+  - "AWS Lambda"
+  - "Event-Driven Architecture"
+  - "Distributed Systems"
+  - "backend engineer"
+  - "cloud engineer"
+  - "systems programmer"

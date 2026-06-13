@@ -1,63 +1,68 @@
-# Skills Knowledge Base — CUSTOMIZE THIS
+# Skills Knowledge Base
 # Proficiency levels: expert, advanced, intermediate
 # The build agent uses this to curate skills sections per job posting
 
 languages:
-  - name: TypeScript
+  - name: C/C++
     proficiency: expert
-    notes: >-
-      Describe where and how you've used this language.
-
   - name: Python
     proficiency: advanced
-    notes: >-
-      Describe where and how you've used this language.
-
-  # Add more languages...
+  - name: C#
+    proficiency: intermediate
+  - name: Java
+    proficiency: intermediate
 
 frameworks_and_libraries:
-  frontend:
-    - name: React
-      proficiency: expert
-      notes: >-
-        Describe your experience with this framework.
-    # Add more...
-
-  backend:
-    - name: Express
+  ai_and_ml:
+    - name: Pydantic AI
       proficiency: advanced
-      notes: >-
-        Describe your experience.
-    # Add more...
-
-  # Add more categories: orm_and_database, ai_and_ml, testing, etc.
+  other:
+    - name: Node.js
+      proficiency: intermediate
 
 tools_and_platforms:
   cloud:
     - name: AWS Lambda
       proficiency: advanced
-      notes: >-
-        Describe your experience.
-    # Add more...
-
-  databases:
-    - name: PostgreSQL
+    - name: AWS DynamoDB
       proficiency: advanced
-      notes: >-
-        Describe your experience.
-    # Add more...
-
-  # Add more categories: devops, platforms, other_tools, etc.
+    - name: AWS S3
+      proficiency: advanced
+    - name: AWS SNS
+      proficiency: intermediate
+  databases:
+    - name: MySQL
+      proficiency: intermediate
+    - name: MongoDB
+      proficiency: intermediate
+  devops:
+    - name: Docker
+      proficiency: intermediate
+    - name: Linux
+      proficiency: advanced
+    - name: Git
+      proficiency: advanced
+  other_tools:
+    - name: GDB
+      proficiency: intermediate
 
 concepts:
   architecture:
+    - "Distributed Systems"
+    - "Event-Driven Architecture"
     - "Microservices Architecture"
     - "Serverless Architecture"
-    # Add more...
-
-  design_patterns:
-    - "Repository Pattern"
-    - "Dependency Injection"
-    # Add more...
-
-  # Add more categories: principles, methodologies, data_and_ai, etc.
+  systems:
+    - "Concurrent Programming"
+    - "Operating Systems Concepts"
+    - "Memory Management"
+    - "Performance Optimization"
+  networking:
+    - "TCP/IP"
+    - "Networked Services"
+    - "BACnet Device Communication"
+  core:
+    - "Data Structures"
+    - "Algorithms"
+    - "Debugging"
+    - "Fault Tolerance"

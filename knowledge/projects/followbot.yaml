@@ -1,0 +1,40 @@
+name: "FollowBot Companion Robot"
+dates: "TODO: add project dates"
+link: "TODO: add GitHub or live URL if available"
+type: "capstone"  # personal, professional, open-source
+summary: >-
+  A real-time companion robot with sensor-driven navigation and control logic, implementing
+  feedback loops between hardware inputs and system state for responsive autonomous behavior.
+
+tech_stack:
+  languages: ["C++", "Python"]
+  frameworks: []
+  infrastructure: []
+
+contributions:
+  - "Implemented real-time navigation and control logic with sensor-driven feedback loops"
+  - "Built communication layer between hardware sensor inputs and system state for responsive behavior"
+
+bullets:
+  - "Implemented real-time navigation and control logic with sensor-driven feedback loops"
+  - "Built communication between hardware inputs and system state for responsive behavior"
+
+bullet_variants:
+  technical:
+    - "Implemented real-time navigation and motor control logic in C++ using sensor-driven feedback loops for continuous position correction and obstacle response"
+    - "Built hardware communication layer bridging sensor input signals to system state transitions, enabling low-latency behavioral response in C++ and Python"
+  impact:
+    - "Achieved responsive autonomous following behavior by implementing closed-loop control with real-time sensor feedback and fast state updates"
+    - "Improved robot behavioral consistency by building a reliable hardware-to-system-state communication layer that reduced input latency and missed signals"
+  leadership:
+    - "Designed and implemented full control stack for FollowBot — from sensor input handling through navigation logic and state management — working end to end in C++ and Python"
+    - "Owned hardware integration architecture, defining the communication protocol between physical sensor inputs and software system state"
+
+keywords:
+  - "C++"
+  - "Python"
+  - "Robotics"
+  - "Embedded Systems"
+  - "Real-Time Systems"
+  - "systems programmer"
+  - "embedded engineer"

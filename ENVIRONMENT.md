@@ -52,7 +52,7 @@ These are installed automatically by `setup.sh`. For manual installation:
 # Chrome (for browser automation)
 wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
 echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list
-sudo apt-get update && sudo apt-get install -y google-chrome-stable
+sudo apt-get update && sudo apt-get install -y google-chrome-stable 6 
 
 # Xvfb (required by the multiplexer for headless probe instances — even in --headed mode)
 sudo apt-get install -y xvfb
@@ -301,7 +301,7 @@ python scripts/pipeline 10
 # Step by step
 python scripts/pipeline scout 15     # Find 15 jobs
 python scripts/pipeline status       # Review what was found
-python scripts/pipeline build        # Build applications for all scouted
+dir        # Build applications for all scouted
 python scripts/pipeline submit       # Submit all built applications
 
 # Monitor

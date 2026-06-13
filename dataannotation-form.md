@@ -1,0 +1,32 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - img [ref=e7]
+    - generic [ref=e21]:
+      - paragraph [ref=e22]: “I get to apply my expertise to problems that actually matter- on my own schedule, without anyone slowing me down.”
+      - generic [ref=e23]:
+        - paragraph [ref=e24]: Silvia
+        - paragraph [ref=e25]: Research Scientist
+  - generic [ref=e26]:
+    - generic [ref=e29]:
+      - img "DataAnnotation" [ref=e30]
+      - generic [ref=e32]:
+        - heading "Apply now as a Full Stack Engineer - AI Trainer" [level=1] [ref=e33]
+        - paragraph [ref=e34]: Start your application and complete the Starter Assessment.
+      - generic [ref=e35]:
+        - button "Continue with Email" [ref=e36] [cursor=pointer]:
+          - img [ref=e37]
+          - generic [ref=e38]: Continue with Email
+        - button "Continue with Google" [ref=e41] [cursor=pointer]:
+          - img [ref=e42]
+          - text: Continue with Google
+      - paragraph [ref=e47]:
+        - text: Do you already have an account?
+        - link "Sign in" [ref=e48] [cursor=pointer]:
+          - /url: /users/sign_in
+    - generic [ref=e50]:
+      - link "Terms of Use" [ref=e51] [cursor=pointer]:
+        - /url: https://app.dataannotation.tech/contract/43
+      - link "Privacy Policy" [ref=e53] [cursor=pointer]:
+        - /url: https://app.dataannotation.tech/contract/45
+      - link "Cookie Policy" [ref=e55] [cursor=pointer]:
+        - /url: https://app.dataannotation.tech/contract/47

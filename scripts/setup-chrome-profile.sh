@@ -42,9 +42,16 @@ echo "Log into your job sites (LinkedIn, Indeed, Upwork, etc.)"
 echo "Then close Chrome to save the profile."
 echo ""
 
+if [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ]; then
+        echo "Error: no desktop display detected (DISPLAY/WAYLAND_DISPLAY unset)."
+        echo "Run this from a desktop terminal session, then try again."
+        exit 1
+fi
+
 google-chrome-stable --user-data-dir="$PROFILE_DIR" \
+    --new-window \
   --no-first-run \
   --no-default-browser-check \
   "https://www.linkedin.com/login" \
   "https://secure.indeed.com/auth" \
-  "https://www.upwork.com/ab/account-security/login" 2>/dev/null
+    "https://www.upwork.com/ab/account-security/login"

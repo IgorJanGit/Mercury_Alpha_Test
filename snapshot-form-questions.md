@@ -1,0 +1,1329 @@
+- generic [ref=e2]:
+  - heading "0 notifications" [level=2] [ref=e3]
+  - generic [ref=e4]:
+    - generic:
+      - button [ref=e5] [cursor=pointer]:
+        - generic [ref=e7]: Skip to main content
+      - button [ref=e8] [cursor=pointer]:
+        - img [ref=e10]
+    - generic [ref=e12]:
+      - banner [ref=e14]:
+        - generic [ref=e17]:
+          - button "LinkedIn" [ref=e18] [cursor=pointer]:
+            - img "LinkedIn" [ref=e19]
+          - generic [ref=e21]:
+            - status [ref=e22]
+            - search [ref=e23]:
+              - generic [ref=e24]:
+                - img [ref=e26]
+                - textbox "Search" [ref=e28]
+          - generic [ref=e30]:
+            - generic [ref=e528]:
+              - figure [ref=e529]
+              - figure [ref=e530]
+            - navigation [ref=e34]:
+              - list [ref=e35]:
+                - listitem [ref=e36]:
+                  - button "Home, 1 new notification" [ref=e37] [cursor=pointer]:
+                    - img [ref=e39]
+                    - generic [ref=e43]: Home
+                - listitem [ref=e44]:
+                  - link "My Network, 0 new notifications" [ref=e45] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork
+                    - img [ref=e47]
+                    - generic [ref=e50]: My Network
+                - listitem [ref=e51]:
+                  - link "Jobs, 0 new notifications" [ref=e52] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/
+                    - img [ref=e54]
+                    - generic [ref=e57]: Jobs
+                - listitem [ref=e58]:
+                  - link "Messaging, 1 new notification" [ref=e59] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/
+                    - generic [ref=e60]:
+                      - img [ref=e61]
+                      - generic [ref=e63]: "1"
+                    - generic [ref=e65]: Messaging
+                - listitem [ref=e66]:
+                  - link "Notifications, 16 new notifications" [ref=e67] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/
+                    - generic [ref=e68]:
+                      - img [ref=e69]
+                      - generic [ref=e71]: "16"
+                    - generic [ref=e73]: Notifications
+                - listitem [ref=e74]:
+                  - button "Me" [ref=e75] [cursor=pointer]:
+                    - figure [ref=e77]
+                    - generic [ref=e79]:
+                      - text: Me
+                      - img [ref=e80]
+            - generic [ref=e83]:
+              - navigation [ref=e84]:
+                - list [ref=e85]:
+                  - listitem [ref=e86]:
+                    - button "For Business" [ref=e87] [cursor=pointer]:
+                      - img [ref=e89]
+                      - generic [ref=e92]:
+                        - text: For Business
+                        - img [ref=e93]
+              - link "Try Premium for $0" [ref=e96] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+                - generic [ref=e97]:
+                  - img [ref=e98]
+                  - paragraph [ref=e104]: Try Premium for $0
+      - generic [ref=e106]:
+        - toolbar
+        - main [ref=e107]:
+          - generic [ref=e109]:
+            - region "Primary content" [ref=e110]:
+              - generic [ref=e113]:
+                - generic [ref=e118]:
+                  - generic [ref=e119]:
+                    - generic [ref=e120]:
+                      - link "Company, TikTok." [ref=e122] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/tiktok/life/
+                        - generic "Company, TikTok." [ref=e123]:
+                          - figure [ref=e124]:
+                            - img "Company logo for, TikTok." [ref=e125]
+                          - paragraph [ref=e126]:
+                            - link "TikTok" [ref=e127]:
+                              - /url: https://www.linkedin.com/company/tiktok/life/
+                      - button "More options" [ref=e128] [cursor=pointer]:
+                        - img [ref=e130]
+                    - paragraph [ref=e134]:
+                      - text: Research Scientist, Generative AI - Seattle
+                      - link "Verified job" [ref=e135] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Verified job" [ref=e136]:
+                          - img [ref=e137]
+                    - paragraph [ref=e139]: Seattle, WA · 1 week ago · 66 applicants
+                    - paragraph [ref=e141]:
+                      - generic [ref=e142]:
+                        - text: Promoted by hirer ·
+                        - strong [ref=e143]: Actively reviewing applicants
+                  - generic [ref=e144]:
+                    - link "On-site" [ref=e146] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4416314827/
+                      - generic [ref=e148]: On-site
+                    - link "Full-time" [ref=e150] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4416314827/
+                      - generic [ref=e152]: Full-time
+                  - generic [ref=e157]:
+                    - link "Easy Apply to this job" [ref=e159] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4416314827/apply/?openSDUIApplyFlow=true&trackingId=Kh3I3OvKTWSjF5aLBNTFjw%3D%3D
+                      - generic [ref=e160]:
+                        - img [ref=e161]
+                        - generic [ref=e163]: Easy Apply
+                    - button "Save the job" [ref=e165] [cursor=pointer]:
+                      - generic [ref=e167]: Save
+                - generic [ref=e168]:
+                  - generic [ref=e173]:
+                    - heading "Use AI to assess how you fit" [level=2] [ref=e175]
+                    - paragraph [ref=e178]:
+                      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                      - link "Try Premium for $0" [ref=e179] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=aZpr3MrEQqC9VOaZt7YqNA%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                    - list [ref=e186]:
+                      - listitem [ref=e187]:
+                        - link "Show match details" [ref=e189] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A1790166bc1642ddea8e437b1aaa3b020b69c14e79b516758309e6e34cd10668c%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A1790166bc1642ddea8e437b1aaa3b020b69c14e79b516758309e6e34cd10668c&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=aASYQgXWQaSW8g8TJPtSmw%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2CjobPostingId%7E%3A4416314827%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4416314827
+                          - generic [ref=e190]:
+                            - img [ref=e191]
+                            - paragraph [ref=e193]: Show match details
+                      - listitem [ref=e194]:
+                        - link "Tailor my resume" [ref=e196] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A1790166bc1642ddea8e437b1aaa3b020b69c14e79b516758309e6e34cd10668c%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A1790166bc1642ddea8e437b1aaa3b020b69c14e79b516758309e6e34cd10668c&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=1u02iYz2Sl%2BfPNn8jUXMfw%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2CjobPostingId%7E%3A4416314827%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4416314827
+                          - generic [ref=e197]:
+                            - img [ref=e198]
+                            - paragraph [ref=e200]: Tailor my resume
+                      - listitem [ref=e201]:
+                        - link "Help me stand out" [ref=e203] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A1790166bc1642ddea8e437b1aaa3b020b69c14e79b516758309e6e34cd10668c%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A1790166bc1642ddea8e437b1aaa3b020b69c14e79b516758309e6e34cd10668c&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=Szz%2FYR42RK2hhowvvcfs4g%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2CjobPostingId%7E%3A4416314827%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4416314827
+                          - generic [ref=e204]:
+                            - img [ref=e205]
+                            - paragraph [ref=e207]: Help me stand out
+                  - generic [ref=e215]:
+                    - heading "People you can reach out to" [level=2] [ref=e216]
+                    - generic [ref=e218]:
+                      - link "Trenton Miller • 3rd+ Recruiting Operations Leader School alum from Bellevue College" [ref=e219] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/trentjmiller/
+                        - generic [ref=e220]:
+                          - figure [ref=e221]
+                          - generic [ref=e228]:
+                            - generic [ref=e229]:
+                              - paragraph [ref=e231]:
+                                - generic [ref=e232]:
+                                  - link "Trenton Miller" [ref=e233]:
+                                    - /url: https://www.linkedin.com/in/trentjmiller/
+                                  - img [ref=e235]
+                              - paragraph [ref=e237]: • 3rd+
+                            - paragraph [ref=e239]: Recruiting Operations Leader
+                            - paragraph [ref=e240]: School alum from Bellevue College
+                      - button "Invite Trenton Miller to connect" [ref=e244] [cursor=pointer]:
+                        - generic [ref=e247]: Connect
+                  - generic [ref=e253]:
+                    - heading "About the job" [level=2] [ref=e255]
+                    - paragraph [ref=e256]:
+                      - generic [ref=e257]:
+                        - strong [ref=e258]: Responsibilities
+                        - text: Intelligent Creation team focuses on conducting cutting-edge research and development in the area of Computer Vision, Computer Graphics, and particularly Generative AI. We continuously transfer innovative technologies to TikTok products, and inspire TikTok users' creativity. We are looking for talents at all levels to join us on this exciting journey!
+                        - text: "Responsibilities:"
+                        - text: •Conduct cutting-edge research and development in computer vision, generative AI and other related fields;
+                        - text: •Transfer advanced technologies to TikTok products;
+                        - text: •Explore new products with artificial intelligence technology at its core.
+                        - strong [ref=e260]: Qualifications
+                        - text: Minimum Qualifications
+                        - text: "1. 3+ years of research and practical experience in one or more areas of computer vision, including but not limited to (preferring candidates with publications in venues such as CVPR, ICCV, SIGGRAPH, NeurIPS):"
+                        - text: "- Generative models, world models, diffusion models, GAN"
+                        - text: "- Image and video synthesis/manipulation/editing"
+                        - text: "- Multi-modality, vision and language, generative human, neural motion synthesis"
+                        - text: "- Image and video understanding, human modeling (2D and 3D pose estimation, hand pose estimation, human shape estimation)"
+                        - text: "- Facial analysis"
+                        - text: 2. Highly competent in algorithms and programming; Strong coding skills in C/C++ and Python.
+                        - strong [ref=e261]: About TikTok
+                        - text: TikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.
+                        - strong [ref=e262]: Why Join Us
+                        - text: Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.
+                        - text: We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.
+                        - text: Diversity & Inclusion
+                        - text: TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.
+                        - strong [ref=e263]: TikTok Accommodation
+                        - text: TikTok is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request
+                        - strong [ref=e264]: Job Information
+                        - text: 【For Pay Transparency】Compensation Description (Annually)
+                        - text: The base salary range for this position in the selected city is $202160 - $368220 annually.
+                        - text: Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.
+                        - text: Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).
+                        - text: The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
+                        - text: "For Los Angeles County (unincorporated) Candidates:"
+                        - text: "Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:"
+                        - text: 1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;
+                        - text: 2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and
+                        - text: 3. Exercising sound judgment.
+                        - button:
+                          - generic [ref=e266] [cursor=pointer]: … more
+                    - paragraph [ref=e267]: Benefits found in job post
+                    - paragraph [ref=e268]: 401(k), Vision insurance, Disability insurance
+                  - generic [ref=e273]:
+                    - heading "Set alert for similar jobs" [level=2] [ref=e274]
+                    - generic [ref=e275]:
+                      - paragraph [ref=e276]: Artificial Intelligence Researcher, Seattle, Washington, United States
+                      - switch "Tap to toggle setting" [ref=e277] [cursor=pointer]:
+                        - generic [ref=e278]:
+                          - generic:
+                            - paragraph
+                          - generic [ref=e279]:
+                            - generic [ref=e280]: "Off"
+                            - generic [ref=e281]:
+                              - switch
+                  - generic [ref=e290]:
+                    - generic [ref=e291]:
+                      - img "Put your best foot forward with your application" [ref=e292]
+                      - generic [ref=e302]:
+                        - heading "Put your best foot forward with your application" [level=2] [ref=e303]
+                        - paragraph [ref=e304]: Hire a resume writer
+                    - link "Get a resume review" [ref=e305] [cursor=pointer]:
+                      - /url: /service-marketplace/create-project/?legoTrackingToken=0NfmlWqldVomNMsSBA9z0Kc3RBsCZzkTsCfn9xk6NBkDsCfmhLjmNBkDsCcjRApnhPpnlNpl9JtmUCjkZ4jA5ifnB2sClAsAZQpmtAqnsCrSRLsD1vsClArCBCrT9MnTdIqm5QpmhvoCZGgjcBsS9LqzRAinhBpShFtOoMfmVLqnhFsSZgt6lDp6BT9z0Kc3RBsCZzkT9D9zROol1Ipl9OpOoZp6Zdr6lisCsCd3RKrSBQqndLk71RrT9D9zkZp6lQsSlRsmlirnles7lLsCsCc39Kqj5vsClArCBCrT9Mfmh9s7lLsCsCjAZ9l4BjjR0Zuk9OpmhOrOpQr7lxpClAfmh9t6VBrmtBsOpIr6lPs7lvrnlFrmlOs3RAinhLr7cCt6NRompBp3RAinhRrTBxr2pPr6Bxt6lAnS9LqBYPs6BEsStxr6pvp3RBrm5epmtxs2pyrSEZp4BMs64CcPAVejwOfmh9rCZFsT9BtyoSe3cMcjoTdjsNfmh9tioMom9yoP0UdzsNpz4JcPoPoiQUpC4Qbj5BozwJdPhBp3hye3cZp4BQu6lQrCZz&trk=profinder_neptune_jobdetails_rotation_with_premium&careerCoaching=true
+                      - generic [ref=e307]: Get a resume review
+                  - generic [ref=e316]:
+                    - paragraph [ref=e318]: Job search faster with Premium
+                    - paragraph [ref=e319]: Access company insights like strategic priorities, headcount trends, and more
+                    - generic [ref=e320]:
+                      - figure [ref=e321]
+                      - figure [ref=e328]
+                      - figure [ref=e335]
+                      - paragraph [ref=e342]: Millions of members use Premium
+                    - link "Try Premium for $0" [ref=e343] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajdp_aiq_company_insights_static%3AJob+Seeker%3AIn-Product&utype=job&referenceId=GtlvWOwJTFiA7motOTMXbw%3D%3D&isSS=false&upsellSlotId=JDP_AIQ_COMPANY_INSIGHTS_STATIC
+                      - generic [ref=e345]: Try Premium for $0
+                    - paragraph [ref=e346]: 1-month free trial with 24/7 support. Easy to cancel. We’ll remind you 7 days before your trial ends.
+                  - generic [ref=e350]:
+                    - generic [ref=e351]:
+                      - heading "About the company" [level=2] [ref=e353]
+                      - generic [ref=e354]:
+                        - generic [ref=e355]:
+                          - link "TikTok 4,270,032 followers" [ref=e356] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/tiktok/life/
+                            - generic [ref=e357]:
+                              - figure [ref=e358]
+                              - generic [ref=e365]:
+                                - paragraph [ref=e368]: TikTok
+                                - paragraph [ref=e370]: 4,270,032 followers
+                          - button "Follow" [ref=e371] [cursor=pointer]:
+                            - generic [ref=e372]:
+                              - img [ref=e373]
+                              - generic [ref=e375]: Follow
+                        - generic [ref=e376]:
+                          - paragraph [ref=e378]: Entertainment Providers
+                          - paragraph [ref=e380]: •
+                          - paragraph [ref=e382]: 10001+ employees
+                          - paragraph [ref=e384]: •
+                          - paragraph [ref=e386]: 91,691 on LinkedIn
+                        - paragraph [ref=e387]:
+                          - generic [ref=e388]: Inspire Creativity and Bring Joy
+                      - generic [ref=e391]:
+                        - generic [ref=e393]:
+                          - paragraph [ref=e394]: Interested in working with us in the future?
+                          - link "Members who share that they’re interested in a company may be 2x as likely to get a message from a recruiter than those who don’t. Learn more" [ref=e395] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1380509/
+                            - paragraph [ref=e396]:
+                              - text: Members who share that they’re interested in a company may be 2x as likely to get a message from a recruiter than those who don’t.
+                              - link "Learn more" [ref=e397]:
+                                - /url: https://www.linkedin.com/help/linkedin/answer/a1380509/
+                                - strong [ref=e398]: Learn more
+                        - button "I’m interested" [ref=e400] [cursor=pointer]:
+                          - generic [ref=e402]: I’m interested
+                    - generic [ref=e404]:
+                      - heading "Company photos" [level=2] [ref=e405]
+                      - generic [ref=e410]:
+                        - list [ref=e411]:
+                          - list [ref=e412]:
+                            - listitem [ref=e413]:
+                              - link "View company photo" [ref=e414] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4416314827/
+                                - generic "View company photo" [ref=e415]:
+                                  - figure [ref=e417]
+                            - listitem [ref=e418]:
+                              - link "View company photo" [ref=e419] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4416314827/
+                                - generic "View company photo" [ref=e420]:
+                                  - figure [ref=e422]
+                            - listitem [ref=e423]:
+                              - link "View company photo" [ref=e424] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4416314827/
+                                - generic "View company photo" [ref=e425]:
+                                  - figure [ref=e427]
+                            - listitem [ref=e428]:
+                              - link "View company photo" [ref=e429] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4416314827/
+                                - generic "View company photo" [ref=e430]:
+                                  - figure [ref=e432]
+                        - button "Next" [ref=e433] [cursor=pointer]:
+                          - img [ref=e435]
+                    - link "Show more" [ref=e437] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/tiktok/life/
+                      - generic [ref=e438]:
+                        - img [ref=e439]
+                        - generic [ref=e441]: Show more
+                  - generic [ref=e532]:
+                    - heading "More jobs" [level=2] [ref=e533]
+                    - generic [ref=e534]:
+                      - link "ElastixAI Seattle, WA (Hybrid) 1 benefit Promoted · Posted 3 weeks ago" [ref=e536] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=W60lP8mSa5v7Va0SOabAwQ%3D%3D&currentJobId=4407625855&eBP=CwEAAAGea7qwoA8jTwkDKQReJXyA_5vH6USOiGG3mqdf7Rrks-jl68DkxmLzDyUEK4sARdrlytfvUqcOUtARf-PZJNe_L-7g4HQAoIk7p3KM06s-HVk7GDaKw0tTqNJlO09sQ9gYSn-reOUR3pzbgxf28JSgyBfoG1_ccCHe2MN_EC5h_v9ZNDTWrpnh7G49vqRxacKSl7LXptBHOC-iatahU2fbdlDeWWeTJis1Q7YZT6rsg6wC8qOhSZj3x9VZMqYyn8QBwAT7emUVleOadE6Tupu2yaa1TAlYxee9iRE1xiOlfCCAkHT94EMyvNiHj0_1pg8nZSmQQyMayWDm66ysZB6DGP9xU6emeEmrinJwjgL7MuiNomNf93_6vNz5-iEin4s7A_coElGl8naJHHPmFmznWrFFKT67_4kcgcLVPBprqiqYvgqywmcCis60AvWiCgWgEn8wb_mqc0rozeiFoO_OwCvQGe1JShg3bVEsByB1mkB74g&originToLandingJobPostings=4407625855
+                        - generic [ref=e537]:
+                          - generic [ref=e538]:
+                            - figure [ref=e539]
+                            - generic [ref=e540]:
+                              - generic [ref=e543]:
+                                - paragraph [ref=e546]:
+                                  - generic [ref=e547]: Machine Learning Research Scientist
+                                - paragraph [ref=e550]: ElastixAI
+                                - paragraph [ref=e552]: Seattle, WA (Hybrid)
+                              - paragraph [ref=e556]: 1 benefit
+                          - generic [ref=e557]:
+                            - paragraph [ref=e558]: Promoted
+                            - paragraph [ref=e559]: ·
+                            - paragraph [ref=e560]:
+                              - generic [ref=e561]: Posted 3 weeks ago
+                              - text: 3 weeks ago
+                      - link "Meta Seattle, WA $184K/yr - $257K/yr 15 company alumni work here Promoted · Posted 2 weeks ago" [ref=e563] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=zDMVIncYzTqZLXxu6E%2BdSQ%3D%3D&currentJobId=4356753724&eBP=CwEAAAGea7qwoSdvJS3282f7aVW0Dc3LsSYkZmhpEAERmaIumGR7VXGARuikIdvJCv4IbHoYvRoRMpk4oL5Ljo5hln5gtOgNdz8Hcpw_PhFLEwUTZe0KrVK0sCGvKYoyqlgmKjgldzm9C07gVJBY3iEAqKZIUz61cZ9ES321YOsf695MxgJT-GuM9_7n4cT0Om-WhEXqFWeRWUKIzQD3dJXdabjsZVJGRKb-ZZou1OVEt-W5sJaWJbqRQJXup3igtI1HkVyQkgheyITXZQlrshZqDQgN6eK0tCwD7tM7Onr8zeEv-tf3B8P6FXqhRuVWhMw1OmFn_QtcVPSRzM2cIPnXoK6NlMiF7xh_sevnfQqqYzmoufyvkNbmekR5K6d9bP4jIZobIv3F0K6IbMc33sjsQsaHjkhvAC9YJFBPuyjLqkOoTMw3hW-RBfgNE1dl6nvgr-xyE_IRH-wqjRlTtWVNbEHwpoiJLxGYG3jqDuzDWfZjOTA&originToLandingJobPostings=4356753724
+                        - generic [ref=e564]:
+                          - generic [ref=e565]:
+                            - figure [ref=e566]
+                            - generic [ref=e567]:
+                              - generic [ref=e570]:
+                                - paragraph [ref=e573]:
+                                  - generic [ref=e576]:
+                                    - text: AI Research Scientist, Text Data Research - MSL FAIR
+                                    - img [ref=e578]
+                                - paragraph [ref=e581]: Meta
+                                - paragraph [ref=e583]: Seattle, WA
+                              - generic [ref=e584]:
+                                - paragraph [ref=e587]: $184K/yr - $257K/yr
+                                - generic [ref=e588]:
+                                  - figure [ref=e589]
+                                  - paragraph [ref=e591]: 15 company alumni work here
+                          - generic [ref=e592]:
+                            - paragraph [ref=e593]: Promoted
+                            - paragraph [ref=e594]: ·
+                            - paragraph [ref=e595]:
+                              - generic [ref=e596]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Meta Bellevue, WA $184K/yr - $257K/yr 15 company alumni work here Promoted · Posted 2 weeks ago" [ref=e598] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=BWVENvq5z9pQFJQDD8ISHg%3D%3D&currentJobId=4350145392&eBP=CwEAAAGea7qwoXjJVCzgKYwb5QP0tGxrt-JP5Lt9nfFo_XT5CYwm-hIbP3g-j-DVCiYpd73z0aVdgAdgNoBfvSJ21RZPSp0cMUFw6kCXl1VcOLViQsKUhTOdql8q-61FXA-i5SGAzS83XDl1tWfpnwVk9zcR9GPBvHCiYmv8dvfIYoeKaO_fY63S4LgVTRnDl-_04mC0wzKBG8AGy3vNqOo4feyDj_yiBHyZWjQlvTgtalEhdnuFTYt8nsn0NT9cOjz_MVc1bJtVGirk4SWEmMNAVC5cs3UVXjKCe_oVLBnmzFbHJkc_89Y9ET-V03A2eNwgY_NjqT37_GWzzsg3NYRH2k7vPLUFzchMcD30nAXZZ_shYJdt_oNPGgurLZULsC5IAcDoms-LdsW5vyaNJ9e8xoz2Pdc1ToJAZ48MS83Uea5DZdwH67sBk3kGjpHMUeGVeKIQIRGMf00wZiKkYwC99MheL0q3rXEMKhFZM7h73rFDRN_gDA&originToLandingJobPostings=4350145392
+                        - generic [ref=e599]:
+                          - generic [ref=e600]:
+                            - figure [ref=e601]
+                            - generic [ref=e602]:
+                              - generic [ref=e605]:
+                                - paragraph [ref=e608]:
+                                  - generic [ref=e611]:
+                                    - text: AI Research Scientist, Text Data Research - MSL FAIR
+                                    - img [ref=e613]
+                                - paragraph [ref=e616]: Meta
+                                - paragraph [ref=e618]: Bellevue, WA
+                              - generic [ref=e619]:
+                                - paragraph [ref=e622]: $184K/yr - $257K/yr
+                                - generic [ref=e623]:
+                                  - figure [ref=e624]
+                                  - paragraph [ref=e626]: 15 company alumni work here
+                          - generic [ref=e627]:
+                            - paragraph [ref=e628]: Promoted
+                            - paragraph [ref=e629]: ·
+                            - paragraph [ref=e630]:
+                              - generic [ref=e631]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Amazon Business Seattle, WA Medical, 401(k) Promoted · Posted 5 days ago" [ref=e633] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=uGPuFjw9hrQunPtv34Mf%2Fg%3D%3D&currentJobId=4387466095&eBP=CwEAAAGea7qwoRSpxdewHjWulSlOJXkp6vAymPdKgly6ieTlLQ6a6HPW96-4yVB1EJJWT_8vqG1rb28jCd3gh3KbGwRNoiT_KeyBhqEF5c2hcafIQEKq_aTSoCUdzCuISFa_W5E_M-0tu_PaUurR4O9Z65TkHNcGyxnTw7TGAHRAzkCpSonYz4BMZGLyKz34uLsc65XXWRWnpqXbPHS_yN1oFEqh6y6pN5VicWB-ENOP6HQnwC5aC3Nzu0FmFrD51r_x9k1KzjUaAoW_5iKBig9dBgaezmW5-ZV3sn9tmmbYdRfLYuIqS5oVfwwGRyItlbNp6TfayD90WvB6YCzPb5HmzDwCKYJHU9POC2GQJGr-80zKfRsTikNJu8sKbkuwroJUpfWSWtkLrsdMsn8VM_gczeVljmqoLmIGi4HR6zS3OqCtMfl9VjyVzhvpQgWGjov_XpSAFjs7U9WBRmrkwUGxrfp19FADXMJpOXrLxrC2kA-d&originToLandingJobPostings=4387466095
+                        - generic [ref=e634]:
+                          - generic [ref=e635]:
+                            - figure [ref=e636]
+                            - generic [ref=e637]:
+                              - generic [ref=e640]:
+                                - paragraph [ref=e643]:
+                                  - generic [ref=e646]:
+                                    - text: Applied Scientist , Amazon
+                                    - img [ref=e648]
+                                - paragraph [ref=e651]: Amazon Business
+                                - paragraph [ref=e653]: Seattle, WA
+                              - paragraph [ref=e657]: Medical, 401(k)
+                          - generic [ref=e658]:
+                            - paragraph [ref=e659]: Promoted
+                            - paragraph [ref=e660]: ·
+                            - paragraph [ref=e661]:
+                              - generic [ref=e662]: Posted 5 days ago
+                              - text: 5 days ago
+                      - link "Amazon Web Services (AWS) Seattle, WA Medical, 401(k) 12 company alumni work here Promoted · Posted 2 weeks ago" [ref=e664] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=1tfueBqUUPes7XupbZ9PUQ%3D%3D&currentJobId=4413971086&eBP=CwEAAAGea7qwoa7wsDAmoiOoJSaEECfoObrm45YiUfPHHpd1yCMdDhjVd9PjmH_jdGQBobMfDVqBdyYl0XMd9dLvrv2EgjT6u14CV0F9KdHzZEJdXK_JU59Qyo8eoy909dTANmC1khYlgIDxKwLDBCGeM1Vt1fhOfjfWPTPLAyyXYqemZyLLtsHTkOnmFYrsgweDFDyoU_415fbq20JIYJeOf3I3mOsUuBDc4OwRpt5N4yhyxQVUvrG4dSRIJkbBPkxXDA7U26QkCvDN8O6-QWak6OkYHh8GkLLzTSt93MvvxpDHDEZJ4ovFN1LuJNghwHK9SkINZx3PPEfdDKgQ5vt6SQ8EB_RjpH796GFfoJ_kxeiNbEqIaY8RcEVBshDV0Vfjot9xg0O8CnYcy8KFcNRa2htvbI637kd_96yfT_q1Ddn9ZY4e_xckgfQxdYknF1kM2PPQoOlaWxOpulCWI3ubK09W3bUwI73lrkG5ovGDRui2qeuWgA&originToLandingJobPostings=4413971086
+                        - generic [ref=e665]:
+                          - generic [ref=e666]:
+                            - figure [ref=e667]
+                            - generic [ref=e668]:
+                              - generic [ref=e671]:
+                                - paragraph [ref=e674]:
+                                  - generic [ref=e677]:
+                                    - text: Applied Scientist, Agentic Automated Reasoning Group
+                                    - img [ref=e679]
+                                - paragraph [ref=e682]: Amazon Web Services (AWS)
+                                - paragraph [ref=e684]: Seattle, WA
+                              - generic [ref=e685]:
+                                - paragraph [ref=e688]: Medical, 401(k)
+                                - generic [ref=e689]:
+                                  - figure [ref=e690]
+                                  - paragraph [ref=e692]: 12 company alumni work here
+                          - generic [ref=e693]:
+                            - paragraph [ref=e694]: Promoted
+                            - paragraph [ref=e695]: ·
+                            - paragraph [ref=e696]:
+                              - generic [ref=e697]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Amazon Bellevue, WA Medical, 401(k) 60 company alumni work here Promoted · Posted 1 week ago" [ref=e699] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=DTKFmDEBKiYlUHrSQRBHdw%3D%3D&currentJobId=4397169700&eBP=CwEAAAGea7qwoYOvyaL5K_9e9RcDdo0DNMTxCCTbTLWjShdz58iijailXMHP-O5P2tWqk5X4JEW1C_rQWq3NzkxgLm09dpDCuBLenV0rYedoWEW6bbsrcP6YRTYYCx8Hso3BJSfusANX1JdTRqHzl-0JptjBwEQqOZBI0DpfJRME6BtcLnJYOe0xHuSZlLy_KuxWXi9dCLOFp5GXAHV8U35FDYCN2qJMAHhwiskFV2SPAW63-pNdZP-xC0tLa9glSHgvyepFKQK7xKgSyf_KSaJ2VNnTPGFm1CpYiB50JzE1rqHqqzNu6YOkZPxurfn356rE7xwRsyd3bHPrbbA8JUdFetCl6NjxqvHtc0sWwR5Yv_mqcWtAQsxWGlXhh9Hl6mexGmZb1BiQHX9753xxqED79DrSIvn49mZFGbCHBQPNKcNd7VYTDOLZ4Hz-fxUXjqGawQMS5SgC0Q7cRro8OgsJGKZzrpBqiWHHIYjLo5XILksgmV4&originToLandingJobPostings=4397169700
+                        - generic [ref=e700]:
+                          - generic [ref=e701]:
+                            - figure [ref=e702]
+                            - generic [ref=e703]:
+                              - generic [ref=e706]:
+                                - paragraph [ref=e709]:
+                                  - generic [ref=e712]:
+                                    - text: Applied Scientist II, Alexa Sensitive Content Intelligence (ASCI)
+                                    - img [ref=e714]
+                                - paragraph [ref=e717]: Amazon
+                                - paragraph [ref=e719]: Bellevue, WA
+                              - generic [ref=e720]:
+                                - paragraph [ref=e723]: Medical, 401(k)
+                                - generic [ref=e724]:
+                                  - figure [ref=e725]
+                                  - paragraph [ref=e727]: 60 company alumni work here
+                          - generic [ref=e728]:
+                            - paragraph [ref=e729]: Promoted
+                            - paragraph [ref=e730]: ·
+                            - paragraph [ref=e731]:
+                              - generic [ref=e732]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Amazon Bellevue, WA Medical, 401(k) 60 company alumni work here Promoted · Posted 2 weeks ago" [ref=e734] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=t36FNEbiNuMdJ7t3tdK5Cg%3D%3D&currentJobId=4402935560&eBP=CwEAAAGea7qwocg6WjcU67swYAuVmVqQRH2iR6tNaJ83ilboIK1jsUr6VX3dJfm_msSCmVtTenvrRQ3dEQf_MiWoggz0tYBoAerG4PDVcOSC1sgIOBvpBvkbDVlxg5TRjmqzRrhPRLCoybo0MbbQg-bPuem1hRZx5PmVEhOUH7c7EFm-TPxnaiGkIHoCQyFoDoyU1dRtM_UU4gxvY-YgV_HGWP_g4YWGZLUIgPCj3Q8D-3aNzukMHof4UAFM11GBUpMAI3WqJ30uk5zpIrCtH8stLJUoKJZiSr55dSTvKm78D1_ZLAn_-aYiNsWZzOsz3csWmhgQ4_IAWraEMzOvIlUWTCJeceda9YC4A7Ka_dT2iFQv0A2SX3mcuC7gtSGajwM3AUh6xXEEeVkv1AciPDlLKBn0I0aff3ny17-HhIAbs6vp77XgSb5ACzH75nYkcjH_WLIxqIY-FQeGrm8MniaHyKmlc91qUUtZSgxBj2wCaxsrR5k&originToLandingJobPostings=4402935560
+                        - generic [ref=e735]:
+                          - generic [ref=e736]:
+                            - figure [ref=e737]
+                            - generic [ref=e738]:
+                              - generic [ref=e741]:
+                                - paragraph [ref=e744]:
+                                  - generic [ref=e747]:
+                                    - text: Applied Scientist, AGI Customization Services
+                                    - img [ref=e749]
+                                - paragraph [ref=e752]: Amazon
+                                - paragraph [ref=e754]: Bellevue, WA
+                              - generic [ref=e755]:
+                                - paragraph [ref=e758]: Medical, 401(k)
+                                - generic [ref=e759]:
+                                  - figure [ref=e760]
+                                  - paragraph [ref=e762]: 60 company alumni work here
+                          - generic [ref=e763]:
+                            - paragraph [ref=e764]: Promoted
+                            - paragraph [ref=e765]: ·
+                            - paragraph [ref=e766]:
+                              - generic [ref=e767]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Amazon Web Services (AWS) Seattle, WA Medical, 401(k) 12 company alumni work here Promoted · Posted 1 week ago" [ref=e769] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=jiALPc5ZIwuuMnAmHEd0Xw%3D%3D&currentJobId=4414669394&eBP=CwEAAAGea7qwoYsWL983OvkvNWb6p6E60SJHo-Qrc60IdgvCHkeK4EY808GkPmV1g4UZ4CBGSwYxcULT5S-1ahZVIZHUFY7Lvv3AGtbpYbbNBcBz8KLRafs-99kc_Gr82J829kzYJmm6D-dpq_j0ddBy_hpLgB7HYn0rqXyZbApggBdDS628o894aOuI3AVwoNc9K6ccupJMXUiYLX-p-c59QDdTcMPAYpnnoo8XZ2egwEceLmZ5tDsjVtBGup7eBCm6vv11dMQ8ICEsdV6nHROFHx1vuWxQNQRzgmabiq7aw7ceOaoqCTXO8BkWdCVZnAqdCRvbnlUqkIWoZO66TR7g9YLJdYwxfJzJeJkA0bvAIaO08pPTJ8BIUUSAcMTDbvZRHdFuFQwroh2SUQhxk6bdTk1lWHEHacIyU0rpi3UA-G_1yl1TMwmBAkv_tqiqQjTxC6kwsH2quk8gOWB2py5ql-8qPy0OBDdXDuQUozKV44Z6&originToLandingJobPostings=4414669394
+                        - generic [ref=e770]:
+                          - generic [ref=e771]:
+                            - figure [ref=e772]
+                            - generic [ref=e773]:
+                              - generic [ref=e776]:
+                                - paragraph [ref=e779]:
+                                  - generic [ref=e782]:
+                                    - text: Applied Scientist, RL post-training, AWS
+                                    - img [ref=e784]
+                                - paragraph [ref=e787]: Amazon Web Services (AWS)
+                                - paragraph [ref=e789]: Seattle, WA
+                              - generic [ref=e790]:
+                                - paragraph [ref=e793]: Medical, 401(k)
+                                - generic [ref=e794]:
+                                  - figure [ref=e795]
+                                  - paragraph [ref=e797]: 12 company alumni work here
+                          - generic [ref=e798]:
+                            - paragraph [ref=e799]: Promoted
+                            - paragraph [ref=e800]: ·
+                            - paragraph [ref=e801]:
+                              - generic [ref=e802]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Zoom Video Communications Seattle, WA Promoted · Posted 1 week ago" [ref=e804] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=WvFQLlDAfvleXRbfYvIKRw%3D%3D&currentJobId=4370864081&eBP=CwEAAAGea7qwoR38TDcfn6TY0v_9r1_F5ffdE1iyiBEQzJVTwiiUIOPuhkk_qGNwz6yRBGDefVpwZ4JimkeRw7hdHCNR4xr5uoMFQ85uWvEfys9wukLhz4ufOJz0k876tyds1quqJe4ilna0aPfwWWz1LkqycaQ5nfBfjiUMxf_xzFnz_-CW6VcMUvo3DgwcmQTHcIC0vq8rJg6KwxE1rnzzOAyiUb3H36lVlGj-pkNiNNxBscA4JDCPHylcpsaWQQC79hq1x1E4JLo6B1o8_L5mHZkdFMSNzLu2NfgxVGkfhhoihzEb5_5Dx0jSWmQQj-rAeyXCZMD9_wFhOzAaE_deYteswapb7dENNBzqGXrUAp6ZGa_PDvLnR_j9Yq1YoWmlO5jnLBwzvvyTNC6SnVX5xFbgtgx7i_6j92YJzBQsgai9XDYLXTlNcuqpXPvOG29Pna0VQ6U-VvKAaa19pdNyanqma0EW0KWTNXV2_Vx9EITw0ww&originToLandingJobPostings=4370864081
+                        - generic [ref=e805]:
+                          - generic [ref=e806]:
+                            - figure [ref=e807]
+                            - generic [ref=e811]:
+                              - paragraph [ref=e814]:
+                                - generic [ref=e817]:
+                                  - text: Research Scientist - AI Incubation
+                                  - img [ref=e819]
+                              - paragraph [ref=e822]: Zoom Video Communications
+                              - paragraph [ref=e824]: Seattle, WA
+                          - generic [ref=e826]:
+                            - paragraph [ref=e827]: Promoted
+                            - paragraph [ref=e828]: ·
+                            - paragraph [ref=e829]:
+                              - generic [ref=e830]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Scale Seattle, WA Promoted · Posted 1 week ago" [ref=e832] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=T%2B2GhJVIjknysmUhXUFWlw%3D%3D&currentJobId=4292974499&eBP=CwEAAAGea7qwobq38c45uqmozHuFTGQxDOCthg--U5g2EBG2Mcd9RO2z6wCMd4C7np_YTnAuHX6o_3swxVy4Pis5w5jHc7n8r6I7tZB6hdpKrDZ3EaiSvOdPYUZyzoMoO2cGUU-yb4BV8bYPmsPSuafxV5RxBKIgGqMqSYRu_J2wnxp4p68F6YKxaJBWoc7j0YIHp3cwvmIajMr8M8np35tOF-WUvWW-kxG7xibPabDDKaOQ1UxQTjUqncUKtWxCQNk-OMf-IaaECXJowhnAl8nGcFdIuezXwSrt7nAxvI9sUPcR7l-NgVz7HPXPlVVWVWnWAORyqrf3xsYXU6Tg2iSsKFPKDzH9oMKUve3t3JT6bySej3PSoJMYNPQrlG29mwJD8ocHHHDGBsP-XczINBAJCZzC8hZ4mAS6nOnIli5kvQ74YeNcL3N2bB6eMxl2NqbD6ujtXpSBJas7tqX6MqU1IaSnG6yEJ0gPpBN7xlmnFwlmvQKrjw&originToLandingJobPostings=4292974499
+                        - generic [ref=e833]:
+                          - generic [ref=e834]:
+                            - figure [ref=e835]
+                            - generic [ref=e839]:
+                              - paragraph [ref=e842]:
+                                - generic [ref=e845]:
+                                  - text: Machine Learning Research Scientist, Post-Training
+                                  - img [ref=e847]
+                              - paragraph [ref=e850]: Scale
+                              - paragraph [ref=e852]: Seattle, WA
+                          - generic [ref=e854]:
+                            - paragraph [ref=e855]: Promoted
+                            - paragraph [ref=e856]: ·
+                            - paragraph [ref=e857]:
+                              - generic [ref=e858]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Microsoft Redmond, WA (Hybrid) 79 company alumni work here Promoted · Posted 1 week ago" [ref=e860] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=k5UG3vireugGipPsyNcb1A%3D%3D&currentJobId=4395316320&eBP=CwEAAAGea7qwoS64neF7l2L5oqFxL88jGQc4TFJAlpJuJjzjOPO73XXhRHIuF3CFJ-K9_zJ3bw7ivwoDkcGlQWDiHZMOUNmpATmelXn9ReS_-5QXKvXgQEL44sJ5EcV4pcDj_Zf9gV0xaat0SKlFWHua-NmONjOPJGXmbq_Q3I0Z8Yg3AnpAxZbiQ-rgLamGhgV9Q5YtP7srAw_6tfHiwho4Gik1GVBwT33eyWn4xjpNSRcWQSo41CcXvdOWaIIBb6vhlCBPpQQ-Tcz-eVpURmeH-OiW-f5Gq0_EuGh4B4bq6apoO3QvxBVQbrdUnXQlIN_bIWQOn7pFHoOAD6v_VQ3F0v4BQcdlEZUqVZLJJll2I8qTbbb1U8iGdUIEObbznMM5PyocHyHmNUnLHUVfjwrnE6oq1i4yzDsJ4443RLXMfPI4OWQN81URZQ98m9t0YCE5JvIwqrRNZZfXlr01eXmi9cP20xXEUnd4se_5CJpO3DZXoocK3w&originToLandingJobPostings=4395316320
+                        - generic [ref=e861]:
+                          - generic [ref=e862]:
+                            - figure [ref=e863]
+                            - generic [ref=e864]:
+                              - generic [ref=e867]:
+                                - paragraph [ref=e870]:
+                                  - generic [ref=e873]:
+                                    - text: Researcher - Multiple Levels, Microsoft Research AI Frontiers
+                                    - img [ref=e875]
+                                - paragraph [ref=e878]: Microsoft
+                                - paragraph [ref=e880]: Redmond, WA (Hybrid)
+                              - generic [ref=e882]:
+                                - figure [ref=e883]
+                                - paragraph [ref=e885]: 79 company alumni work here
+                          - generic [ref=e886]:
+                            - paragraph [ref=e887]: Promoted
+                            - paragraph [ref=e888]: ·
+                            - paragraph [ref=e889]:
+                              - generic [ref=e890]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Microsoft Redmond, WA (Hybrid) 79 company alumni work here Promoted · Posted 6 days ago" [ref=e892] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&trackingId=srWbA%2BSKhArUc9DwKnFBBQ%3D%3D&currentJobId=4417719473&eBP=CwEAAAGea7qwoeS6IpKzOcozdZAwLqopYKKO6h50as0WNOLaLNpVHP5--nWwl18VVzk181ZqBq3iyWXHuFfR9-JZyTAiqFGVhgSHBOkn3N-fV2TjhbtWx_bpuvZ-CwHNRMHpPis6whUgJqw1PbWA4ZO0Aesy98BRTH69OfjUwrzSt3Rv8OFR2KUcaSDz8DrmO7b7Avg5bund4oDhX99O02qemYZJsRs_9_dZsWwRUPTNL6-ZnEtA1bBh16IBs2a7gSToCcEGmDWeds6h4FaFriMQMCwFGQ2XyOia_RBtEx1LYriobYN5QQijWG5fEwLQDUGbA6dG9zcrgbXlh8qmeJz9ETAuRJeipCHv-CsiN76b7MgWv0eiDXdPCoiyJ-q2g8D602emyO8FJX6SgcFXISYPUHrmplGcyK9IGwpnT0BdC0NQvjivxUysT_1QqBIBrMXAreKYyWPuHqVANF417OX0BqIPACk2NSZykJPr4JS0GxtxQMYRqQ&originToLandingJobPostings=4417719473
+                        - generic [ref=e893]:
+                          - generic [ref=e894]:
+                            - figure [ref=e895]
+                            - generic [ref=e896]:
+                              - generic [ref=e899]:
+                                - paragraph [ref=e902]:
+                                  - generic [ref=e905]:
+                                    - text: Applied Researcher 2/ Senior Applied Researcher
+                                    - img [ref=e907]
+                                - paragraph [ref=e910]: Microsoft
+                                - paragraph [ref=e912]: Redmond, WA (Hybrid)
+                              - generic [ref=e914]:
+                                - figure [ref=e915]
+                                - paragraph [ref=e917]: 79 company alumni work here
+                          - generic [ref=e918]:
+                            - paragraph [ref=e919]: Promoted
+                            - paragraph [ref=e920]: ·
+                            - paragraph [ref=e921]:
+                              - generic [ref=e922]: Posted 6 days ago
+                              - text: 6 days ago
+                    - link "See more jobs like this" [ref=e923] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4416314827&currentJobId=4416314827
+                      - generic [ref=e924]:
+                        - img [ref=e925]
+                        - generic [ref=e927]: See more jobs like this
+            - complementary "Aside" [ref=e446]:
+              - generic [ref=e449]:
+                - paragraph [ref=e450]: Can’t find top talent?
+                - link "Post a job" [ref=e451] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/talent/job-posting-redirect/?trk=flagship3_job_detail
+                  - generic [ref=e453]: Post a job
+            - generic "Footer" [ref=e454]:
+              - generic [ref=e458]:
+                - generic [ref=e459]:
+                  - navigation [ref=e460]:
+                    - link "About" [ref=e461] [cursor=pointer]:
+                      - /url: https://about.linkedin.com/
+                      - paragraph [ref=e462]: About
+                    - link "Accessibility" [ref=e463] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/accessibility/
+                      - paragraph [ref=e464]: Accessibility
+                    - link "Talent Solutions" [ref=e465] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                      - paragraph [ref=e466]: Talent Solutions
+                    - link "Community Guidelines" [ref=e467] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/legal/professional-community-policies/
+                      - paragraph [ref=e468]: Community Guidelines
+                    - link "Careers" [ref=e469] [cursor=pointer]:
+                      - /url: https://careers.linkedin.com/
+                      - paragraph [ref=e470]: Careers
+                    - link "Marketing Solutions" [ref=e471] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/advertise?trk=n_nav_lms_f&src=li-footer
+                      - paragraph [ref=e472]: Marketing Solutions
+                    - button "Privacy & Terms" [ref=e473] [cursor=pointer]:
+                      - generic [ref=e474]:
+                        - paragraph [ref=e475]: Privacy & Terms
+                        - img [ref=e476]
+                    - link "Ad Choices" [ref=e478] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+                      - paragraph [ref=e479]: Ad Choices
+                    - link "Advertising" [ref=e480] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+                      - paragraph [ref=e481]: Advertising
+                    - link "Sales Solutions" [ref=e482] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                      - paragraph [ref=e483]: Sales Solutions
+                    - link "Mobile" [ref=e484] [cursor=pointer]:
+                      - /url: https://mobile.linkedin.com/
+                      - paragraph [ref=e485]: Mobile
+                    - link "Small Business" [ref=e486] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/grow?src=li-footer
+                      - paragraph [ref=e487]: Small Business
+                    - link "Safety Center" [ref=e488] [cursor=pointer]:
+                      - /url: https://safety.linkedin.com/
+                      - paragraph [ref=e489]: Safety Center
+                  - paragraph [ref=e491]: LinkedIn Corporation © 2026
+                - generic [ref=e492]:
+                  - list [ref=e493]:
+                    - listitem [ref=e494]:
+                      - generic [ref=e495]:
+                        - img [ref=e496]
+                        - generic [ref=e498]:
+                          - link "Questions?" [ref=e499] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/
+                            - paragraph [ref=e500]: Questions?
+                          - paragraph [ref=e501]: Visit our Help Center.
+                    - listitem [ref=e502]:
+                      - generic [ref=e503]:
+                        - img [ref=e504]
+                        - generic [ref=e506]:
+                          - link "Manage your account and privacy" [ref=e507] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/mypreferences/d/
+                            - paragraph [ref=e508]: Manage your account and privacy
+                          - paragraph [ref=e509]: Go to your Settings.
+                    - listitem [ref=e510]:
+                      - generic [ref=e511]:
+                        - img [ref=e512]
+                        - generic [ref=e514]:
+                          - link "Recommendation transparency" [ref=e515] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+                            - paragraph [ref=e516]: Recommendation transparency
+                          - paragraph [ref=e517]: Learn more about Recommended Content.
+                  - generic [ref=e519]:
+                    - paragraph [ref=e521]: Select language
+                    - generic [ref=e522]:
+                      - combobox "Select language" [ref=e523] [cursor=pointer]:
+                        - option "العربية (Arabic)"
+                        - option "বাংলা (Bangla)"
+                        - option "Čeština (Czech)"
+                        - option "Dansk (Danish)"
+                        - option "Deutsch (German)"
+                        - option "Ελληνικά (Greek)"
+                        - option "English (English)" [selected]
+                        - option "Español (Spanish)"
+                        - option "فارسی (Persian)"
+                        - option "Suomi (Finnish)"
+                        - option "Français (French)"
+                        - option "हिंदी (Hindi)"
+                        - option "Magyar (Hungarian)"
+                        - option "Bahasa Indonesia (Indonesian)"
+                        - option "Italiano (Italian)"
+                        - option "עברית (Hebrew)"
+                        - option "日本語 (Japanese)"
+                        - option "한국어 (Korean)"
+                        - option "मराठी (Marathi)"
+                        - option "Bahasa Malaysia (Malay)"
+                        - option "Nederlands (Dutch)"
+                        - option "Norsk (Norwegian)"
+                        - option "ਪੰਜਾਬੀ (Punjabi)"
+                        - option "Polski (Polish)"
+                        - option "Português (Portuguese)"
+                        - option "Română (Romanian)"
+                        - option "Русский (Russian)"
+                        - option "Svenska (Swedish)"
+                        - option "తెలుగు (Telugu)"
+                        - option "ภาษาไทย (Thai)"
+                        - option "Tagalog (Tagalog)"
+                        - option "Türkçe (Turkish)"
+                        - option "Українська (Ukrainian)"
+                        - option "Tiếng Việt (Vietnamese)"
+                        - option "简体中文 (Chinese (Simplified))"
+                        - option "正體中文 (Chinese (Traditional))"
+                      - img
+  - generic [active]:
+    - generic:
+      - dialog "Apply to TikTok" [ref=e957]:
+        - generic [ref=e958]: Dialog content start.
+        - button "Dismiss" [ref=e959] [cursor=pointer]:
+          - img [ref=e960]
+        - heading "Apply to TikTok" [level=2] [ref=e964]
+        - region "Your job application progress is at 67 percent." [ref=e1053]:
+          - generic [ref=e967]:
+            - progressbar [ref=e970]: "Current value: 67"
+            - note "Your job application progress is at 67 percent." [ref=e1054]: 67%
+          - generic [ref=e973]:
+            - generic [ref=e974]:
+              - generic [ref=e1055]:
+                - heading "Additional Questions" [level=3] [ref=e1056]
+                - generic [ref=e1058]:
+                  - paragraph [ref=e1059]:
+                    - strong [ref=e1060]: Work Authorization
+                  - paragraph [ref=e1061]: To comply with our legal obligations, we are required to ask each applicant for employment if they are or will be legally authorized to work within the country where the job is located. Any information you submit here will be kept secure and disclosed within the Company only where necessary and for purposes of your candidacy of employment or employment with the Company. By answering this survey, you consent to our processing of your response for the purposes listed above.
+              - generic [ref=e1062]:
+                - heading [level=3]
+                - group "Are you legally authorized to work in the US without restriction? * Required" [ref=e1065]:
+                  - generic [ref=e1066]:
+                    - generic [ref=e1067]:
+                      - generic [ref=e1068]: Are you legally authorized to work in the US without restriction?
+                      - text: "*"
+                    - generic [ref=e1069]: Required
+                  - generic [ref=e1070]:
+                    - radio "Yes"
+                    - generic [ref=e1071]: "Yes"
+                  - generic [ref=e1072]:
+                    - radio "No"
+                    - generic [ref=e1073]: "No"
+                - group "Will you now or in the future require visa sponsorship or a visa transfer? * Required" [ref=e1076]:
+                  - generic [ref=e1077]:
+                    - generic [ref=e1078]:
+                      - generic [ref=e1079]: Will you now or in the future require visa sponsorship or a visa transfer?
+                      - text: "*"
+                    - generic [ref=e1080]: Required
+                  - generic [ref=e1081]:
+                    - radio "Yes"
+                    - generic [ref=e1082]: "Yes"
+                  - generic [ref=e1083]:
+                    - radio "No"
+                    - generic [ref=e1084]: "No"
+            - generic [ref=e1019]:
+              - paragraph [ref=e1020]: Submitting this application won’t change your LinkedIn profile.
+              - paragraph [ref=e1021]:
+                - text: Application powered by Bytedance.
+                - link "Visit help center to know more" [ref=e1022] [cursor=pointer]:
+                  - /url: /help/linkedin/answer/71792?lang=en_US
+                  - text: Help Center
+            - generic [ref=e1023]:
+              - button "Back to previous step" [ref=e1050] [cursor=pointer]:
+                - generic [ref=e1051]: Back
+              - button "Review your application" [ref=e1085] [cursor=pointer]:
+                - generic [ref=e1086]: Review
+        - generic [ref=e1026]: Dialog content end.
+      - generic:
+        - generic:
+          - complementary:
+            - generic [ref=e929]:
+              - generic [ref=e931] [cursor=pointer]:
+                - generic [ref=e932]:
+                  - img "Igor Janotti" [ref=e933]
+                  - generic [ref=e935]: Status is online
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e936]:
+                  - generic [ref=e937]:
+                    - generic [ref=e938]: Messaging
+                    - generic [ref=e939]: You are on the messaging overlay. Press enter to open the list of conversations.
+                - mark [ref=e940]:
+                  - generic [ref=e941]: "1"
+              - generic [ref=e942]:
+                - button "Open messenger dropdown menu" [ref=e944] [cursor=pointer]:
+                  - img "Open messenger dropdown menu" [ref=e945]
+                - button "Compose message" [ref=e948] [cursor=pointer]:
+                  - img [ref=e949]
+                  - generic [ref=e951]: Compose message
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e952] [cursor=pointer]:
+                  - img [ref=e953]
+                  - generic [ref=e955]: You are on the messaging overlay. Press enter to open the list of conversations.
+          - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe [ref=e524]:
+    - generic [active] [ref=f14e12]:
+      - generic:
+        - region "Toast message":
+          - heading "0 notifications total" [level=2] [ref=f14e14]
+          - alert
+      - generic [ref=f14e15]:
+        - generic [ref=f14e17]:
+          - button [ref=f14e135] [cursor=pointer]:
+            - generic [ref=f14e19]: Skip to search
+          - button [ref=f14e136] [cursor=pointer]:
+            - generic [ref=f14e21]: Skip to main content
+          - button [ref=f14e137] [cursor=pointer]:
+            - generic [ref=f14e23]: Keyboard shortcuts
+          - button [ref=f14e138] [cursor=pointer]:
+            - img [ref=f14e25]
+            - generic [ref=f14e27]: Close jump menu
+        - banner [ref=f14e139]:
+          - generic [ref=f14e29]:
+            - link [ref=f14e140] [cursor=pointer]:
+              - /url: https://www.linkedin.com/feed/?nis=true
+              - img [ref=f14e141]:
+                - img [ref=f14e34]
+            - generic [ref=f14e38]:
+              - combobox [ref=f14e142]
+              - generic:
+                - img
+            - navigation [ref=f14e143]:
+              - list [ref=f14e41]:
+                - listitem [ref=f14e42]:
+                  - link [ref=f14e144] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/feed/
+                    - generic [ref=f14e44]:
+                      - generic [ref=f14e47]: new feed updates notifications
+                      - img [ref=f14e146]
+                    - generic [ref=f14e148]: Home
+                - listitem [ref=f14e54]:
+                  - link [ref=f14e149] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork/?
+                    - img [ref=f14e151]
+                    - generic [ref=f14e153]: My Network
+                - listitem [ref=f14e62]:
+                  - link [ref=f14e154] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/?
+                    - img [ref=f14e156]
+                    - generic [ref=f14e158]: Jobs
+                - listitem [ref=f14e70]:
+                  - link [ref=f14e159] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/?
+                    - generic [ref=f14e72]:
+                      - generic [ref=f14e73]:
+                        - generic [ref=f14e74]: "1"
+                        - generic [ref=f14e75]: 1 new message notification
+                      - img [ref=f14e161]
+                    - generic [ref=f14e163]: Messaging
+                - listitem [ref=f14e82]:
+                  - link [ref=f14e164] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/?
+                    - generic [ref=f14e84]:
+                      - generic [ref=f14e85]:
+                        - generic [ref=f14e86]: "16"
+                        - generic [ref=f14e87]: 16 new notifications
+                      - img [ref=f14e166]
+                    - generic [ref=f14e168]: Notifications
+                - listitem [ref=f14e94]:
+                  - button [ref=f14e169] [cursor=pointer]:
+                    - img [ref=f14e170]
+                    - generic [ref=f14e98]:
+                      - text: Me
+                      - img [ref=f14e99]
+                - listitem [ref=f14e101]:
+                  - button [ref=f14e171] [cursor=pointer]:
+                    - img [ref=f14e107]
+                    - generic [ref=f14e172]:
+                      - text: For Business
+                      - img [ref=f14e110]
+                - listitem [ref=f14e112]:
+                  - link [ref=f14e173] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product&referenceId=h72Z8YwbQ6qU8HDvoUgitw%3D%3D&isSS=false&upsellSlotId=NAV_SPOTLIGHT&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4416314827%2F
+                    - generic [ref=f14e115]:
+                      - img [ref=f14e116]
+                      - generic [ref=f14e118]: Try Premium for $0
+        - generic [ref=f14e119]:
+          - generic [ref=f14e176]:
+            - main [ref=f14e177]:
+              - generic [ref=f14e180]:
+                - generic [ref=f14e184]:
+                  - generic [ref=f14e185]:
+                    - generic [ref=f14e186]:
+                      - link [ref=f14e187] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/tiktok/life
+                        - img [ref=f14e190]
+                      - link [ref=f14e192] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/tiktok/life
+                        - text: TikTok
+                    - generic [ref=f14e193]:
+                      - button [ref=f14e196] [cursor=pointer]:
+                        - img [ref=f14e197]
+                        - generic [ref=f14e199]: Share
+                      - button [ref=f14e201] [cursor=pointer]:
+                        - img [ref=f14e202]
+                        - generic [ref=f14e204]: Show more options
+                  - generic [ref=f14e206]:
+                    - heading [level=1] [ref=f14e207]: Research Scientist, Generative AI - Seattle
+                    - button [ref=f14e209] [cursor=pointer]:
+                      - img [ref=f14e212]
+                  - generic [ref=f14e216]:
+                    - generic [ref=f14e217]: Seattle, WA
+                    - generic [ref=f14e218]: ·
+                    - generic [ref=f14e220]: 1 week ago
+                    - generic [ref=f14e221]: ·
+                    - generic [ref=f14e222]: 66 applicants
+                    - paragraph [ref=f14e223]:
+                      - generic [ref=f14e224]: Promoted by hirer
+                      - generic [ref=f14e225]: ·
+                      - strong [ref=f14e227]: Actively reviewing applicants
+                  - generic [ref=f14e228]:
+                    - button [ref=f14e229] [cursor=pointer]:
+                      - strong [ref=f14e231]: On-site
+                    - button [ref=f14e232] [cursor=pointer]:
+                      - strong [ref=f14e234]: Full-time
+                  - generic [ref=f14e236]:
+                    - button [ref=f14e239] [cursor=pointer]:
+                      - img [ref=f14e240]
+                      - generic [ref=f14e242]: Easy Apply
+                    - button [ref=f14e243] [cursor=pointer]:
+                      - generic [ref=f14e244]: Save
+                      - generic [ref=f14e245]: Save Research Scientist, Generative AI - Seattle at TikTok
+                - generic [ref=f14e246]:
+                  - heading [level=2] [ref=f14e247]: How your profile and resume fit this job
+                  - paragraph [ref=f14e248]:
+                    - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                    - link [ref=f14e249] [cursor=pointer]:
+                      - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=sBZTS3QeRfWSVk9QfwU9tQ%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                      - text: Try Premium for $0
+                  - list [ref=f14e254]:
+                    - listitem [ref=f14e255]:
+                      - button [ref=f14e256] [cursor=pointer]:
+                        - img [ref=f14e257]
+                        - generic [ref=f14e259]: Show match details
+                    - listitem [ref=f14e260]:
+                      - button [ref=f14e261] [cursor=pointer]:
+                        - img [ref=f14e262]
+                        - generic [ref=f14e264]: Tailor my resume
+                    - listitem [ref=f14e265]:
+                      - button [ref=f14e266] [cursor=pointer]:
+                        - img [ref=f14e267]
+                        - generic [ref=f14e269]: Help me stand out
+                - generic [ref=f14e270]:
+                  - article [ref=f14e271]:
+                    - generic [ref=f14e273]:
+                      - heading [level=2] [ref=f14e274]: About the job
+                      - paragraph [ref=f14e276]:
+                        - strong [ref=f14e278]: Responsibilities
+                        - text: "Intelligent Creation team focuses on conducting cutting-edge research and development in the area of Computer Vision, Computer Graphics, and particularly Generative AI. We continuously transfer innovative technologies to TikTok products, and inspire TikTok users' creativity. We are looking for talents at all levels to join us on this exciting journey! Responsibilities: •Conduct cutting-edge research and development in computer vision, generative AI and other related fields; •Transfer advanced technologies to TikTok products; •Explore new products with artificial intelligence technology at its core."
+                        - strong [ref=f14e280]: Qualifications
+                        - text: "Minimum Qualifications 1. 3+ years of research and practical experience in one or more areas of computer vision, including but not limited to (preferring candidates with publications in venues such as CVPR, ICCV, SIGGRAPH, NeurIPS): - Generative models, world models, diffusion models, GAN - Image and video synthesis/manipulation/editing - Multi-modality, vision and language, generative human, neural motion synthesis - Image and video understanding, human modeling (2D and 3D pose estimation, hand pose estimation, human shape estimation) - Facial analysis 2. Highly competent in algorithms and programming; Strong coding skills in C/C++ and Python."
+                        - strong [ref=f14e282]: About TikTok
+                        - text: TikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.
+                        - strong [ref=f14e284]: Why Join Us
+                        - text: Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day. We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us. Diversity & Inclusion TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.
+                        - strong [ref=f14e286]: TikTok Accommodation
+                        - text: TikTok is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request
+                        - strong [ref=f14e288]: Job Information
+                        - text: "【For Pay Transparency】Compensation Description (Annually) The base salary range for this position in the selected city is $202160 - $368220 annually. Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units. Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure). The Company reserves the right to modify or change these benefits programs at any time, with or without notice. For Los Angeles County (unincorporated) Candidates: Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment: 1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues; 2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and 3. Exercising sound judgment."
+                  - button [ref=f14e290] [cursor=pointer]:
+                    - img [ref=f14e291]
+                    - generic [ref=f14e293]: See more
+                - generic [ref=f14e295]:
+                  - generic [ref=f14e296]:
+                    - heading [level=2] [ref=f14e297]: Set alert for similar jobs
+                    - generic [ref=f14e299]: Artificial Intelligence Researcher, Seattle, Washington, United States
+                  - generic [ref=f14e301] [cursor=pointer]:
+                    - generic [ref=f14e302]: "Off"
+                    - generic [ref=f14e303]: Set alert
+                    - switch
+                - generic [ref=f14e305]:
+                  - heading [level=3] [ref=f14e306]: Benefits found in job post
+                  - list [ref=f14e307]:
+                    - listitem [ref=f14e308]: 401(k)
+                    - listitem [ref=f14e309]: Vision insurance
+                    - listitem [ref=f14e310]: Disability insurance
+                - generic [ref=f14e316]:
+                  - heading [level=3] [ref=f14e317]: Job search faster with Premium
+                  - paragraph [ref=f14e318]: Access company insights like strategic priorities, headcount trends, and more
+                  - generic [ref=f14e319]:
+                    - list [ref=f14e321]:
+                      - listitem [ref=f14e322]
+                      - listitem [ref=f14e324]
+                      - listitem [ref=f14e326]
+                    - paragraph [ref=f14e328]: Millions of members use Premium
+                  - link [ref=f14e329] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_match_upsell%3AJob+Seeker%3AIn-Product&utype=job&referenceId=z%2B%2FayHURTNKJegb5ZAJsqg%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_MATCH&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4416314827%2F
+                    - text: Try Premium for $0
+                  - paragraph [ref=f14e330]: 1-month free trial with 24/7 support. Easy to cancel. We’ll remind you 7 days before your trial ends.
+                - generic [ref=f14e332]:
+                  - generic [ref=f14e333]:
+                    - heading [level=2] [ref=f14e334]: About the company
+                    - generic [ref=f14e335]:
+                      - generic [ref=f14e336]:
+                        - link [ref=f14e338] [cursor=pointer]:
+                          - /url: /company/tiktok/life/
+                          - img [ref=f14e339]
+                        - generic [ref=f14e340]:
+                          - link [ref=f14e342] [cursor=pointer]:
+                            - /url: /company/tiktok/life/
+                            - text: TikTok
+                          - generic [ref=f14e343]: 4,270,032 followers
+                      - button [ref=f14e344] [cursor=pointer]:
+                        - img [ref=f14e345]
+                        - generic [ref=f14e347]: Follow
+                    - generic [ref=f14e348]:
+                      - text: Entertainment Providers
+                      - generic [ref=f14e349]: • 10,001+ employees
+                      - generic [ref=f14e350]: • 88,501 on LinkedIn
+                    - paragraph [ref=f14e351]:
+                      - generic [ref=f14e352]: Inspire Creativity and Bring Joy
+                    - generic [ref=f14e356]:
+                      - heading [level=3] [ref=f14e357]: Interested in working with us in the future?
+                      - paragraph [ref=f14e358]:
+                        - generic [ref=f14e359]:
+                          - text: Members who share that they’re interested in a company may be 2x as likely to get a message from a recruiter than those who don’t.
+                          - link [ref=f14e360] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1380509
+                            - text: Learn more
+                      - button [ref=f14e361] [cursor=pointer]:
+                        - generic [ref=f14e362]: I’m interested
+                    - generic [ref=f14e365]:
+                      - heading [level=3] [ref=f14e368]: Company photos
+                      - generic [ref=f14e369]:
+                        - button [ref=f14e371] [cursor=pointer]:
+                          - generic [ref=f14e372]:
+                            - img [ref=f14e375]
+                            - paragraph [ref=f14e378]: December 5, 2025
+                        - button [ref=f14e380] [cursor=pointer]:
+                          - generic [ref=f14e381]:
+                            - img [ref=f14e384]
+                            - paragraph [ref=f14e387]: December 5, 2025
+                        - button [ref=f14e389] [cursor=pointer]:
+                          - generic [ref=f14e390]:
+                            - img [ref=f14e393]
+                            - paragraph [ref=f14e396]: December 5, 2025
+                        - button [ref=f14e398] [cursor=pointer]:
+                          - generic [ref=f14e399]:
+                            - img [ref=f14e402]
+                            - paragraph [ref=f14e405]: December 23, 2025
+                  - link [ref=f14e408] [cursor=pointer]:
+                    - /url: /company/tiktok/life/
+                    - text: Show more
+                - heading [level=2] [ref=f14e410]: More jobs
+                - list [ref=f14e412]:
+                  - listitem [ref=f14e413]:
+                    - link [ref=f14e415] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418851658&referenceJobId=4416314827&originToLandingJobPostings=4418851658&trackingId=UGvgZK43HQGuwEEL5h86TA%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=CwEAAAGea7r4yIufLlzBc2i12zWDaa5tm8XtID4In0Pcs5WyVC8IQQf5UDCSP_NXMGPGJZDvTzyhSS6KIttxStmcQRoCt8eEb_SR2EchrEHUx7dv4d5ERCWkaFJ_1u_Lv9oQMjlUBxCOYCLo1DW67r9TOk4W1QfJeponCPOeuakID5Jm-ohp1WtqdZcMtGLjOGDBtulXMIBITFcADwrC6NsdJKvL4DhT_0F7k5_Fb78iPMXF68Wav4LMkDv8vVe7CGaUTudZKJ0B2bQ9zYSvZOHdp87Nq8GtvDbzh3iGd6gMcXqXBiPrDdN-7k9fE4XeyrInQ_bBTxcht3G45xLlJ8mJMshMlE9aQo2MqDRsfB075_dwPoYwOLlZ8btsLxmg9JlHZX6-4uEjAmgKIgzjJaX64RFCMGHQ8JKi49ugiZP3oDyzJZ9RML1zdXKDQIeB6pdKzDsWQ_vpiwSKN-MnSpcPt-VT0v7dSKzrWsPtwgk8k4uLidZpRWIj
+                      - generic [ref=f14e417]:
+                        - img [ref=f14e422]
+                        - generic [ref=f14e423]:
+                          - generic [ref=f14e424]:
+                            - strong [ref=f14e427]: Frontend Software Engineer
+                            - generic [ref=f14e429]: FetchJobs.co
+                            - generic [ref=f14e431]: United States (Remote)
+                            - generic [ref=f14e433]: Medical benefit
+                          - list [ref=f14e435]:
+                            - listitem [ref=f14e436]:
+                              - time [ref=f14e437]: 51 minutes ago
+                  - listitem [ref=f14e438]:
+                    - link [ref=f14e440] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418503296&referenceJobId=4416314827&originToLandingJobPostings=4418503296&trackingId=%2B9OGMieGi%2FlPjraXIMx%2FLQ%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f14e442]:
+                        - img [ref=f14e447]
+                        - generic [ref=f14e448]:
+                          - generic [ref=f14e449]:
+                            - strong [ref=f14e452]: Software Engineer
+                            - generic [ref=f14e454]: MAGicALL, Inc.
+                            - generic [ref=f14e456]: Camarillo, CA (On-site)
+                            - generic [ref=f14e457]:
+                              - generic [ref=f14e458]: 401(k) benefit
+                              - list [ref=f14e459]:
+                                - listitem [ref=f14e460]:
+                                  - img [ref=f14e463]
+                                  - generic [ref=f14e465]: Company review time is typically 1 week
+                          - list [ref=f14e467]:
+                            - listitem [ref=f14e468]:
+                              - time [ref=f14e469]: 23 hours ago
+                            - listitem [ref=f14e470]:
+                              - img [ref=f14e471]:
+                                - img [ref=f14e472]
+                              - generic [ref=f14e474]: Easy Apply
+                  - listitem [ref=f14e475]:
+                    - link [ref=f14e477] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418535360&referenceJobId=4416314827&originToLandingJobPostings=4418535360&trackingId=bQbuhnC3rMOYZhvYIQYfBQ%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f14e479]:
+                        - img [ref=f14e484]
+                        - generic [ref=f14e485]:
+                          - generic [ref=f14e486]:
+                            - strong [ref=f14e489]: Software Engineer - Backend
+                            - generic [ref=f14e491]: HiringCafe
+                            - generic [ref=f14e493]: Cupertino, CA (On-site)
+                          - list [ref=f14e495]:
+                            - listitem [ref=f14e496]:
+                              - time [ref=f14e497]: 20 hours ago
+                  - listitem [ref=f14e498]:
+                    - link [ref=f14e500] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418835685&referenceJobId=4416314827&originToLandingJobPostings=4418835685&trackingId=WWynU9ftp9pZjlqy2S4SIA%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f14e502]:
+                        - img [ref=f14e507]
+                        - generic [ref=f14e508]:
+                          - generic [ref=f14e509]:
+                            - generic [ref=f14e511]:
+                              - strong [ref=f14e512]: Java Developer-Entry level
+                              - img [ref=f14e514]
+                            - generic [ref=f14e517]: KEPLER22 LLC
+                            - generic [ref=f14e519]: Texas, United States (On-site)
+                            - list [ref=f14e521]:
+                              - listitem [ref=f14e522]:
+                                - img [ref=f14e525]
+                                - generic [ref=f14e527]: Company review time is typically 1 week
+                          - list [ref=f14e529]:
+                            - listitem [ref=f14e530]:
+                              - time [ref=f14e531]: 3 hours ago
+                            - listitem [ref=f14e532]:
+                              - img [ref=f14e533]:
+                                - img [ref=f14e534]
+                              - generic [ref=f14e536]: Easy Apply
+                  - listitem [ref=f14e537]:
+                    - link [ref=f14e539] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418217576&referenceJobId=4416314827&originToLandingJobPostings=4418217576&trackingId=7j3pO5q9XEQJ5j4DiN5AAQ%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f14e541]:
+                        - img [ref=f14e546]
+                        - generic [ref=f14e547]:
+                          - generic [ref=f14e548]:
+                            - strong [ref=f14e551]: Frontend Software Engineer
+                            - generic [ref=f14e553]: edkey
+                            - generic [ref=f14e555]: New York, NY (Hybrid)
+                          - list [ref=f14e557]:
+                            - listitem [ref=f14e558]:
+                              - time [ref=f14e559]: 1 day ago
+                  - listitem [ref=f14e560]:
+                    - link [ref=f14e562] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418195404&referenceJobId=4416314827&originToLandingJobPostings=4418195404&trackingId=fM3gts4NSYoA6RprD4bVqg%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f14e564]:
+                        - img [ref=f14e569]
+                        - generic [ref=f14e570]:
+                          - generic [ref=f14e571]:
+                            - strong [ref=f14e574]: AI Agentic Systems Developer
+                            - generic [ref=f14e576]: AGENTIC SOFTWARE, INC.
+                            - generic [ref=f14e578]: United States (Remote)
+                            - list [ref=f14e580]:
+                              - listitem [ref=f14e581]:
+                                - img [ref=f14e584]
+                                - generic [ref=f14e586]: Actively reviewing applicants
+                          - list [ref=f14e588]:
+                            - listitem [ref=f14e589]:
+                              - time [ref=f14e590]: 9 hours ago
+                            - listitem [ref=f14e591]:
+                              - img [ref=f14e592]:
+                                - img [ref=f14e593]
+                              - generic [ref=f14e595]: Easy Apply
+                  - listitem [ref=f14e596]:
+                    - link [ref=f14e598] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4419983161&referenceJobId=4416314827&originToLandingJobPostings=4419983161&trackingId=pqFKOCMOZk7av6xD0%2BGK2w%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                      - generic [ref=f14e600]:
+                        - img [ref=f14e605]
+                        - generic [ref=f14e606]:
+                          - generic [ref=f14e607]:
+                            - strong [ref=f14e610]: TypeScript Developer
+                            - generic [ref=f14e612]: Printfly Corporation
+                            - generic [ref=f14e614]: Philadelphia, PA (On-site)
+                            - generic [ref=f14e615]:
+                              - generic [ref=f14e616]: 5 benefits
+                              - list [ref=f14e617]:
+                                - listitem [ref=f14e618]:
+                                  - img [ref=f14e621]
+                                  - generic [ref=f14e623]: Company review time is typically 1 week
+                          - list [ref=f14e625]:
+                            - listitem [ref=f14e626]:
+                              - time [ref=f14e627]: 1 hour ago
+                            - listitem [ref=f14e628]:
+                              - img [ref=f14e629]:
+                                - img [ref=f14e630]
+                              - generic [ref=f14e632]: Easy Apply
+                  - listitem [ref=f14e633]:
+                    - link [ref=f14e635] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418833691&referenceJobId=4416314827&originToLandingJobPostings=4418833691&trackingId=Krs4axH89WOOSEvy9D3QMA%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=CwEAAAGea7r4yFZ_WS9vA4WO82Le-81w-rbTJcylSHVJvv4yKZNqpeeEEkJOfS74SqC7gJ7wW4R1xvzx1qKgjw3GqnyWi-pZma02VMtCZdzSWpye3nDVSPrqdzd3Q7i6vfixG4pYhxdrlznb9geBu0ObsHPAckG4P6eKZuBQYDBpviIYZ1Q6k6DpdLAp81EHnEdxgk5axTXCgj9xVDsQiRu-HCJlzHDf7hnb9kovuE819LIkpvCjqia2G348Bwzm6tUyfmG-C8WgL9kAJbLu5YqLPdpv6mr1dxBF_1X-mDYpryndfLNKxbKmWLT5NMlmVjtSwrZ7YcFbJwCq3FpGO5qDWCDC3ByWTrqn9TsrK0T6h5HmvSqbDthuiv6E2fs0DwnrapjmQBgKcz4zoSht-LSIhH6FZeQQuLIk8T_zLavPBXNIqVos9HhGMLKA30jJ2c0YzLrjdpE1QLh0TcNvsA9flJzt5vKqfAEvls4jwVwZikpk70CZxQ
+                      - generic [ref=f14e637]:
+                        - img [ref=f14e642]
+                        - generic [ref=f14e643]:
+                          - generic [ref=f14e644]:
+                            - strong [ref=f14e647]: EDA Tools Software Engineer
+                            - generic [ref=f14e649]: Intel
+                            - generic [ref=f14e651]: Folsom, CA (Hybrid)
+                          - list [ref=f14e653]:
+                            - listitem [ref=f14e654]:
+                              - time [ref=f14e655]: 3 hours ago
+                  - listitem [ref=f14e656]:
+                    - link [ref=f14e658] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4417239914&referenceJobId=4416314827&originToLandingJobPostings=4417239914&trackingId=CWC9epW%2B54zZpgJ1SFl17A%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=CwEAAAGea7r4yLvph66DifZuc_Bv0w_fly8VJ9PhqB0Zg-SloXEBWRztT2TpxrVE3p5dLn4kgGHXnII80vzixOX4ln0ckOZ2yfBaPUppr92VZyi3nUX-0ry4MZ7cZKEwmXk6QilVZ8NKZ5x8Nh1bqyHskzaMU4VKFIGe4FOhtqemMeEMTUfq-iyxBcFY70pbF1GR7SRRPPsf3lqHpc3bJSDuyYLn9odKg_KSX5aW3JsheCPTtrCuxEWMuRBl7Njb5VqTOR7HqRqE_UUo8p8qUv6A30IpLxtaZ7isOcElNHIjVqhXD01vtGtWN14UMMTfG7p8S7Ie4OYkTb26zJtJk6O4Xpw37INW9NAiPHErg4bUSgdKgXfn4MQRBHvC1mU4ZoMG4FA60p3cQ21EWVMdo9EWhUQ3au8FKqgClSrEUb9364yfoJVKK51pzbBQ5AGt4qU-_TGGqe6KPhMpy7D0ZDKMEG8L2wzk-8pFfA_cyjpPRrF01oGeiCAc
+                      - generic [ref=f14e660]:
+                        - img [ref=f14e665]
+                        - generic [ref=f14e666]:
+                          - generic [ref=f14e667]:
+                            - generic [ref=f14e669]:
+                              - strong [ref=f14e670]: Software Developer Engineer
+                              - img [ref=f14e672]
+                            - generic [ref=f14e675]: Nokia
+                            - generic [ref=f14e677]: Sunnyvale, CA (On-site)
+                            - generic [ref=f14e679]: 1 benefit
+                          - list [ref=f14e681]:
+                            - listitem [ref=f14e682]:
+                              - time [ref=f14e683]: 2 hours ago
+                  - listitem [ref=f14e684]:
+                    - link [ref=f14e686] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4417270190&referenceJobId=4416314827&originToLandingJobPostings=4417270190&trackingId=6CCqn00Gu3BpdIkGAlTWVQ%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=CwEAAAGea7r4yBznOwx8qtilR3fbiVS4stBstxR49qfz_WJBsERMKsThfFNkfwaq4xe8AcQCR5CWKBuj3VniXPWoEKG6OY_mX4pGXP1Br2miUZquhEMkClL9SOEukFPvLjqyiyrJ4-nOiHKt0_VZ4WtruiFPGygnDau3Czzc3bV52ZC2RyZnsPG37k11fb2t-DGhPtTl7pDFry9PeUoPfKaVz3Hse48Rk_xV19IxsW8BVRmnmGyk6H6dW1V-haVX4z_xwqVN9Uu1ca7H9sZE554vEzeX-b0iF21idRG52c56BnNiM7Dvpl40VXZgfIWiW6G86PRbYOJy7sFjQXK1dx5cOGDFvOW8BD4P6DSPybHLs7bwLE9qdxgASDU2n_Cyxv5Ihq1ITkgcM0Da-IStowc63HqQWXkwBu3376JGIK_eqZ_5PDqFuFMk6XO-OacifKEOXltLc_FPR3z_EwJW1AMTRVd9h9hf-_Yd4C0THEgG-VH5VAeT-A
+                      - generic [ref=f14e688]:
+                        - img [ref=f14e693]
+                        - generic [ref=f14e694]:
+                          - generic [ref=f14e695]:
+                            - generic [ref=f14e697]:
+                              - strong [ref=f14e698]: Developer/Sr Developer, IT Applications
+                              - img [ref=f14e700]
+                            - generic [ref=f14e703]: American Airlines
+                            - generic [ref=f14e705]: Fort Worth, TX (On-site)
+                            - generic [ref=f14e706]:
+                              - generic [ref=f14e707]: 401(k) benefit
+                              - list [ref=f14e708]:
+                                - listitem [ref=f14e709]:
+                                  - generic [ref=f14e713]: 1 company alum works here
+                          - list [ref=f14e715]:
+                            - listitem [ref=f14e716]:
+                              - time [ref=f14e717]: 32 minutes ago
+                  - listitem [ref=f14e718]:
+                    - link [ref=f14e720] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4410208621&referenceJobId=4416314827&originToLandingJobPostings=4410208621&trackingId=0Ax97EWqUrJswECBsb9%2Frg%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=CwEAAAGea7r4yIfyhG0c0RdkyC5O5Ikrrv8C5kSC2aL6T6segVcEFnLngeWIRZD_0Vj9iHvOe9K8hNKJIt70gYa1jUv8ZDPJc3ErVxrng_6EbXidYELKtFuwlUfRwvhTrRBV6lXPnXLZ3bZOFZI4iCFQyHKV1Zy9iTvRI4fJn29CoyEOFd3LWflQPUznwTy5YIWr1cPB3smvBgW7mpaXGmSbtfRXO8cyM_VPnkYSI8BIjhemtCve6v_Oi4grIoNbf7gCRK7pVenUYpYez-FaDeVtk-oG5BkKvuVR2VUKAVUSvK_6TczyJTBMMM4mffaqm0MNxi9eirXcbcvNbJrF9sjqD1oZCq9Vj985z2ZA1X_QFDtpNGofJgFA0zXGtb5o6aWDq3mgi5OSgW4-HRMs21pyyr90ry_dVQCJdXZC97iXSoDkMvW54_U-Fe-Bm6f-dydzj9XFLuxBLPkZopEg3k9czYSad4m3A-PiKhV2FYzTMOiLCZ9HqwvzLqU
+                      - generic [ref=f14e722]:
+                        - img [ref=f14e727]
+                        - generic [ref=f14e728]:
+                          - generic [ref=f14e729]:
+                            - strong [ref=f14e732]: Software Engineer (Java) in Test
+                            - generic [ref=f14e734]: Paramount+
+                            - generic [ref=f14e736]: New York, NY (On-site)
+                            - generic [ref=f14e738]: 1 benefit
+                          - list [ref=f14e740]:
+                            - listitem [ref=f14e741]:
+                              - time [ref=f14e742]: 1 day ago
+                  - listitem [ref=f14e743]:
+                    - link [ref=f14e745] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4418844334&referenceJobId=4416314827&originToLandingJobPostings=4418844334&trackingId=K45tCWDqfX5EFx0iZ5EouQ%3D%3D&refId=LWFXQH%2Bcn5S5SnFtq%2F1aYQ%3D%3D&eBP=CwEAAAGea7r4yG9nV1Hi5oEEHSF6phgNb1HrA9B4He5bdY1tGDNIHfKlcJSWqQFXpezOqab9g41H7YmllnLmsLUF5ZBEYnzT4pBcaBwX7YYTfStnidxs6T8gjEniwGkOQWMktKwHyFN4m35BgBNZ-85DvGLMQjn4YQkPmrTrkIxmXvwJ4y1JyzBy7h3Fbhk4JKx5uGGk3ZA5065YyXQbXREXAzlZla7mje6K0vAP2oyN4Ng7VGnHA1ON-R47AQmmWOBrUjluIKuWfjikcQxZivKrHrfPE4h-rh_5-LR7c0rFXUGB72d5eUmGQDRXx2_wsiPZHbUQMDITM5B-2GKV8R8D9U8IKUvZm8HZlEESrrPgwsU92yTFyQxMehPRKe9wpFS510VQoPq1DfoL6fyNhE1-BS_WfbTWLcrmsHvWWEY9H-ITo53J-RzEV3_vZ0aauD4VEgB5YBXrk2Y-8O0Ac3odH09euIVdriBV-jbMw5q86NGrOqpASFl6
+                      - generic [ref=f14e747]:
+                        - img [ref=f14e752]
+                        - generic [ref=f14e753]:
+                          - generic [ref=f14e754]:
+                            - strong [ref=f14e757]: EDA Tools Software Engineer
+                            - generic [ref=f14e759]: Intel
+                            - generic [ref=f14e761]: San Jose, CA (Hybrid)
+                          - list [ref=f14e763]:
+                            - listitem [ref=f14e764]:
+                              - time [ref=f14e765]: 3 hours ago
+                - link [ref=f14e767] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?referenceJobId=4416314827
+                  - text: See more jobs like this
+            - complementary [ref=f14e768]:
+              - generic [ref=f14e770]:
+                - paragraph [ref=f14e771]: Looking for talent?
+                - link [ref=f14e772] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/talent/job-posting-redirect?trk=flagship3_job_detail
+                  - text: Post a job
+          - contentinfo [ref=f14e774]:
+            - generic [ref=f14e776]:
+              - generic [ref=f14e777]:
+                - navigation [ref=f14e778]:
+                  - list [ref=f14e779]:
+                    - listitem [ref=f14e780]:
+                      - link [ref=f14e781] [cursor=pointer]:
+                        - /url: https://about.linkedin.com/
+                        - text: About
+                    - listitem [ref=f14e782]:
+                      - link [ref=f14e783] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/accessibility
+                        - text: Accessibility
+                    - listitem [ref=f14e784]:
+                      - link [ref=f14e785] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                        - text: Talent Solutions
+                    - listitem [ref=f14e786]:
+                      - link [ref=f14e787] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/legal/professional-community-policies
+                        - text: Professional Community Policies
+                    - listitem [ref=f14e788]:
+                      - link [ref=f14e789] [cursor=pointer]:
+                        - /url: https://careers.linkedin.com/
+                        - text: Careers
+                    - listitem [ref=f14e790]:
+                      - link [ref=f14e791] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/marketing-solutions?trk=n_nav_lms_f&src=li-footer
+                        - text: Marketing Solutions
+                    - listitem [ref=f14e792]:
+                      - button [ref=f14e794] [cursor=pointer]:
+                        - generic [ref=f14e796]:
+                          - text: Privacy & Terms
+                          - img [ref=f14e797]
+                    - listitem [ref=f14e799]:
+                      - link [ref=f14e800] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/help/linkedin/answer/62931
+                        - text: Ad Choices
+                    - listitem [ref=f14e801]:
+                      - link [ref=f14e802] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/marketing-solutions/ads?trk=n_nav_ads_f
+                        - text: Advertising
+                    - listitem [ref=f14e803]:
+                      - link [ref=f14e804] [cursor=pointer]:
+                        - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                        - text: Sales Solutions
+                    - listitem [ref=f14e805]:
+                      - link [ref=f14e806] [cursor=pointer]:
+                        - /url: https://mobile.linkedin.com/
+                        - text: Mobile
+                    - listitem [ref=f14e807]:
+                      - link [ref=f14e808] [cursor=pointer]:
+                        - /url: https://smallbusiness.linkedin.com?&src=li-footer
+                        - text: Small Business
+                    - listitem [ref=f14e809]:
+                      - link [ref=f14e810] [cursor=pointer]:
+                        - /url: https://safety.linkedin.com
+                        - text: Safety Center
+                - generic [ref=f14e812]:
+                  - list [ref=f14e813]:
+                    - listitem [ref=f14e814]:
+                      - img [ref=f14e815]
+                      - generic [ref=f14e817]:
+                        - link [ref=f14e818] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/help/linkedin?trk=d_flagship3_job_details
+                          - text: Questions?
+                        - paragraph [ref=f14e819]: Visit our Help Center.
+                    - listitem [ref=f14e820]:
+                      - img [ref=f14e821]
+                      - generic [ref=f14e823]:
+                        - link [ref=f14e824] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/psettings/
+                          - text: Manage your account and privacy
+                        - paragraph [ref=f14e825]: Go to your Settings.
+                    - listitem [ref=f14e826]:
+                      - img [ref=f14e827]
+                      - generic [ref=f14e829]:
+                        - link [ref=f14e830] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/help/linkedin/answer/a1339724
+                          - text: Recommendation transparency
+                        - paragraph [ref=f14e831]: Learn more about Recommended Content.
+                  - generic [ref=f14e832]:
+                    - generic [ref=f14e833]: Select Language
+                    - combobox [ref=f14e834]
+              - paragraph [ref=f14e835]: LinkedIn Corporation © 2026
+      - region [ref=f14e134]

@@ -1,0 +1,27 @@
+company: "Bellevue College"
+title: "Teaching Assistant – Programming Languages (C++)"
+type: "part-time"
+location: "Bellevue, WA"
+start_date: "Feb 2024"
+end_date: "Mar 2024"
+company_description: "Bellevue College is a public community college in Bellevue, WA offering associate and bachelor's degrees including a Bachelor of Science in Computer Science."
+
+bullets:
+  - "Assisted students with debugging C++ programs, focusing on memory management and execution flow"
+  - "Reinforced systems concepts including compilation, linking, and runtime behavior"
+
+tech_used:
+  - "C++"
+  - "GDB"
+  - "Linux"
+
+bullet_variants:
+  technical:
+    - "Guided students through debugging C++ programs, covering memory management topics such as pointer arithmetic, heap allocation, and stack behavior"
+    - "Reinforced low-level systems concepts including compilation pipeline, static and dynamic linking, and runtime execution flow"
+  impact:
+    - "Improved student debugging proficiency by providing targeted assistance on C++ memory management and execution flow issues"
+    - "Strengthened student understanding of systems fundamentals — compilation, linking, and runtime behavior — through direct instruction and code walkthroughs"
+  leadership:
+    - "Led one-on-one and small-group debugging sessions for C++ coursework, building students' confidence with memory management and low-level execution concepts"
+    - "Independently reinforced course material on systems concepts including compilation, linking, and runtime behavior, acting as a first point of contact for student questions"

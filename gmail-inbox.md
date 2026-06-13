@@ -1,0 +1,1131 @@
+- generic [ref=e1]:
+  - iframe [ref=e2]:
+    
+  - generic [ref=e10]:
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - link "Skip to content" [ref=e14] [cursor=pointer]:
+          - /url: ""
+        - link "Using Gmail with screen readers" [ref=e15] [cursor=pointer]:
+          - /url: ""
+      - heading [level=1] [ref=e17]:
+        - banner [ref=e18]:
+          - generic [ref=e19]:
+            - generic [ref=e20]:
+              - button "Main menu" [expanded] [ref=e21] [cursor=pointer]:
+                - img [ref=e22]
+              - link "Gmail" [ref=e26] [cursor=pointer]:
+                - /url: "#inbox"
+                - img [ref=e27]
+            - generic [ref=e28]:
+              - search [ref=e30]:
+                - heading "Search" [level=2] [ref=e31]
+                - table [ref=e1250]:
+                  - rowgroup [ref=e1251]:
+                    - row [ref=e1252]:
+                      - cell [ref=e1253]:
+                        - textbox "Search mail" [ref=e1254]
+                - button "Advanced search options" [ref=e34] [cursor=pointer]:
+                  - img [ref=e35]
+                - button "Search mail" [disabled] [ref=e37] [cursor=pointer]:
+                  - img [ref=e38]
+              - generic [ref=e41]:
+                - button "Support" [ref=e1256] [cursor=pointer]:
+                  - img [ref=e1257]
+                - button "Settings" [ref=e45] [cursor=pointer]:
+                  - img [ref=e46]
+                - generic [ref=e1261]:
+                  - generic:
+                    - button "Try Gemini" [ref=e1264] [cursor=pointer]:
+                      - img [ref=e1267]
+                    - tooltip [ref=e1270]: Try Gemini
+                - generic [ref=e1273]:
+                  - button "Upgrade" [ref=e1275] [cursor=pointer]:
+                    - generic [ref=e1277]: Upgrade
+                  - tooltip [ref=e1278]: Upgrade for premium features
+            - generic [ref=e50]:
+              - button "Google apps" [ref=e54] [cursor=pointer]:
+                - img [ref=e55]
+              - 'button "Google Account: Igor Janotti (igorjanottibusiness@gmail.com)" [ref=e60] [cursor=pointer]':
+                - img [ref=e62]
+      - alert [ref=e65]:
+        - generic [ref=e67]:
+          - generic [ref=e1239]: Enable desktop notifications for Gmail.
+          - generic [ref=e1240]:
+            - link "OK" [ref=e1241] [cursor=pointer]
+            - link "No thanks" [ref=e1242] [cursor=pointer]
+          - button "Close" [ref=e1243] [cursor=pointer]
+    - generic [ref=e68]:
+      - navigation [ref=e69]:
+        - button "Compose" [ref=e72] [cursor=pointer]
+        - generic [ref=e78]:
+          - generic "Labels" [ref=e80]:
+            - heading "Labels" [level=2] [ref=e81]
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e85]:
+                  - generic [ref=e1283]:
+                    - link "Inbox 40 unread" [ref=e1285] [cursor=pointer]:
+                      - /url: https://mail.google.com/mail/u/0/#inbox
+                      - text: Inbox
+                    - generic [ref=e1286]: "40"
+                  - link "Starred" [ref=e1293] [cursor=pointer]:
+                    - /url: https://mail.google.com/mail/u/0/#starred
+                  - link "Snoozed" [ref=e1300] [cursor=pointer]:
+                    - /url: https://mail.google.com/mail/u/0/#snoozed
+                  - link "Sent" [ref=e1307] [cursor=pointer]:
+                    - /url: https://mail.google.com/mail/u/0/#sent
+                  - generic [ref=e1312]:
+                    - link "Drafts 1 unread" [ref=e1314] [cursor=pointer]:
+                      - /url: https://mail.google.com/mail/u/0/#drafts
+                      - text: Drafts
+                    - generic [ref=e1315]: "1"
+                - link "Purchases has menu" [ref=e1322] [cursor=pointer]:
+                  - /url: https://mail.google.com/mail/u/0/#category/purchases
+                  - text: Purchases
+              - button "More labels" [ref=e133] [cursor=pointer]:
+                - generic [ref=e134]: More
+          - generic [ref=e137]:
+            - heading "Labels" [ref=e138]
+            - button "Create new label" [ref=e139] [cursor=pointer]
+          - generic:
+            - generic "Labels":
+              - heading "Labels" [level=2] [ref=e140]
+      - generic [ref=e145]:
+        - generic [ref=e148]:
+          - generic [ref=e151]:
+            - button "Select" [ref=e153] [cursor=pointer]:
+              - checkbox [ref=e155]
+            - button "Refresh" [ref=e158] [cursor=pointer]
+            - button "More email options" [ref=e162] [cursor=pointer]
+          - generic [ref=e165]:
+            - generic [ref=e167]:
+              - button "Show more messages" [ref=e168] [cursor=pointer]:
+                - generic [ref=e169]:
+                  - generic [ref=e170]: 1–50
+                  - text: of 104
+              - button "Newer" [disabled] [ref=e171]
+              - button "Older" [ref=e172] [cursor=pointer]
+            - generic [ref=e176]:
+              - button "Input tools on/off (Ctrl-Shift-K)" [ref=e177] [cursor=pointer]
+              - button "Select input tool" [ref=e179] [cursor=pointer]
+        - generic [ref=e182]:
+          - main [ref=e185]:
+            - heading "Conversations" [level=2] [ref=e187]
+            - table [ref=e189]:
+              - rowgroup [ref=e190]:
+                - tablist [ref=e191]:
+                  - heading "Primary, 5 new messages," [level=3] [ref=e192]:
+                    - tab "Primary, 5 new messages," [selected] [ref=e193] [cursor=pointer]:
+                      - generic [ref=e195]:
+                        - generic [ref=e197]:
+                          - generic [ref=e198]: 5 new
+                          - generic [ref=e199]: Primary
+                        - generic [ref=e200]: dataannotation.tech — Confirm your dataannotation.tech account
+                  - heading "Promotions" [level=3] [ref=e201]:
+                    - tab "Promotions" [ref=e202] [cursor=pointer]:
+                      - generic [ref=e207]: Promotions
+                  - heading "Social, 4 new messages," [level=3] [ref=e208]:
+                    - tab "Social, 4 new messages," [ref=e209] [cursor=pointer]:
+                      - generic [ref=e211]:
+                        - generic [ref=e213]:
+                          - generic [ref=e214]: 4 new
+                          - generic [ref=e215]: Social
+                        - generic [ref=e216]: LinkedIn — 👤 Igor, add Rittu Stopherd - Vice President of Retail and Food & Beverage Technology
+                  - heading "Updates" [level=3] [ref=e217]:
+                    - tab "Updates" [ref=e218] [cursor=pointer]:
+                      - generic [ref=e223]: Updates
+                  - cell
+                  - cell
+                - row
+            - tabpanel "Primary" [ref=e226]:
+              - grid [ref=e1324]:
+                - rowgroup [ref=e1325]:
+                  - row "unread, dataannotation.tech, Confirm your dataannotation.tech account, 12:15 PM, DataAnnotation Welcome Igor Janotti! We're happy to have you with us. Please confirm your email to continue. Confirm email © 2026 DataAnnotation." [ref=e1326] [cursor=pointer]:
+                    - gridcell [ref=e1327]
+                    - gridcell "unread, dataannotation.tech, Confirm your dataannotation.tech account, 12:15 PM, DataAnnotation Welcome Igor Janotti! We're happy to have you with us. Please confirm your email to continue. Confirm email © 2026 DataAnnotation." [ref=e1328]:
+                      - checkbox "unread, dataannotation.tech, Confirm your dataannotation.tech account, 12:15 PM, DataAnnotation Welcome Igor Janotti! We're happy to have you with us. Please confirm your email to continue. Confirm email © 2026 DataAnnotation." [ref=e1329]
+                    - gridcell "Not starred" [ref=e1330]:
+                      - button "Not starred" [ref=e1331]
+                    - gridcell "dataannotation.tech" [ref=e1332]:
+                      - generic [ref=e1334]: dataannotation.tech
+                    - gridcell "Confirm your dataannotation.tech account - DataAnnotation Welcome Igor Janotti! We're happy to have you with us. Please confirm your email to continue. Confirm email © 2026 DataAnnotation" [ref=e1335]:
+                      - link "Confirm your dataannotation.tech account - DataAnnotation Welcome Igor Janotti! We're happy to have you with us. Please confirm your email to continue. Confirm email © 2026 DataAnnotation" [ref=e1336]:
+                        - generic [ref=e1337]:
+                          - generic [ref=e1339]: Confirm your dataannotation.tech account
+                          - generic [ref=e1340]:
+                            - generic [ref=e1341]: "-"
+                            - text: DataAnnotation Welcome Igor Janotti! We're happy to have you with us. Please confirm your email to continue. Confirm email © 2026 DataAnnotation
+                    - gridcell [ref=e1342]
+                    - gridcell "Wed, Jun 3, 2026, 12:15 PM" [ref=e1343]:
+                      - generic "Wed, Jun 3, 2026, 12:15 PM" [ref=e1344]: 12:15 PM
+                    - gridcell
+                  - row "unread, humanresources, EEO Self-Identification Form, 12:11 PM, Dear , Your profile is currently being reviewed for a position by either Ampcus Incorporated or one of its subsidiaries, Bravens, Inc or iTech Solutions, Inc.. As equal employment opportunity employers." [ref=e1345] [cursor=pointer]:
+                    - gridcell [ref=e1346]
+                    - gridcell "unread, humanresources, EEO Self-Identification Form, 12:11 PM, Dear , Your profile is currently being reviewed for a position by either Ampcus Incorporated or one of its subsidiaries, Bravens, Inc or iTech Solutions, Inc.. As equal employment opportunity employers." [ref=e1347]:
+                      - checkbox "unread, humanresources, EEO Self-Identification Form, 12:11 PM, Dear , Your profile is currently being reviewed for a position by either Ampcus Incorporated or one of its subsidiaries, Bravens, Inc or iTech Solutions, Inc.. As equal employment opportunity employers." [ref=e1348]
+                    - gridcell "Not starred" [ref=e1349]:
+                      - button "Not starred" [ref=e1350]
+                    - gridcell "humanresources" [ref=e1351]:
+                      - generic [ref=e1353]: humanresources
+                    - gridcell "EEO Self-Identification Form - Dear , Your profile is currently being reviewed for a position by either Ampcus Incorporated or one of its subsidiaries, Bravens, Inc or iTech Solutions, Inc.. As equal employment opportunity employers" [ref=e1354]:
+                      - link "EEO Self-Identification Form - Dear , Your profile is currently being reviewed for a position by either Ampcus Incorporated or one of its subsidiaries, Bravens, Inc or iTech Solutions, Inc.. As equal employment opportunity employers" [ref=e1355]:
+                        - generic [ref=e1356]:
+                          - generic [ref=e1358]: EEO Self-Identification Form
+                          - generic [ref=e1359]:
+                            - generic [ref=e1360]: "-"
+                            - text: Dear , Your profile is currently being reviewed for a position by either Ampcus Incorporated or one of its subsidiaries, Bravens, Inc or iTech Solutions, Inc.. As equal employment opportunity employers
+                    - gridcell [ref=e1361]
+                    - gridcell "Wed, Jun 3, 2026, 12:11 PM" [ref=e1362]:
+                      - generic "Wed, Jun 3, 2026, 12:11 PM" [ref=e1363]: 12:11 PM
+                    - gridcell
+                  - 'row "unread, noreply, Thank you for Applying to Amazon!, 12:11 PM, Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) position. What happens next?." [ref=e1364] [cursor=pointer]':
+                    - gridcell [ref=e1365]
+                    - 'gridcell "unread, noreply, Thank you for Applying to Amazon!, 12:11 PM, Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) position. What happens next?." [ref=e1366]':
+                      - 'checkbox "unread, noreply, Thank you for Applying to Amazon!, 12:11 PM, Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) position. What happens next?." [ref=e1367]'
+                    - gridcell "Not starred" [ref=e1368]:
+                      - button "Not starred" [ref=e1369]
+                    - gridcell "noreply" [ref=e1370]:
+                      - generic [ref=e1372]: noreply
+                    - 'gridcell "Thank you for Applying to Amazon! - Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) position. What happens next?" [ref=e1373]':
+                      - 'link "Thank you for Applying to Amazon! - Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) position. What happens next?" [ref=e1374]':
+                        - generic [ref=e1375]:
+                          - generic [ref=e1377]: Thank you for Applying to Amazon!
+                          - generic [ref=e1378]:
+                            - generic [ref=e1379]: "-"
+                            - text: "Amazon.jobs Hi Igor, Thanks for applying to Amazon! We've received your application for the Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) position. What happens next?"
+                    - gridcell [ref=e1380]
+                    - gridcell "Wed, Jun 3, 2026, 12:11 PM" [ref=e1381]:
+                      - generic "Wed, Jun 3, 2026, 12:11 PM" [ref=e1382]: 12:11 PM
+                    - gridcell
+                  - 'row "unread, HumanResources, Application Received for Job #26-02968, 12:11 PM, Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.." [ref=e1383] [cursor=pointer]':
+                    - gridcell [ref=e1384]
+                    - 'gridcell "unread, HumanResources, Application Received for Job #26-02968, 12:11 PM, Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.." [ref=e1385]':
+                      - 'checkbox "unread, HumanResources, Application Received for Job #26-02968, 12:11 PM, Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.." [ref=e1386]'
+                    - gridcell "Not starred" [ref=e1387]:
+                      - button "Not starred" [ref=e1388]
+                    - gridcell "HumanResources" [ref=e1389]:
+                      - generic [ref=e1391]: HumanResources
+                    - 'gridcell "Application Received for Job #26-02968 - Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities." [ref=e1392]':
+                      - 'link "Application Received for Job #26-02968 - Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities." [ref=e1393]':
+                        - generic [ref=e1394]:
+                          - generic [ref=e1396]: "Application Received for Job #26-02968"
+                          - generic [ref=e1397]:
+                            - generic [ref=e1398]: "-"
+                            - text: Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.
+                    - gridcell [ref=e1399]
+                    - gridcell "Wed, Jun 3, 2026, 12:11 PM" [ref=e1400]:
+                      - generic "Wed, Jun 3, 2026, 12:11 PM" [ref=e1401]: 12:11 PM
+                    - gridcell
+                  - row "unread, Brightline Hiring T., Thank you for applying to Brightline!! 🎉, 12:10 PM, Hi Igor, Thanks so much for applying to Brightline! We're thrilled that you're interested in joining our team. Once our hiring team has reviewed your application we will email you with an." [ref=e1402] [cursor=pointer]:
+                    - gridcell [ref=e1403]
+                    - gridcell "unread, Brightline Hiring T., Thank you for applying to Brightline!! 🎉, 12:10 PM, Hi Igor, Thanks so much for applying to Brightline! We're thrilled that you're interested in joining our team. Once our hiring team has reviewed your application we will email you with an." [ref=e1404]:
+                      - checkbox "unread, Brightline Hiring T., Thank you for applying to Brightline!! 🎉, 12:10 PM, Hi Igor, Thanks so much for applying to Brightline! We're thrilled that you're interested in joining our team. Once our hiring team has reviewed your application we will email you with an." [ref=e1405]
+                    - gridcell "Not starred" [ref=e1406]:
+                      - button "Not starred" [ref=e1407]
+                    - gridcell "Brightline Hiring T." [ref=e1408]:
+                      - generic [ref=e1410]: Brightline Hiring T.
+                    - gridcell "Thank you for applying to Brightline!! 🎉 - Hi Igor, Thanks so much for applying to Brightline! We're thrilled that you're interested in joining our team. Once our hiring team has reviewed your application we will email you with an" [ref=e1411]:
+                      - link "Thank you for applying to Brightline!! 🎉 - Hi Igor, Thanks so much for applying to Brightline! We're thrilled that you're interested in joining our team. Once our hiring team has reviewed your application we will email you with an" [ref=e1412]:
+                        - generic [ref=e1413]:
+                          - generic [ref=e1416]:
+                            - text: Thank you for applying to Brightline!!
+                            - img "🎉" [ref=e1417]
+                          - generic [ref=e1418]:
+                            - generic [ref=e1419]: "-"
+                            - text: Hi Igor, Thanks so much for applying to Brightline! We're thrilled that you're interested in joining our team. Once our hiring team has reviewed your application we will email you with an
+                    - gridcell [ref=e1420]
+                    - gridcell "Wed, Jun 3, 2026, 12:10 PM" [ref=e1421]:
+                      - generic "Wed, Jun 3, 2026, 12:10 PM" [ref=e1422]: 12:10 PM
+                    - gridcell
+                  - row "LinkedIn, Snowflake CMO recently posted, Jun 2, We're excited to announce a milestone quarter, with product revenue reaching… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1423] [cursor=pointer]:
+                    - gridcell [ref=e1424]
+                    - gridcell "LinkedIn, Snowflake CMO recently posted, Jun 2, We're excited to announce a milestone quarter, with product revenue reaching… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1425]:
+                      - checkbox "LinkedIn, Snowflake CMO recently posted, Jun 2, We're excited to announce a milestone quarter, with product revenue reaching… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1426]
+                    - gridcell "Not starred" [ref=e1427]:
+                      - button "Not starred" [ref=e1428]
+                    - gridcell "LinkedIn" [ref=e1429]:
+                      - generic [ref=e1431]: LinkedIn
+                    - gridcell "Snowflake CMO recently posted - We're excited to announce a milestone quarter, with product revenue reaching… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1432]:
+                      - link "Snowflake CMO recently posted - We're excited to announce a milestone quarter, with product revenue reaching… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1434]:
+                        - generic [ref=e1435]:
+                          - generic [ref=e1437]: Snowflake CMO recently posted
+                          - generic [ref=e1438]:
+                            - generic [ref=e1439]: "-"
+                            - text: We're excited to announce a milestone quarter, with product revenue reaching… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1440]
+                    - gridcell "Tue, Jun 2, 2026, 9:36 PM" [ref=e1441]:
+                      - generic "Tue, Jun 2, 2026, 9:36 PM" [ref=e1442]: Jun 2
+                    - gridcell
+                  - 'row "unread, noreply 2, Your Amazon job application is incomplete!, Jun 1, Amazon.jobs Hi Igor, We noticed that your application for the position of Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) is incomplete. We can''t consider you for the." [ref=e1443] [cursor=pointer]':
+                    - gridcell [ref=e1444]
+                    - 'gridcell "unread, noreply 2, Your Amazon job application is incomplete!, Jun 1, Amazon.jobs Hi Igor, We noticed that your application for the position of Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) is incomplete. We can''t consider you for the." [ref=e1445]':
+                      - 'checkbox "unread, noreply 2, Your Amazon job application is incomplete!, Jun 1, Amazon.jobs Hi Igor, We noticed that your application for the position of Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) is incomplete. We can''t consider you for the." [ref=e1446]'
+                    - gridcell "Not starred" [ref=e1447]:
+                      - button "Not starred" [ref=e1448]
+                    - gridcell "noreply 2" [ref=e1449]:
+                      - generic [ref=e1450]:
+                        - generic [ref=e1451]: noreply
+                        - generic [ref=e1452]: "2"
+                    - 'gridcell "Your Amazon job application is incomplete! - Amazon.jobs Hi Igor, We noticed that your application for the position of Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) is incomplete. We can''t consider you for the" [ref=e1453]':
+                      - 'link "Your Amazon job application is incomplete! - Amazon.jobs Hi Igor, We noticed that your application for the position of Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) is incomplete. We can''t consider you for the" [ref=e1454]':
+                        - generic [ref=e1455]:
+                          - generic [ref=e1457]: Your Amazon job application is incomplete!
+                          - generic [ref=e1458]:
+                            - generic [ref=e1459]: "-"
+                            - text: "Amazon.jobs Hi Igor, We noticed that your application for the position of Software Development Engineer, Elastic Load Balancing (ELB) (ID: 10402104) is incomplete. We can't consider you for the"
+                    - gridcell [ref=e1460]
+                    - gridcell "Mon, Jun 1, 2026, 10:49 AM" [ref=e1461]:
+                      - generic "Mon, Jun 1, 2026, 10:49 AM" [ref=e1462]: Jun 1
+                    - gridcell
+                  - row "unread, LinkedIn, Bellevue College recently posted, May 31, Congratulations to Wen Yin on being named a World Impact Scholar by Phi Theta… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1463] [cursor=pointer]:
+                    - gridcell [ref=e1464]
+                    - gridcell "unread, LinkedIn, Bellevue College recently posted, May 31, Congratulations to Wen Yin on being named a World Impact Scholar by Phi Theta… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1465]:
+                      - checkbox "unread, LinkedIn, Bellevue College recently posted, May 31, Congratulations to Wen Yin on being named a World Impact Scholar by Phi Theta… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1466]
+                    - gridcell "Not starred" [ref=e1467]:
+                      - button "Not starred" [ref=e1468]
+                    - gridcell "LinkedIn" [ref=e1469]:
+                      - generic [ref=e1471]: LinkedIn
+                    - gridcell "Bellevue College recently posted - Congratulations to Wen Yin on being named a World Impact Scholar by Phi Theta… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1472]:
+                      - link "Bellevue College recently posted - Congratulations to Wen Yin on being named a World Impact Scholar by Phi Theta… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1474]:
+                        - generic [ref=e1475]:
+                          - generic [ref=e1477]: Bellevue College recently posted
+                          - generic [ref=e1478]:
+                            - generic [ref=e1479]: "-"
+                            - text: Congratulations to Wen Yin on being named a World Impact Scholar by Phi Theta… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1480]
+                    - gridcell "Sun, May 31, 2026, 9:36 PM" [ref=e1481]:
+                      - generic "Sun, May 31, 2026, 9:36 PM" [ref=e1482]: May 31
+                    - gridcell
+                  - row "unread, myORCA, myORCA Account Activated, May 31, myORCA Account Activated Welcome Igor! Your new myORCA account igorjanottibusiness@gmail.com was activated on May 31, 2026. Need help getting started? Visit The ORCA Help Center. Thank you, ORCA." [ref=e1483] [cursor=pointer]:
+                    - gridcell [ref=e1484]
+                    - gridcell "unread, myORCA, myORCA Account Activated, May 31, myORCA Account Activated Welcome Igor! Your new myORCA account igorjanottibusiness@gmail.com was activated on May 31, 2026. Need help getting started? Visit The ORCA Help Center. Thank you, ORCA." [ref=e1485]:
+                      - checkbox "unread, myORCA, myORCA Account Activated, May 31, myORCA Account Activated Welcome Igor! Your new myORCA account igorjanottibusiness@gmail.com was activated on May 31, 2026. Need help getting started? Visit The ORCA Help Center. Thank you, ORCA." [ref=e1486]
+                    - gridcell "Not starred" [ref=e1487]:
+                      - button "Not starred" [ref=e1488]
+                    - gridcell "myORCA" [ref=e1489]:
+                      - generic [ref=e1491]: myORCA
+                    - gridcell "myORCA Account Activated - myORCA Account Activated Welcome Igor! Your new myORCA account igorjanottibusiness@gmail.com was activated on May 31, 2026. Need help getting started? Visit The ORCA Help Center. Thank you, ORCA" [ref=e1492]:
+                      - link "myORCA Account Activated - myORCA Account Activated Welcome Igor! Your new myORCA account igorjanottibusiness@gmail.com was activated on May 31, 2026. Need help getting started? Visit The ORCA Help Center. Thank you, ORCA" [ref=e1493]:
+                        - generic [ref=e1494]:
+                          - generic [ref=e1496]: myORCA Account Activated
+                          - generic [ref=e1497]:
+                            - generic [ref=e1498]: "-"
+                            - text: myORCA Account Activated Welcome Igor! Your new myORCA account igorjanottibusiness@gmail.com was activated on May 31, 2026. Need help getting started? Visit The ORCA Help Center. Thank you, ORCA
+                    - gridcell [ref=e1499]
+                    - gridcell "Sun, May 31, 2026, 9:08 PM" [ref=e1500]:
+                      - generic "Sun, May 31, 2026, 9:08 PM" [ref=e1501]: May 31
+                    - gridcell
+                  - 'row "myORCA, myORCA Account Activation, May 31, myORCA Account Activation Dear Igor, Thank you for creating a new myORCA account! This email address will be your username: igorjanottibusiness@gmail.com You must activate your account to be able to." [ref=e1502] [cursor=pointer]':
+                    - gridcell [ref=e1503]
+                    - 'gridcell "myORCA, myORCA Account Activation, May 31, myORCA Account Activation Dear Igor, Thank you for creating a new myORCA account! This email address will be your username: igorjanottibusiness@gmail.com You must activate your account to be able to." [ref=e1504]':
+                      - 'checkbox "myORCA, myORCA Account Activation, May 31, myORCA Account Activation Dear Igor, Thank you for creating a new myORCA account! This email address will be your username: igorjanottibusiness@gmail.com You must activate your account to be able to." [ref=e1505]'
+                    - gridcell "Not starred" [ref=e1506]:
+                      - button "Not starred" [ref=e1507]
+                    - gridcell "myORCA" [ref=e1508]:
+                      - generic [ref=e1510]: myORCA
+                    - 'gridcell "myORCA Account Activation - myORCA Account Activation Dear Igor, Thank you for creating a new myORCA account! This email address will be your username: igorjanottibusiness@gmail.com You must activate your account to be able to" [ref=e1511]':
+                      - 'link "myORCA Account Activation - myORCA Account Activation Dear Igor, Thank you for creating a new myORCA account! This email address will be your username: igorjanottibusiness@gmail.com You must activate your account to be able to" [ref=e1512]':
+                        - generic [ref=e1513]:
+                          - generic [ref=e1515]: myORCA Account Activation
+                          - generic [ref=e1516]:
+                            - generic [ref=e1517]: "-"
+                            - text: "myORCA Account Activation Dear Igor, Thank you for creating a new myORCA account! This email address will be your username: igorjanottibusiness@gmail.com You must activate your account to be able to"
+                    - gridcell [ref=e1518]
+                    - gridcell "Sun, May 31, 2026, 9:07 PM" [ref=e1519]:
+                      - generic "Sun, May 31, 2026, 9:07 PM" [ref=e1520]: May 31
+                    - gridcell
+                  - row "unread, LinkedIn, New jobs similar to Software Engineer - Person Matching at Truveta, May 31, Jobs similar to Software Engineer - Person Matching at Truveta ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1521] [cursor=pointer]:
+                    - gridcell [ref=e1522]
+                    - gridcell "unread, LinkedIn, New jobs similar to Software Engineer - Person Matching at Truveta, May 31, Jobs similar to Software Engineer - Person Matching at Truveta ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1523]:
+                      - checkbox "unread, LinkedIn, New jobs similar to Software Engineer - Person Matching at Truveta, May 31, Jobs similar to Software Engineer - Person Matching at Truveta ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1524]
+                    - gridcell "Not starred" [ref=e1525]:
+                      - button "Not starred" [ref=e1526]
+                    - gridcell "LinkedIn" [ref=e1527]:
+                      - generic [ref=e1529]: LinkedIn
+                    - gridcell "New jobs similar to Software Engineer - Person Matching at Truveta - Jobs similar to Software Engineer - Person Matching at Truveta ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1530]:
+                      - link "New jobs similar to Software Engineer - Person Matching at Truveta - Jobs similar to Software Engineer - Person Matching at Truveta ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1532]:
+                        - generic [ref=e1533]:
+                          - generic [ref=e1535]: New jobs similar to Software Engineer - Person Matching at Truveta
+                          - generic [ref=e1536]:
+                            - generic [ref=e1537]: "-"
+                            - text: Jobs similar to Software Engineer - Person Matching at Truveta ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1538]
+                    - gridcell "Sun, May 31, 2026, 5:36 PM" [ref=e1539]:
+                      - generic "Sun, May 31, 2026, 5:36 PM" [ref=e1540]: May 31
+                    - gridcell
+                  - 'row "unread, noreply, Amazon application: Status update, May 30, Amazon.jobs Hi Igor, Thank you for your application for the position of Front-End Engineer, EC2 Core Platform (ID: 10390297). After careful consideration and review of your application, we have decided." [ref=e1541] [cursor=pointer]':
+                    - gridcell [ref=e1542]
+                    - 'gridcell "unread, noreply, Amazon application: Status update, May 30, Amazon.jobs Hi Igor, Thank you for your application for the position of Front-End Engineer, EC2 Core Platform (ID: 10390297). After careful consideration and review of your application, we have decided." [ref=e1543]':
+                      - 'checkbox "unread, noreply, Amazon application: Status update, May 30, Amazon.jobs Hi Igor, Thank you for your application for the position of Front-End Engineer, EC2 Core Platform (ID: 10390297). After careful consideration and review of your application, we have decided." [ref=e1544]'
+                    - gridcell "Not starred" [ref=e1545]:
+                      - button "Not starred" [ref=e1546]
+                    - gridcell "noreply" [ref=e1547]:
+                      - generic [ref=e1549]: noreply
+                    - 'gridcell "Amazon application: Status update - Amazon.jobs Hi Igor, Thank you for your application for the position of Front-End Engineer, EC2 Core Platform (ID: 10390297). After careful consideration and review of your application, we have decided" [ref=e1550]':
+                      - 'link "Amazon application: Status update - Amazon.jobs Hi Igor, Thank you for your application for the position of Front-End Engineer, EC2 Core Platform (ID: 10390297). After careful consideration and review of your application, we have decided" [ref=e1551]':
+                        - generic [ref=e1552]:
+                          - generic [ref=e1554]: "Amazon application: Status update"
+                          - generic [ref=e1555]:
+                            - generic [ref=e1556]: "-"
+                            - text: "Amazon.jobs Hi Igor, Thank you for your application for the position of Front-End Engineer, EC2 Core Platform (ID: 10390297). After careful consideration and review of your application, we have decided"
+                    - gridcell [ref=e1557]
+                    - gridcell "Sat, May 30, 2026, 10:46 PM" [ref=e1558]:
+                      - generic "Sat, May 30, 2026, 10:46 PM" [ref=e1559]: May 30
+                    - gridcell
+                  - 'row "unread, LinkedIn, Igor, your job’s expiring on Jun 2: Software Dev Engineer I at Ampcus Inc, May 30, Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1560] [cursor=pointer]':
+                    - gridcell [ref=e1561]
+                    - 'gridcell "unread, LinkedIn, Igor, your job’s expiring on Jun 2: Software Dev Engineer I at Ampcus Inc, May 30, Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1562]':
+                      - 'checkbox "unread, LinkedIn, Igor, your job’s expiring on Jun 2: Software Dev Engineer I at Ampcus Inc, May 30, Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1563]'
+                    - gridcell "Not starred" [ref=e1564]:
+                      - button "Not starred" [ref=e1565]
+                    - gridcell "LinkedIn" [ref=e1566]:
+                      - generic [ref=e1568]: LinkedIn
+                    - 'gridcell "Igor, your job’s expiring on Jun 2: Software Dev Engineer I at Ampcus Inc - Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1569]':
+                      - 'link "Igor, your job’s expiring on Jun 2: Software Dev Engineer I at Ampcus Inc - Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1571]':
+                        - generic [ref=e1572]:
+                          - generic [ref=e1574]: "Igor, your job’s expiring on Jun 2: Software Dev Engineer I at Ampcus Inc"
+                          - generic [ref=e1575]:
+                            - generic [ref=e1576]: "-"
+                            - text: Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1577]
+                    - gridcell "Sat, May 30, 2026, 10:52 AM" [ref=e1578]:
+                      - generic "Sat, May 30, 2026, 10:52 AM" [ref=e1579]: May 30
+                    - gridcell
+                  - row "unread, LinkedIn, Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture, May 30, Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1580] [cursor=pointer]:
+                    - gridcell [ref=e1581]
+                    - gridcell "unread, LinkedIn, Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture, May 30, Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1582]:
+                      - checkbox "unread, LinkedIn, Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture, May 30, Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1583]
+                    - gridcell "Not starred" [ref=e1584]:
+                      - button "Not starred" [ref=e1585]
+                    - gridcell "LinkedIn" [ref=e1586]:
+                      - generic [ref=e1588]: LinkedIn
+                    - gridcell "Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture - Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1589]:
+                      - link "Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture - Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1591]:
+                        - generic [ref=e1592]:
+                          - generic [ref=e1594]: Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture
+                          - generic [ref=e1595]:
+                            - generic [ref=e1596]: "-"
+                            - text: Your application to Software Engineer, Emerging Product - USDS at TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1597]
+                    - gridcell "Sat, May 30, 2026, 12:43 AM" [ref=e1598]:
+                      - generic "Sat, May 30, 2026, 12:43 AM" [ref=e1599]: May 30
+                    - gridcell
+                  - row "unread, LinkedIn, New jobs similar to Software Engineer I at OneStream Software, May 29, Jobs similar to Software Engineer I at OneStream Software ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1600] [cursor=pointer]:
+                    - gridcell [ref=e1601]
+                    - gridcell "unread, LinkedIn, New jobs similar to Software Engineer I at OneStream Software, May 29, Jobs similar to Software Engineer I at OneStream Software ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1602]:
+                      - checkbox "unread, LinkedIn, New jobs similar to Software Engineer I at OneStream Software, May 29, Jobs similar to Software Engineer I at OneStream Software ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1603]
+                    - gridcell "Not starred" [ref=e1604]:
+                      - button "Not starred" [ref=e1605]
+                    - gridcell "LinkedIn" [ref=e1606]:
+                      - generic [ref=e1608]: LinkedIn
+                    - gridcell "New jobs similar to Software Engineer I at OneStream Software - Jobs similar to Software Engineer I at OneStream Software ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1609]:
+                      - link "New jobs similar to Software Engineer I at OneStream Software - Jobs similar to Software Engineer I at OneStream Software ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1611]:
+                        - generic [ref=e1612]:
+                          - generic [ref=e1614]: New jobs similar to Software Engineer I at OneStream Software
+                          - generic [ref=e1615]:
+                            - generic [ref=e1616]: "-"
+                            - text: Jobs similar to Software Engineer I at OneStream Software ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1617]
+                    - gridcell "Fri, May 29, 2026, 5:36 PM" [ref=e1618]:
+                      - generic "Fri, May 29, 2026, 5:36 PM" [ref=e1619]: May 29
+                    - gridcell
+                  - row "Starbucks Careers, Review Your Job Recommendations And Apply, May 29, Hello! Thanks again for creating an account at Starbucks Careers. We hope you've been enjoying your experience building your profile and searching for job opportunities. Review Job Recommendations." [ref=e1620] [cursor=pointer]:
+                    - gridcell [ref=e1621]
+                    - gridcell "Starbucks Careers, Review Your Job Recommendations And Apply, May 29, Hello! Thanks again for creating an account at Starbucks Careers. We hope you've been enjoying your experience building your profile and searching for job opportunities. Review Job Recommendations." [ref=e1622]:
+                      - checkbox "Starbucks Careers, Review Your Job Recommendations And Apply, May 29, Hello! Thanks again for creating an account at Starbucks Careers. We hope you've been enjoying your experience building your profile and searching for job opportunities. Review Job Recommendations." [ref=e1623]
+                    - gridcell "Not starred" [ref=e1624]:
+                      - button "Not starred" [ref=e1625]
+                    - gridcell "Starbucks Careers" [ref=e1626]:
+                      - generic [ref=e1628]: Starbucks Careers
+                    - gridcell "Review Your Job Recommendations And Apply - Hello! Thanks again for creating an account at Starbucks Careers. We hope you've been enjoying your experience building your profile and searching for job opportunities. Review Job Recommendations" [ref=e1629]:
+                      - link "Review Your Job Recommendations And Apply - Hello! Thanks again for creating an account at Starbucks Careers. We hope you've been enjoying your experience building your profile and searching for job opportunities. Review Job Recommendations" [ref=e1630]:
+                        - generic [ref=e1631]:
+                          - generic [ref=e1633]: Review Your Job Recommendations And Apply
+                          - generic [ref=e1634]:
+                            - generic [ref=e1635]: "-"
+                            - text: Hello! Thanks again for creating an account at Starbucks Careers. We hope you've been enjoying your experience building your profile and searching for job opportunities. Review Job Recommendations
+                    - gridcell [ref=e1636]
+                    - gridcell "Fri, May 29, 2026, 3:12 PM" [ref=e1637]:
+                      - generic "Fri, May 29, 2026, 3:12 PM" [ref=e1638]: May 29
+                    - gridcell
+                  - 'row "noreply 3, Keep track of your application, May 29, Amazon.jobs Hi Igor, Thank you for your interest in Software Dev Engineer, AWS Infrastructure Security, AWS InfraSec Security Products and Services (ID: 10408692). If you have completed the application." [ref=e1639] [cursor=pointer]':
+                    - gridcell [ref=e1640]
+                    - 'gridcell "noreply 3, Keep track of your application, May 29, Amazon.jobs Hi Igor, Thank you for your interest in Software Dev Engineer, AWS Infrastructure Security, AWS InfraSec Security Products and Services (ID: 10408692). If you have completed the application." [ref=e1641]':
+                      - 'checkbox "noreply 3, Keep track of your application, May 29, Amazon.jobs Hi Igor, Thank you for your interest in Software Dev Engineer, AWS Infrastructure Security, AWS InfraSec Security Products and Services (ID: 10408692). If you have completed the application." [ref=e1642]'
+                    - gridcell "Not starred" [ref=e1643]:
+                      - button "Not starred" [ref=e1644]
+                    - gridcell "noreply 3" [ref=e1645]:
+                      - generic [ref=e1646]:
+                        - generic [ref=e1647]: noreply
+                        - generic [ref=e1648]: "3"
+                    - 'gridcell "Keep track of your application - Amazon.jobs Hi Igor, Thank you for your interest in Software Dev Engineer, AWS Infrastructure Security, AWS InfraSec Security Products and Services (ID: 10408692). If you have completed the application" [ref=e1649]':
+                      - 'link "Keep track of your application - Amazon.jobs Hi Igor, Thank you for your interest in Software Dev Engineer, AWS Infrastructure Security, AWS InfraSec Security Products and Services (ID: 10408692). If you have completed the application" [ref=e1650]':
+                        - generic [ref=e1651]:
+                          - generic [ref=e1653]: Keep track of your application
+                          - generic [ref=e1654]:
+                            - generic [ref=e1655]: "-"
+                            - text: "Amazon.jobs Hi Igor, Thank you for your interest in Software Dev Engineer, AWS Infrastructure Security, AWS InfraSec Security Products and Services (ID: 10408692). If you have completed the application"
+                    - gridcell [ref=e1656]
+                    - gridcell "Fri, May 29, 2026, 10:49 AM" [ref=e1657]:
+                      - generic "Fri, May 29, 2026, 10:49 AM" [ref=e1658]: May 29
+                    - gridcell
+                  - 'row "noreply, Thank you for Applying to Amazon!, May 29, Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Front-End Engineer, EC2 Core Platform (ID: 10390297) position. What happens next? If we decide to move." [ref=e1659] [cursor=pointer]':
+                    - gridcell [ref=e1660]
+                    - 'gridcell "noreply, Thank you for Applying to Amazon!, May 29, Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Front-End Engineer, EC2 Core Platform (ID: 10390297) position. What happens next? If we decide to move." [ref=e1661]':
+                      - 'checkbox "noreply, Thank you for Applying to Amazon!, May 29, Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Front-End Engineer, EC2 Core Platform (ID: 10390297) position. What happens next? If we decide to move." [ref=e1662]'
+                    - gridcell "Not starred" [ref=e1663]:
+                      - button "Not starred" [ref=e1664]
+                    - gridcell "noreply" [ref=e1665]:
+                      - generic [ref=e1667]: noreply
+                    - 'gridcell "Thank you for Applying to Amazon! - Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Front-End Engineer, EC2 Core Platform (ID: 10390297) position. What happens next? If we decide to move" [ref=e1668]':
+                      - 'link "Thank you for Applying to Amazon! - Amazon.jobs Hi Igor, Thanks for applying to Amazon! We''ve received your application for the Front-End Engineer, EC2 Core Platform (ID: 10390297) position. What happens next? If we decide to move" [ref=e1669]':
+                        - generic [ref=e1670]:
+                          - generic [ref=e1672]: Thank you for Applying to Amazon!
+                          - generic [ref=e1673]:
+                            - generic [ref=e1674]: "-"
+                            - text: "Amazon.jobs Hi Igor, Thanks for applying to Amazon! We've received your application for the Front-End Engineer, EC2 Core Platform (ID: 10390297) position. What happens next? If we decide to move"
+                    - gridcell [ref=e1675]
+                    - gridcell "Fri, May 29, 2026, 10:46 AM" [ref=e1676]:
+                      - generic "Fri, May 29, 2026, 10:46 AM" [ref=e1677]: May 29
+                    - gridcell
+                  - 'row "HumanResources, Application Received for Job #26-00116, May 29, Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.." [ref=e1678] [cursor=pointer]':
+                    - gridcell [ref=e1679]
+                    - 'gridcell "HumanResources, Application Received for Job #26-00116, May 29, Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.." [ref=e1680]':
+                      - 'checkbox "HumanResources, Application Received for Job #26-00116, May 29, Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.." [ref=e1681]'
+                    - gridcell "Not starred" [ref=e1682]:
+                      - button "Not starred" [ref=e1683]
+                    - gridcell "HumanResources" [ref=e1684]:
+                      - generic [ref=e1686]: HumanResources
+                    - 'gridcell "Application Received for Job #26-00116 - Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities." [ref=e1687]':
+                      - 'link "Application Received for Job #26-00116 - Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities." [ref=e1688]':
+                        - generic [ref=e1689]:
+                          - generic [ref=e1691]: "Application Received for Job #26-00116"
+                          - generic [ref=e1692]:
+                            - generic [ref=e1693]: "-"
+                            - text: Dear Candidate, This message is to acknowledge receipt of your resume. We greatly appreciate your interest in the position. Your resume will be considered for our current and future opportunities.
+                    - gridcell [ref=e1694]
+                    - gridcell "Fri, May 29, 2026, 10:39 AM" [ref=e1695]:
+                      - generic "Fri, May 29, 2026, 10:39 AM" [ref=e1696]: May 29
+                    - gridcell
+                  - row "LinkedIn, Igor, apply now to ‘Software Engineer I at Twitch’, May 28, Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1697] [cursor=pointer]:
+                    - gridcell [ref=e1698]
+                    - gridcell "LinkedIn, Igor, apply now to ‘Software Engineer I at Twitch’, May 28, Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1699]:
+                      - checkbox "LinkedIn, Igor, apply now to ‘Software Engineer I at Twitch’, May 28, Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1700]
+                    - gridcell "Not starred" [ref=e1701]:
+                      - button "Not starred" [ref=e1702]
+                    - gridcell "LinkedIn" [ref=e1703]:
+                      - generic [ref=e1705]: LinkedIn
+                    - gridcell "Igor, apply now to ‘Software Engineer I at Twitch’ - Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1706]:
+                      - link "Igor, apply now to ‘Software Engineer I at Twitch’ - Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1708]:
+                        - generic [ref=e1709]:
+                          - generic [ref=e1711]: Igor, apply now to ‘Software Engineer I at Twitch’
+                          - generic [ref=e1712]:
+                            - generic [ref=e1713]: "-"
+                            - text: Apply to your saved jobs. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1714]
+                    - gridcell "Thu, May 28, 2026, 11:26 AM" [ref=e1715]:
+                      - generic "Thu, May 28, 2026, 11:26 AM" [ref=e1716]: May 28
+                    - gridcell
+                  - row "Ascensus Submittals, Thank you for submitting your On-Demand Interview, May 27, Dear Igor Janotti, Ascensus is currently reviewing your responses to connect you to the right opportunity. Your experience is very important. Please take a moment to complete a survey. Click here to." [ref=e1717] [cursor=pointer]:
+                    - gridcell [ref=e1718]
+                    - gridcell "Ascensus Submittals, Thank you for submitting your On-Demand Interview, May 27, Dear Igor Janotti, Ascensus is currently reviewing your responses to connect you to the right opportunity. Your experience is very important. Please take a moment to complete a survey. Click here to." [ref=e1719]:
+                      - checkbox "Ascensus Submittals, Thank you for submitting your On-Demand Interview, May 27, Dear Igor Janotti, Ascensus is currently reviewing your responses to connect you to the right opportunity. Your experience is very important. Please take a moment to complete a survey. Click here to." [ref=e1720]
+                    - gridcell "Not starred" [ref=e1721]:
+                      - button "Not starred" [ref=e1722]
+                    - gridcell "Ascensus Submittals" [ref=e1723]:
+                      - generic [ref=e1725]: Ascensus Submittals
+                    - gridcell "Thank you for submitting your On-Demand Interview - Dear Igor Janotti, Ascensus is currently reviewing your responses to connect you to the right opportunity. Your experience is very important. Please take a moment to complete a survey. Click here to" [ref=e1726]:
+                      - link "Thank you for submitting your On-Demand Interview - Dear Igor Janotti, Ascensus is currently reviewing your responses to connect you to the right opportunity. Your experience is very important. Please take a moment to complete a survey. Click here to" [ref=e1727]:
+                        - generic [ref=e1728]:
+                          - generic [ref=e1730]: Thank you for submitting your On-Demand Interview
+                          - generic [ref=e1731]:
+                            - generic [ref=e1732]: "-"
+                            - text: Dear Igor Janotti, Ascensus is currently reviewing your responses to connect you to the right opportunity. Your experience is very important. Please take a moment to complete a survey. Click here to
+                    - gridcell [ref=e1733]
+                    - gridcell "Wed, May 27, 2026, 8:56 PM" [ref=e1734]:
+                      - generic "Wed, May 27, 2026, 8:56 PM" [ref=e1735]: May 27
+                    - gridcell
+                  - row "unread, LinkedIn, New jobs similar to Software Engineer - Snowflake Postgres at Snowflake, May 27, Jobs similar to Software Engineer - Snowflake Postgres at Snowflake ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1736] [cursor=pointer]:
+                    - gridcell [ref=e1737]
+                    - gridcell "unread, LinkedIn, New jobs similar to Software Engineer - Snowflake Postgres at Snowflake, May 27, Jobs similar to Software Engineer - Snowflake Postgres at Snowflake ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1738]:
+                      - checkbox "unread, LinkedIn, New jobs similar to Software Engineer - Snowflake Postgres at Snowflake, May 27, Jobs similar to Software Engineer - Snowflake Postgres at Snowflake ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1739]
+                    - gridcell "Not starred" [ref=e1740]:
+                      - button "Not starred" [ref=e1741]
+                    - gridcell "LinkedIn" [ref=e1742]:
+                      - generic [ref=e1744]: LinkedIn
+                    - gridcell "New jobs similar to Software Engineer - Snowflake Postgres at Snowflake - Jobs similar to Software Engineer - Snowflake Postgres at Snowflake ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1745]:
+                      - link "New jobs similar to Software Engineer - Snowflake Postgres at Snowflake - Jobs similar to Software Engineer - Snowflake Postgres at Snowflake ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1747]:
+                        - generic [ref=e1748]:
+                          - generic [ref=e1750]: New jobs similar to Software Engineer - Snowflake Postgres at Snowflake
+                          - generic [ref=e1751]:
+                            - generic [ref=e1752]: "-"
+                            - text: Jobs similar to Software Engineer - Snowflake Postgres at Snowflake ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1753]
+                    - gridcell "Wed, May 27, 2026, 5:36 PM" [ref=e1754]:
+                      - generic "Wed, May 27, 2026, 5:36 PM" [ref=e1755]: May 27
+                    - gridcell
+                  - row "LinkedIn, Igor, your application was sent to TikTok, May 27, Your application was sent to TikTok ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1756] [cursor=pointer]:
+                    - gridcell [ref=e1757]
+                    - gridcell "LinkedIn, Igor, your application was sent to TikTok, May 27, Your application was sent to TikTok ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1758]:
+                      - checkbox "LinkedIn, Igor, your application was sent to TikTok, May 27, Your application was sent to TikTok ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1759]
+                    - gridcell "Not starred" [ref=e1760]:
+                      - button "Not starred" [ref=e1761]
+                    - gridcell "LinkedIn" [ref=e1762]:
+                      - generic [ref=e1764]: LinkedIn
+                    - gridcell "Igor, your application was sent to TikTok - Your application was sent to TikTok ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1765]:
+                      - link "Igor, your application was sent to TikTok - Your application was sent to TikTok ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1767]:
+                        - generic [ref=e1768]:
+                          - generic [ref=e1770]: Igor, your application was sent to TikTok
+                          - generic [ref=e1771]:
+                            - generic [ref=e1772]: "-"
+                            - text: Your application was sent to TikTok ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1773]
+                    - gridcell "Wed, May 27, 2026, 4:21 PM" [ref=e1774]:
+                      - generic "Wed, May 27, 2026, 4:21 PM" [ref=e1775]: May 27
+                    - gridcell
+                  - row "Unify Consulting, Thank you for your application to Unify Consulting, May 27, Hi Igor, Thank you for your interest in Unify Consulting! We wanted to let you know we received your application for the AI Engineer position, and we are delighted that you would consider joining our." [ref=e1776] [cursor=pointer]:
+                    - gridcell [ref=e1777]
+                    - gridcell "Unify Consulting, Thank you for your application to Unify Consulting, May 27, Hi Igor, Thank you for your interest in Unify Consulting! We wanted to let you know we received your application for the AI Engineer position, and we are delighted that you would consider joining our." [ref=e1778]:
+                      - checkbox "Unify Consulting, Thank you for your application to Unify Consulting, May 27, Hi Igor, Thank you for your interest in Unify Consulting! We wanted to let you know we received your application for the AI Engineer position, and we are delighted that you would consider joining our." [ref=e1779]
+                    - gridcell "Not starred" [ref=e1780]:
+                      - button "Not starred" [ref=e1781]
+                    - gridcell "Unify Consulting" [ref=e1782]:
+                      - generic [ref=e1784]: Unify Consulting
+                    - gridcell "Thank you for your application to Unify Consulting - Hi Igor, Thank you for your interest in Unify Consulting! We wanted to let you know we received your application for the AI Engineer position, and we are delighted that you would consider joining our" [ref=e1785]:
+                      - link "Thank you for your application to Unify Consulting - Hi Igor, Thank you for your interest in Unify Consulting! We wanted to let you know we received your application for the AI Engineer position, and we are delighted that you would consider joining our" [ref=e1786]:
+                        - generic [ref=e1787]:
+                          - generic [ref=e1789]: Thank you for your application to Unify Consulting
+                          - generic [ref=e1790]:
+                            - generic [ref=e1791]: "-"
+                            - text: Hi Igor, Thank you for your interest in Unify Consulting! We wanted to let you know we received your application for the AI Engineer position, and we are delighted that you would consider joining our
+                    - gridcell [ref=e1792]
+                    - gridcell "Wed, May 27, 2026, 4:19 PM" [ref=e1793]:
+                      - generic "Wed, May 27, 2026, 4:19 PM" [ref=e1794]: May 27
+                    - gridcell
+                  - row "unread, LinkedIn, OLS Bellevue College recently posted, May 26, Bellevue College has so many incredible resources for students. This week, we… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1795] [cursor=pointer]:
+                    - gridcell [ref=e1796]
+                    - gridcell "unread, LinkedIn, OLS Bellevue College recently posted, May 26, Bellevue College has so many incredible resources for students. This week, we… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1797]:
+                      - checkbox "unread, LinkedIn, OLS Bellevue College recently posted, May 26, Bellevue College has so many incredible resources for students. This week, we… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1798]
+                    - gridcell "Not starred" [ref=e1799]:
+                      - button "Not starred" [ref=e1800]
+                    - gridcell "LinkedIn" [ref=e1801]:
+                      - generic [ref=e1803]: LinkedIn
+                    - gridcell "OLS Bellevue College recently posted - Bellevue College has so many incredible resources for students. This week, we… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1804]:
+                      - link "OLS Bellevue College recently posted - Bellevue College has so many incredible resources for students. This week, we… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1806]:
+                        - generic [ref=e1807]:
+                          - generic [ref=e1809]: OLS Bellevue College recently posted
+                          - generic [ref=e1810]:
+                            - generic [ref=e1811]: "-"
+                            - text: Bellevue College has so many incredible resources for students. This week, we… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1812]
+                    - gridcell "Tue, May 26, 2026, 9:36 PM" [ref=e1813]:
+                      - generic "Tue, May 26, 2026, 9:36 PM" [ref=e1814]: May 26
+                    - gridcell
+                  - row "The LinkedIn Team v., The LinkedIn just messaged you, May 26, 1 new message awaits your response ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1815] [cursor=pointer]:
+                    - gridcell [ref=e1816]
+                    - gridcell "The LinkedIn Team v., The LinkedIn just messaged you, May 26, 1 new message awaits your response ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1817]:
+                      - checkbox "The LinkedIn Team v., The LinkedIn just messaged you, May 26, 1 new message awaits your response ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1818]
+                    - gridcell "Not starred" [ref=e1819]:
+                      - button "Not starred" [ref=e1820]
+                    - gridcell "The LinkedIn Team v." [ref=e1821]:
+                      - generic [ref=e1823]: The LinkedIn Team v.
+                    - gridcell "The LinkedIn just messaged you - 1 new message awaits your response ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1824]:
+                      - link "The LinkedIn just messaged you - 1 new message awaits your response ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1826]:
+                        - generic [ref=e1827]:
+                          - generic [ref=e1829]: The LinkedIn just messaged you
+                          - generic [ref=e1830]:
+                            - generic [ref=e1831]: "-"
+                            - text: 1 new message awaits your response ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1832]
+                    - gridcell "Tue, May 26, 2026, 8:51 AM" [ref=e1833]:
+                      - generic "Tue, May 26, 2026, 8:51 AM" [ref=e1834]: May 26
+                    - gridcell
+                  - row "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 24, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e1835] [cursor=pointer]:
+                    - gridcell [ref=e1836]
+                    - gridcell "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 24, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e1837]:
+                      - checkbox "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 24, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e1838]
+                    - gridcell "Not starred" [ref=e1839]:
+                      - button "Not starred" [ref=e1840]
+                    - gridcell "HireVue Invitation" [ref=e1841]:
+                      - generic [ref=e1843]: HireVue Invitation
+                    - gridcell "Ascensus AI Platorm Software Engineer opportunity - Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive" [ref=e1844]:
+                      - link "Ascensus AI Platorm Software Engineer opportunity - Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive" [ref=e1845]:
+                        - generic [ref=e1846]:
+                          - generic [ref=e1848]: Ascensus AI Platorm Software Engineer opportunity
+                          - generic [ref=e1849]:
+                            - generic [ref=e1850]: "-"
+                            - text: Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive
+                    - gridcell [ref=e1851]
+                    - gridcell "Sun, May 24, 2026, 1:38 PM" [ref=e1852]:
+                      - generic "Sun, May 24, 2026, 1:38 PM" [ref=e1853]: May 24
+                    - gridcell
+                  - row "no-reply, Thank you for applying to Twitch, May 23, Igor, Thanks for applying to Twitch. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards,." [ref=e1854] [cursor=pointer]:
+                    - gridcell [ref=e1855]
+                    - gridcell "no-reply, Thank you for applying to Twitch, May 23, Igor, Thanks for applying to Twitch. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards,." [ref=e1856]:
+                      - checkbox "no-reply, Thank you for applying to Twitch, May 23, Igor, Thanks for applying to Twitch. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards,." [ref=e1857]
+                    - gridcell "Not starred" [ref=e1858]:
+                      - button "Not starred" [ref=e1859]
+                    - gridcell "no-reply" [ref=e1860]:
+                      - generic [ref=e1862]: no-reply
+                    - gridcell "Thank you for applying to Twitch - Igor, Thanks for applying to Twitch. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards," [ref=e1863]:
+                      - link "Thank you for applying to Twitch - Igor, Thanks for applying to Twitch. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards," [ref=e1864]:
+                        - generic [ref=e1865]:
+                          - generic [ref=e1867]: Thank you for applying to Twitch
+                          - generic [ref=e1868]:
+                            - generic [ref=e1869]: "-"
+                            - text: Igor, Thanks for applying to Twitch. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards,
+                    - gridcell [ref=e1870]
+                    - gridcell "Sat, May 23, 2026, 4:02 PM" [ref=e1871]:
+                      - generic "Sat, May 23, 2026, 4:02 PM" [ref=e1872]: May 23
+                    - gridcell
+                  - row "no-reply, Thank you for applying to Weights & Biases, May 23, Hi Igor, Thank you for your interest in Weights & Biases ! We appreciate you taking the time to complete your application for Software Engineer, Sweeps - Weights & Biases , and we are delighted." [ref=e1873] [cursor=pointer]:
+                    - gridcell [ref=e1874]
+                    - gridcell "no-reply, Thank you for applying to Weights & Biases, May 23, Hi Igor, Thank you for your interest in Weights & Biases ! We appreciate you taking the time to complete your application for Software Engineer, Sweeps - Weights & Biases , and we are delighted." [ref=e1875]:
+                      - checkbox "no-reply, Thank you for applying to Weights & Biases, May 23, Hi Igor, Thank you for your interest in Weights & Biases ! We appreciate you taking the time to complete your application for Software Engineer, Sweeps - Weights & Biases , and we are delighted." [ref=e1876]
+                    - gridcell "Not starred" [ref=e1877]:
+                      - button "Not starred" [ref=e1878]
+                    - gridcell "no-reply" [ref=e1879]:
+                      - generic [ref=e1881]: no-reply
+                    - gridcell "Thank you for applying to Weights & Biases - Hi Igor, Thank you for your interest in Weights & Biases ! We appreciate you taking the time to complete your application for Software Engineer, Sweeps - Weights & Biases , and we are delighted" [ref=e1882]:
+                      - link "Thank you for applying to Weights & Biases - Hi Igor, Thank you for your interest in Weights & Biases ! We appreciate you taking the time to complete your application for Software Engineer, Sweeps - Weights & Biases , and we are delighted" [ref=e1883]:
+                        - generic [ref=e1884]:
+                          - generic [ref=e1886]: Thank you for applying to Weights & Biases
+                          - generic [ref=e1887]:
+                            - generic [ref=e1888]: "-"
+                            - text: Hi Igor, Thank you for your interest in Weights & Biases ! We appreciate you taking the time to complete your application for Software Engineer, Sweeps - Weights & Biases , and we are delighted
+                    - gridcell [ref=e1889]
+                    - gridcell "Sat, May 23, 2026, 4:02 PM" [ref=e1890]:
+                      - generic "Sat, May 23, 2026, 4:02 PM" [ref=e1891]: May 23
+                    - gridcell
+                  - row "no-reply, Thank you for applying to Truveta!, May 23, Hi Igor! Thank you so much for your interest in Truveta and taking the time to apply to our Software Engineer - Person Matching. We just wanted to let you know that we received your application, and." [ref=e1892] [cursor=pointer]:
+                    - gridcell [ref=e1893]
+                    - gridcell "no-reply, Thank you for applying to Truveta!, May 23, Hi Igor! Thank you so much for your interest in Truveta and taking the time to apply to our Software Engineer - Person Matching. We just wanted to let you know that we received your application, and." [ref=e1894]:
+                      - checkbox "no-reply, Thank you for applying to Truveta!, May 23, Hi Igor! Thank you so much for your interest in Truveta and taking the time to apply to our Software Engineer - Person Matching. We just wanted to let you know that we received your application, and." [ref=e1895]
+                    - gridcell "Not starred" [ref=e1896]:
+                      - button "Not starred" [ref=e1897]
+                    - gridcell "no-reply" [ref=e1898]:
+                      - generic [ref=e1900]: no-reply
+                    - gridcell "Thank you for applying to Truveta! - Hi Igor! Thank you so much for your interest in Truveta and taking the time to apply to our Software Engineer - Person Matching. We just wanted to let you know that we received your application, and" [ref=e1901]:
+                      - link "Thank you for applying to Truveta! - Hi Igor! Thank you so much for your interest in Truveta and taking the time to apply to our Software Engineer - Person Matching. We just wanted to let you know that we received your application, and" [ref=e1902]:
+                        - generic [ref=e1903]:
+                          - generic [ref=e1905]: Thank you for applying to Truveta!
+                          - generic [ref=e1906]:
+                            - generic [ref=e1907]: "-"
+                            - text: Hi Igor! Thank you so much for your interest in Truveta and taking the time to apply to our Software Engineer - Person Matching. We just wanted to let you know that we received your application, and
+                    - gridcell [ref=e1908]
+                    - gridcell "Sat, May 23, 2026, 4:00 PM" [ref=e1909]:
+                      - generic "Sat, May 23, 2026, 4:00 PM" [ref=e1910]: May 23
+                    - gridcell
+                  - 'row "unread, Starbucks Careers, Verify your email, May 23, Verify your email We just need to verify your email address. Enter the following code below to complete the verification process: 462495 The code will expire after 15 minutes.." [ref=e1911] [cursor=pointer]':
+                    - gridcell [ref=e1912]
+                    - 'gridcell "unread, Starbucks Careers, Verify your email, May 23, Verify your email We just need to verify your email address. Enter the following code below to complete the verification process: 462495 The code will expire after 15 minutes.." [ref=e1913]':
+                      - 'checkbox "unread, Starbucks Careers, Verify your email, May 23, Verify your email We just need to verify your email address. Enter the following code below to complete the verification process: 462495 The code will expire after 15 minutes.." [ref=e1914]'
+                    - gridcell "Not starred" [ref=e1915]:
+                      - button "Not starred" [ref=e1916]
+                    - gridcell "Starbucks Careers" [ref=e1917]:
+                      - generic [ref=e1919]: Starbucks Careers
+                    - 'gridcell "Verify your email - Verify your email We just need to verify your email address. Enter the following code below to complete the verification process: 462495 The code will expire after 15 minutes." [ref=e1920]':
+                      - 'link "Verify your email - Verify your email We just need to verify your email address. Enter the following code below to complete the verification process: 462495 The code will expire after 15 minutes." [ref=e1921]':
+                        - generic [ref=e1922]:
+                          - generic [ref=e1924]: Verify your email
+                          - generic [ref=e1925]:
+                            - generic [ref=e1926]: "-"
+                            - text: "Verify your email We just need to verify your email address. Enter the following code below to complete the verification process: 462495 The code will expire after 15 minutes."
+                    - gridcell [ref=e1927]
+                    - gridcell "Sat, May 23, 2026, 3:51 PM" [ref=e1928]:
+                      - generic "Sat, May 23, 2026, 3:51 PM" [ref=e1929]: May 23
+                    - gridcell
+                  - row "unread, TikTok, Welcome to TikTok's Talent Community!, May 23, Hi Igor Janotti, Thank you for connecting with TikTok! We're excited about the possibility of having you in our vibrant community. We've added your profile to our Applicant Tracking System.." [ref=e1930] [cursor=pointer]:
+                    - gridcell [ref=e1931]
+                    - gridcell "unread, TikTok, Welcome to TikTok's Talent Community!, May 23, Hi Igor Janotti, Thank you for connecting with TikTok! We're excited about the possibility of having you in our vibrant community. We've added your profile to our Applicant Tracking System.." [ref=e1932]:
+                      - checkbox "unread, TikTok, Welcome to TikTok's Talent Community!, May 23, Hi Igor Janotti, Thank you for connecting with TikTok! We're excited about the possibility of having you in our vibrant community. We've added your profile to our Applicant Tracking System.." [ref=e1933]
+                    - gridcell "Not starred" [ref=e1934]:
+                      - button "Not starred" [ref=e1935]
+                    - gridcell "TikTok" [ref=e1936]:
+                      - generic [ref=e1938]: TikTok
+                    - gridcell "Welcome to TikTok's Talent Community! - Hi Igor Janotti, Thank you for connecting with TikTok! We're excited about the possibility of having you in our vibrant community. We've added your profile to our Applicant Tracking System." [ref=e1939]:
+                      - link "Welcome to TikTok's Talent Community! - Hi Igor Janotti, Thank you for connecting with TikTok! We're excited about the possibility of having you in our vibrant community. We've added your profile to our Applicant Tracking System." [ref=e1940]:
+                        - generic [ref=e1941]:
+                          - generic [ref=e1943]: Welcome to TikTok's Talent Community!
+                          - generic [ref=e1944]:
+                            - generic [ref=e1945]: "-"
+                            - text: Hi Igor Janotti, Thank you for connecting with TikTok! We're excited about the possibility of having you in our vibrant community. We've added your profile to our Applicant Tracking System.
+                    - gridcell [ref=e1946]
+                    - gridcell "Sat, May 23, 2026, 3:49 PM" [ref=e1947]:
+                      - generic "Sat, May 23, 2026, 3:49 PM" [ref=e1948]: May 23
+                    - gridcell
+                  - row "LinkedIn, Igor, your application was sent to TikTok USDS Joint Venture, May 23, Your application was sent to TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1949] [cursor=pointer]:
+                    - gridcell [ref=e1950]
+                    - gridcell "LinkedIn, Igor, your application was sent to TikTok USDS Joint Venture, May 23, Your application was sent to TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1951]:
+                      - checkbox "LinkedIn, Igor, your application was sent to TikTok USDS Joint Venture, May 23, Your application was sent to TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e1952]
+                    - gridcell "Not starred" [ref=e1953]:
+                      - button "Not starred" [ref=e1954]
+                    - gridcell "LinkedIn" [ref=e1955]:
+                      - generic [ref=e1957]: LinkedIn
+                    - gridcell "Igor, your application was sent to TikTok USDS Joint Venture - Your application was sent to TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1958]:
+                      - link "Igor, your application was sent to TikTok USDS Joint Venture - Your application was sent to TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e1960]:
+                        - generic [ref=e1961]:
+                          - generic [ref=e1963]: Igor, your application was sent to TikTok USDS Joint Venture
+                          - generic [ref=e1964]:
+                            - generic [ref=e1965]: "-"
+                            - text: Your application was sent to TikTok USDS Joint Venture ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e1966]
+                    - gridcell "Sat, May 23, 2026, 3:49 PM" [ref=e1967]:
+                      - generic "Sat, May 23, 2026, 3:49 PM" [ref=e1968]: May 23
+                    - gridcell
+                  - row "unread, Starbucks Careers, Have You Completed Your Profile?, May 23, Hello! Thank you for creating a Starbucks Careers account. At the Starbucks Online Career Center, you have an opportunity to browse recommended jobs based on your candidate profile information. Have." [ref=e1969] [cursor=pointer]:
+                    - gridcell [ref=e1970]
+                    - gridcell "unread, Starbucks Careers, Have You Completed Your Profile?, May 23, Hello! Thank you for creating a Starbucks Careers account. At the Starbucks Online Career Center, you have an opportunity to browse recommended jobs based on your candidate profile information. Have." [ref=e1971]:
+                      - checkbox "unread, Starbucks Careers, Have You Completed Your Profile?, May 23, Hello! Thank you for creating a Starbucks Careers account. At the Starbucks Online Career Center, you have an opportunity to browse recommended jobs based on your candidate profile information. Have." [ref=e1972]
+                    - gridcell "Not starred" [ref=e1973]:
+                      - button "Not starred" [ref=e1974]
+                    - gridcell "Starbucks Careers" [ref=e1975]:
+                      - generic [ref=e1977]: Starbucks Careers
+                    - gridcell "Have You Completed Your Profile? - Hello! Thank you for creating a Starbucks Careers account. At the Starbucks Online Career Center, you have an opportunity to browse recommended jobs based on your candidate profile information. Have" [ref=e1978]:
+                      - link "Have You Completed Your Profile? - Hello! Thank you for creating a Starbucks Careers account. At the Starbucks Online Career Center, you have an opportunity to browse recommended jobs based on your candidate profile information. Have" [ref=e1979]:
+                        - generic [ref=e1980]:
+                          - generic [ref=e1982]: Have You Completed Your Profile?
+                          - generic [ref=e1983]:
+                            - generic [ref=e1984]: "-"
+                            - text: Hello! Thank you for creating a Starbucks Careers account. At the Starbucks Online Career Center, you have an opportunity to browse recommended jobs based on your candidate profile information. Have
+                    - gridcell [ref=e1985]
+                    - gridcell "Sat, May 23, 2026, 3:14 PM" [ref=e1986]:
+                      - generic "Sat, May 23, 2026, 3:14 PM" [ref=e1987]: May 23
+                    - gridcell
+                  - row "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 23, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e1988] [cursor=pointer]:
+                    - gridcell [ref=e1989]
+                    - gridcell "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 23, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e1990]:
+                      - checkbox "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 23, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e1991]
+                    - gridcell "Not starred" [ref=e1992]:
+                      - button "Not starred" [ref=e1993]
+                    - gridcell "HireVue Invitation" [ref=e1994]:
+                      - generic [ref=e1996]: HireVue Invitation
+                    - gridcell "Ascensus AI Platorm Software Engineer opportunity - Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive" [ref=e1997]:
+                      - link "Ascensus AI Platorm Software Engineer opportunity - Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive" [ref=e1998]:
+                        - generic [ref=e1999]:
+                          - generic [ref=e2001]: Ascensus AI Platorm Software Engineer opportunity
+                          - generic [ref=e2002]:
+                            - generic [ref=e2003]: "-"
+                            - text: Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive
+                    - gridcell [ref=e2004]
+                    - gridcell "Sat, May 23, 2026, 1:38 PM" [ref=e2005]:
+                      - generic "Sat, May 23, 2026, 1:38 PM" [ref=e2006]: May 23
+                    - gridcell
+                  - row "Cyient Talent Acqui., Zwayam - Retrieve your password, May 22, Dear Igor Janotti, There was recently a request for forgotten password for your account. If you requested this password change, please click on the following link to reset your password click here to." [ref=e2007] [cursor=pointer]:
+                    - gridcell [ref=e2008]
+                    - gridcell "Cyient Talent Acqui., Zwayam - Retrieve your password, May 22, Dear Igor Janotti, There was recently a request for forgotten password for your account. If you requested this password change, please click on the following link to reset your password click here to." [ref=e2009]:
+                      - checkbox "Cyient Talent Acqui., Zwayam - Retrieve your password, May 22, Dear Igor Janotti, There was recently a request for forgotten password for your account. If you requested this password change, please click on the following link to reset your password click here to." [ref=e2010]
+                    - gridcell "Not starred" [ref=e2011]:
+                      - button "Not starred" [ref=e2012]
+                    - gridcell "Cyient Talent Acqui." [ref=e2013]:
+                      - generic [ref=e2015]: Cyient Talent Acqui.
+                    - gridcell "Zwayam - Retrieve your password - Dear Igor Janotti, There was recently a request for forgotten password for your account. If you requested this password change, please click on the following link to reset your password click here to" [ref=e2016]:
+                      - link "Zwayam - Retrieve your password - Dear Igor Janotti, There was recently a request for forgotten password for your account. If you requested this password change, please click on the following link to reset your password click here to" [ref=e2017]:
+                        - generic [ref=e2018]:
+                          - generic [ref=e2020]: Zwayam - Retrieve your password
+                          - generic [ref=e2021]:
+                            - generic [ref=e2022]: "-"
+                            - text: Dear Igor Janotti, There was recently a request for forgotten password for your account. If you requested this password change, please click on the following link to reset your password click here to
+                    - gridcell [ref=e2023]
+                    - gridcell "Fri, May 22, 2026, 4:00 PM" [ref=e2024]:
+                      - generic "Fri, May 22, 2026, 4:00 PM" [ref=e2025]: May 22
+                    - gridcell
+                  - row "LinkedIn, Igor, here's your PIN 212836, May 22, Please verify it's you. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e2026] [cursor=pointer]:
+                    - gridcell [ref=e2027]
+                    - gridcell "LinkedIn, Igor, here's your PIN 212836, May 22, Please verify it's you. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e2028]:
+                      - checkbox "LinkedIn, Igor, here's your PIN 212836, May 22, Please verify it's you. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏." [ref=e2029]
+                    - gridcell "Not starred" [ref=e2030]:
+                      - button "Not starred" [ref=e2031]
+                    - gridcell "LinkedIn" [ref=e2032]:
+                      - generic [ref=e2034]: LinkedIn
+                    - gridcell "Igor, here's your PIN 212836 - Please verify it's you. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e2035]:
+                      - link "Igor, here's your PIN 212836 - Please verify it's you. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏" [ref=e2036]:
+                        - generic [ref=e2037]:
+                          - generic [ref=e2039]: Igor, here's your PIN 212836
+                          - generic [ref=e2040]:
+                            - generic [ref=e2041]: "-"
+                            - text: Please verify it's you. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏
+                    - gridcell [ref=e2042]
+                    - gridcell "Fri, May 22, 2026, 2:43 PM" [ref=e2043]:
+                      - generic "Fri, May 22, 2026, 2:43 PM" [ref=e2044]: May 22
+                    - gridcell
+                  - row "unread, Google, Your Google Account was recovered successfully, May 22, Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review." [ref=e2045] [cursor=pointer]:
+                    - gridcell [ref=e2046]
+                    - gridcell "unread, Google, Your Google Account was recovered successfully, May 22, Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review." [ref=e2047]:
+                      - checkbox "unread, Google, Your Google Account was recovered successfully, May 22, Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review." [ref=e2048]
+                    - gridcell "Not starred" [ref=e2049]:
+                      - button "Not starred" [ref=e2050]
+                    - gridcell "Google" [ref=e2051]:
+                      - generic [ref=e2053]: Google
+                    - gridcell "Your Google Account was recovered successfully - Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review" [ref=e2054]:
+                      - link "Your Google Account was recovered successfully - Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review" [ref=e2056]:
+                        - generic [ref=e2057]:
+                          - generic [ref=e2059]: Your Google Account was recovered successfully
+                          - generic [ref=e2060]:
+                            - generic [ref=e2061]: "-"
+                            - text: Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review
+                    - gridcell [ref=e2062]
+                    - gridcell "Fri, May 22, 2026, 2:34 PM" [ref=e2063]:
+                      - generic "Fri, May 22, 2026, 2:34 PM" [ref=e2064]: May 22
+                    - gridcell
+                  - row "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 22, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e2065] [cursor=pointer]:
+                    - gridcell [ref=e2066]
+                    - gridcell "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 22, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e2067]:
+                      - checkbox "HireVue Invitation, Ascensus AI Platorm Software Engineer opportunity, May 22, Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive." [ref=e2068]
+                    - gridcell "Not starred" [ref=e2069]:
+                      - button "Not starred" [ref=e2070]
+                    - gridcell "HireVue Invitation" [ref=e2071]:
+                      - generic [ref=e2073]: HireVue Invitation
+                    - gridcell "Ascensus AI Platorm Software Engineer opportunity - Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive" [ref=e2074]:
+                      - link "Ascensus AI Platorm Software Engineer opportunity - Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive" [ref=e2075]:
+                        - generic [ref=e2076]:
+                          - generic [ref=e2078]: Ascensus AI Platorm Software Engineer opportunity
+                          - generic [ref=e2079]:
+                            - generic [ref=e2080]: "-"
+                            - text: Igor, This is a reminder that you have not yet submitted your on-demand interactive assessment for the AI Platorm Software Engineer opportunity. Click here to complete your On-Demand Interactive
+                    - gridcell [ref=e2081]
+                    - gridcell "Fri, May 22, 2026, 1:58 PM" [ref=e2082]:
+                      - generic "Fri, May 22, 2026, 1:58 PM" [ref=e2083]: May 22
+                    - gridcell
+                  - 'row "Samir, me 3, Canonical - your written interview and candidate dashboard for Junior Ubuntu Software Engineer, May 21, Just submit, Thank you Igor Janotti On Fri, May 22, 2026 at 2:49 PM Igor Janotti <igorjanottibusiness@gmail.com> wrote: Hi Samir, Thank you for your email. I have received the written interview,." [ref=e2084] [cursor=pointer]':
+                    - gridcell [ref=e2085]
+                    - 'gridcell "Samir, me 3, Canonical - your written interview and candidate dashboard for Junior Ubuntu Software Engineer, May 21, Just submit, Thank you Igor Janotti On Fri, May 22, 2026 at 2:49 PM Igor Janotti <igorjanottibusiness@gmail.com> wrote: Hi Samir, Thank you for your email. I have received the written interview,." [ref=e2086]':
+                      - 'checkbox "Samir, me 3, Canonical - your written interview and candidate dashboard for Junior Ubuntu Software Engineer, May 21, Just submit, Thank you Igor Janotti On Fri, May 22, 2026 at 2:49 PM Igor Janotti <igorjanottibusiness@gmail.com> wrote: Hi Samir, Thank you for your email. I have received the written interview,." [ref=e2087]'
+                    - gridcell "Not starred" [ref=e2088]:
+                      - button "Not starred" [ref=e2089]
+                    - gridcell "Samir, me 3" [ref=e2090]:
+                      - generic [ref=e2091]:
+                        - generic [ref=e2092]: Samir, me
+                        - generic [ref=e2093]: "3"
+                    - 'gridcell "Canonical - your written interview and candidate dashboard for Junior Ubuntu Software Engineer - Just submit, Thank you Igor Janotti On Fri, May 22, 2026 at 2:49 PM Igor Janotti <igorjanottibusiness@gmail.com> wrote: Hi Samir, Thank you for your email. I have received the written interview," [ref=e2094]':
+                      - 'link "Canonical - your written interview and candidate dashboard for Junior Ubuntu Software Engineer - Just submit, Thank you Igor Janotti On Fri, May 22, 2026 at 2:49 PM Igor Janotti <igorjanottibusiness@gmail.com> wrote: Hi Samir, Thank you for your email. I have received the written interview," [ref=e2095]':
+                        - generic [ref=e2096]:
+                          - generic [ref=e2098]: Canonical - your written interview and candidate dashboard for Junior Ubuntu Software Engineer
+                          - generic [ref=e2099]:
+                            - generic [ref=e2100]: "-"
+                            - text: "Just submit, Thank you Igor Janotti On Fri, May 22, 2026 at 2:49 PM Igor Janotti <igorjanottibusiness@gmail.com> wrote: Hi Samir, Thank you for your email. I have received the written interview,"
+                    - gridcell [ref=e2101]
+                    - gridcell "Thu, May 21, 2026, 8:30 PM" [ref=e2102]:
+                      - generic "Thu, May 21, 2026, 8:30 PM" [ref=e2103]: May 21
+                    - gridcell
+                  - row "Snowflake Hiring Te., Thank you for applying to Snowflake | Software Engineer - Snowflake Postgres, May 21, Snowflake Hi Igor, Thank you for your interest in pursuing a career with Snowflake. We've received your application for the Software Engineer - Snowflake Postgres role. If your application meets." [ref=e2104] [cursor=pointer]:
+                    - gridcell [ref=e2105]
+                    - gridcell "Snowflake Hiring Te., Thank you for applying to Snowflake | Software Engineer - Snowflake Postgres, May 21, Snowflake Hi Igor, Thank you for your interest in pursuing a career with Snowflake. We've received your application for the Software Engineer - Snowflake Postgres role. If your application meets." [ref=e2106]:
+                      - checkbox "Snowflake Hiring Te., Thank you for applying to Snowflake | Software Engineer - Snowflake Postgres, May 21, Snowflake Hi Igor, Thank you for your interest in pursuing a career with Snowflake. We've received your application for the Software Engineer - Snowflake Postgres role. If your application meets." [ref=e2107]
+                    - gridcell "Not starred" [ref=e2108]:
+                      - button "Not starred" [ref=e2109]
+                    - gridcell "Snowflake Hiring Te." [ref=e2110]:
+                      - generic [ref=e2112]: Snowflake Hiring Te.
+                    - gridcell "Thank you for applying to Snowflake | Software Engineer - Snowflake Postgres - Snowflake Hi Igor, Thank you for your interest in pursuing a career with Snowflake. We've received your application for the Software Engineer - Snowflake Postgres role. If your application meets" [ref=e2113]:
+                      - link "Thank you for applying to Snowflake | Software Engineer - Snowflake Postgres - Snowflake Hi Igor, Thank you for your interest in pursuing a career with Snowflake. We've received your application for the Software Engineer - Snowflake Postgres role. If your application meets" [ref=e2114]:
+                        - generic [ref=e2115]:
+                          - generic [ref=e2117]: Thank you for applying to Snowflake | Software Engineer - Snowflake Postgres
+                          - generic [ref=e2118]:
+                            - generic [ref=e2119]: "-"
+                            - text: Snowflake Hi Igor, Thank you for your interest in pursuing a career with Snowflake. We've received your application for the Software Engineer - Snowflake Postgres role. If your application meets
+                    - gridcell [ref=e2120]
+                    - gridcell "Thu, May 21, 2026, 1:49 PM" [ref=e2121]:
+                      - generic "Thu, May 21, 2026, 1:49 PM" [ref=e2122]: May 21
+                    - gridcell
+                  - row "Cyient Talent Acqui., Application Received for Labview Test Engineer, May 21, Hi Igor Janotti, Thank You for your application for the Role of Labview Test Engineer. Your application is being reviewed. You can track the status of your application here . Due to high volume of CVs." [ref=e2123] [cursor=pointer]:
+                    - gridcell [ref=e2124]
+                    - gridcell "Cyient Talent Acqui., Application Received for Labview Test Engineer, May 21, Hi Igor Janotti, Thank You for your application for the Role of Labview Test Engineer. Your application is being reviewed. You can track the status of your application here . Due to high volume of CVs." [ref=e2125]:
+                      - checkbox "Cyient Talent Acqui., Application Received for Labview Test Engineer, May 21, Hi Igor Janotti, Thank You for your application for the Role of Labview Test Engineer. Your application is being reviewed. You can track the status of your application here . Due to high volume of CVs." [ref=e2126]
+                    - gridcell "Not starred" [ref=e2127]:
+                      - button "Not starred" [ref=e2128]
+                    - gridcell "Cyient Talent Acqui." [ref=e2129]:
+                      - generic [ref=e2131]: Cyient Talent Acqui.
+                    - gridcell "Application Received for Labview Test Engineer - Hi Igor Janotti, Thank You for your application for the Role of Labview Test Engineer. Your application is being reviewed. You can track the status of your application here . Due to high volume of CVs" [ref=e2132]:
+                      - link "Application Received for Labview Test Engineer - Hi Igor Janotti, Thank You for your application for the Role of Labview Test Engineer. Your application is being reviewed. You can track the status of your application here . Due to high volume of CVs" [ref=e2133]:
+                        - generic [ref=e2134]:
+                          - generic [ref=e2136]: Application Received for Labview Test Engineer
+                          - generic [ref=e2137]:
+                            - generic [ref=e2138]: "-"
+                            - text: Hi Igor Janotti, Thank You for your application for the Role of Labview Test Engineer. Your application is being reviewed. You can track the status of your application here . Due to high volume of CVs
+                    - gridcell [ref=e2139]
+                    - gridcell "Thu, May 21, 2026, 1:38 PM" [ref=e2140]:
+                      - generic "Thu, May 21, 2026, 1:38 PM" [ref=e2141]: May 21
+                    - gridcell
+                  - row "Ironclad Hiring Team, Ironclad | Igor, we received your application!, May 21, Hi Igor, Thank you for applying to the AI Engineer role at Ironclad! We have received your application and look forward to reviewing it soon. We're humbled by your interest to join our team and." [ref=e2142] [cursor=pointer]:
+                    - gridcell [ref=e2143]
+                    - gridcell "Ironclad Hiring Team, Ironclad | Igor, we received your application!, May 21, Hi Igor, Thank you for applying to the AI Engineer role at Ironclad! We have received your application and look forward to reviewing it soon. We're humbled by your interest to join our team and." [ref=e2144]:
+                      - checkbox "Ironclad Hiring Team, Ironclad | Igor, we received your application!, May 21, Hi Igor, Thank you for applying to the AI Engineer role at Ironclad! We have received your application and look forward to reviewing it soon. We're humbled by your interest to join our team and." [ref=e2145]
+                    - gridcell "Not starred" [ref=e2146]:
+                      - button "Not starred" [ref=e2147]
+                    - gridcell "Ironclad Hiring Team" [ref=e2148]:
+                      - generic [ref=e2150]: Ironclad Hiring Team
+                    - gridcell "Ironclad | Igor, we received your application! - Hi Igor, Thank you for applying to the AI Engineer role at Ironclad! We have received your application and look forward to reviewing it soon. We're humbled by your interest to join our team and" [ref=e2151]:
+                      - link "Ironclad | Igor, we received your application! - Hi Igor, Thank you for applying to the AI Engineer role at Ironclad! We have received your application and look forward to reviewing it soon. We're humbled by your interest to join our team and" [ref=e2152]:
+                        - generic [ref=e2153]:
+                          - generic [ref=e2155]: Ironclad | Igor, we received your application!
+                          - generic [ref=e2156]:
+                            - generic [ref=e2157]: "-"
+                            - text: Hi Igor, Thank you for applying to the AI Engineer role at Ironclad! We have received your application and look forward to reviewing it soon. We're humbled by your interest to join our team and
+                    - gridcell [ref=e2158]
+                    - gridcell "Thu, May 21, 2026, 1:36 PM" [ref=e2159]:
+                      - generic "Thu, May 21, 2026, 1:36 PM" [ref=e2160]: May 21
+                    - gridcell
+                  - row "workday ascensus, Thank you for your application!, May 21, Dear Igor , Thank you for expressing interest in a career opportunity at Ascensus for the position of Software Engineer . The information you provided is currently being reviewed. We are always looking." [ref=e2161] [cursor=pointer]:
+                    - gridcell [ref=e2162]
+                    - gridcell "workday ascensus, Thank you for your application!, May 21, Dear Igor , Thank you for expressing interest in a career opportunity at Ascensus for the position of Software Engineer . The information you provided is currently being reviewed. We are always looking." [ref=e2163]:
+                      - checkbox "workday ascensus, Thank you for your application!, May 21, Dear Igor , Thank you for expressing interest in a career opportunity at Ascensus for the position of Software Engineer . The information you provided is currently being reviewed. We are always looking." [ref=e2164]
+                    - gridcell "Not starred" [ref=e2165]:
+                      - button "Not starred" [ref=e2166]
+                    - gridcell "workday ascensus" [ref=e2167]:
+                      - generic [ref=e2169]: workday ascensus
+                    - gridcell "Thank you for your application! - Dear Igor , Thank you for expressing interest in a career opportunity at Ascensus for the position of Software Engineer . The information you provided is currently being reviewed. We are always looking" [ref=e2170]:
+                      - link "Thank you for your application! - Dear Igor , Thank you for expressing interest in a career opportunity at Ascensus for the position of Software Engineer . The information you provided is currently being reviewed. We are always looking" [ref=e2172]:
+                        - generic [ref=e2173]:
+                          - generic [ref=e2175]: Thank you for your application!
+                          - generic [ref=e2176]:
+                            - generic [ref=e2177]: "-"
+                            - text: Dear Igor , Thank you for expressing interest in a career opportunity at Ascensus for the position of Software Engineer . The information you provided is currently being reviewed. We are always looking
+                    - gridcell [ref=e2178]
+                    - gridcell "Thu, May 21, 2026, 1:32 PM" [ref=e2179]:
+                      - generic "Thu, May 21, 2026, 1:32 PM" [ref=e2180]: May 21
+                    - gridcell
+                  - 'row "Ascensus Talent Acq., Next steps: Your interview link with Ascensus is a click away!, May 21, Hello Igor Janotti, Thanks for your interest in the AI Platorm Software Engineer position at Ascensus. As part of our Software Engineering hiring efforts, we''re using a video screening process. To." [ref=e2181] [cursor=pointer]':
+                    - gridcell [ref=e2182]
+                    - 'gridcell "Ascensus Talent Acq., Next steps: Your interview link with Ascensus is a click away!, May 21, Hello Igor Janotti, Thanks for your interest in the AI Platorm Software Engineer position at Ascensus. As part of our Software Engineering hiring efforts, we''re using a video screening process. To." [ref=e2183]':
+                      - 'checkbox "Ascensus Talent Acq., Next steps: Your interview link with Ascensus is a click away!, May 21, Hello Igor Janotti, Thanks for your interest in the AI Platorm Software Engineer position at Ascensus. As part of our Software Engineering hiring efforts, we''re using a video screening process. To." [ref=e2184]'
+                    - gridcell "Not starred" [ref=e2185]:
+                      - button "Not starred" [ref=e2186]
+                    - gridcell "Ascensus Talent Acq." [ref=e2187]:
+                      - generic [ref=e2189]: Ascensus Talent Acq.
+                    - 'gridcell "Next steps: Your interview link with Ascensus is a click away! - Hello Igor Janotti, Thanks for your interest in the AI Platorm Software Engineer position at Ascensus. As part of our Software Engineering hiring efforts, we''re using a video screening process. To" [ref=e2190]':
+                      - 'link "Next steps: Your interview link with Ascensus is a click away! - Hello Igor Janotti, Thanks for your interest in the AI Platorm Software Engineer position at Ascensus. As part of our Software Engineering hiring efforts, we''re using a video screening process. To" [ref=e2191]':
+                        - generic [ref=e2192]:
+                          - generic [ref=e2194]: "Next steps: Your interview link with Ascensus is a click away!"
+                          - generic [ref=e2195]:
+                            - generic [ref=e2196]: "-"
+                            - text: Hello Igor Janotti, Thanks for your interest in the AI Platorm Software Engineer position at Ascensus. As part of our Software Engineering hiring efforts, we're using a video screening process. To
+                    - gridcell [ref=e2197]
+                    - gridcell "Thu, May 21, 2026, 1:32 PM" [ref=e2198]:
+                      - generic "Thu, May 21, 2026, 1:32 PM" [ref=e2199]: May 21
+                    - gridcell
+                  - 'row "workday ascensus, Verify your candidate account, May 21, Please use the link below to reset your Workday account. If the link below is not hyperlinked, please copy and paste the information that follows \"Link:\". Link: Click this link to confirm." [ref=e2200] [cursor=pointer]':
+                    - gridcell [ref=e2201]
+                    - 'gridcell "workday ascensus, Verify your candidate account, May 21, Please use the link below to reset your Workday account. If the link below is not hyperlinked, please copy and paste the information that follows \"Link:\". Link: Click this link to confirm." [ref=e2202]':
+                      - 'checkbox "workday ascensus, Verify your candidate account, May 21, Please use the link below to reset your Workday account. If the link below is not hyperlinked, please copy and paste the information that follows \"Link:\". Link: Click this link to confirm." [ref=e2203]'
+                    - gridcell "Not starred" [ref=e2204]:
+                      - button "Not starred" [ref=e2205]
+                    - gridcell "workday ascensus" [ref=e2206]:
+                      - generic [ref=e2208]: workday ascensus
+                    - 'gridcell "Verify your candidate account - Please use the link below to reset your Workday account. If the link below is not hyperlinked, please copy and paste the information that follows \"Link:\". Link: Click this link to confirm" [ref=e2209]':
+                      - 'link "Verify your candidate account - Please use the link below to reset your Workday account. If the link below is not hyperlinked, please copy and paste the information that follows \"Link:\". Link: Click this link to confirm" [ref=e2210]':
+                        - generic [ref=e2211]:
+                          - generic [ref=e2213]: Verify your candidate account
+                          - generic [ref=e2214]:
+                            - generic [ref=e2215]: "-"
+                            - text: "Please use the link below to reset your Workday account. If the link below is not hyperlinked, please copy and paste the information that follows \"Link:\". Link: Click this link to confirm"
+                    - gridcell [ref=e2216]
+                    - gridcell "Thu, May 21, 2026, 1:20 PM" [ref=e2217]:
+                      - generic "Thu, May 21, 2026, 1:20 PM" [ref=e2218]: May 21
+                    - gridcell
+                  - row "unread, Google, Your Google Account was recovered successfully, May 21, Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review." [ref=e2219] [cursor=pointer]:
+                    - gridcell [ref=e2220]
+                    - gridcell "unread, Google, Your Google Account was recovered successfully, May 21, Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review." [ref=e2221]:
+                      - checkbox "unread, Google, Your Google Account was recovered successfully, May 21, Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review." [ref=e2222]
+                    - gridcell "Not starred" [ref=e2223]:
+                      - button "Not starred" [ref=e2224]
+                    - gridcell "Google" [ref=e2225]:
+                      - generic [ref=e2227]: Google
+                    - gridcell "Your Google Account was recovered successfully - Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review" [ref=e2228]:
+                      - link "Your Google Account was recovered successfully - Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review" [ref=e2230]:
+                        - generic [ref=e2231]:
+                          - generic [ref=e2233]: Your Google Account was recovered successfully
+                          - generic [ref=e2234]:
+                            - generic [ref=e2235]: "-"
+                            - text: Account recovered successfully igorjanottibusiness@gmail.com Welcome back to your account If you suspect you were locked out of your account because of changes made by someone else, you should review
+                    - gridcell [ref=e2236]
+                    - gridcell "Thu, May 21, 2026, 1:01 PM" [ref=e2237]:
+                      - generic "Thu, May 21, 2026, 1:01 PM" [ref=e2238]: May 21
+                    - gridcell
+                  - row "Samir Kamerkar, Written Interview for Junior Ubuntu Software Engineering Role, May 20, Dear Igor Thank you for your interest in joining our Ubuntu Engineering team at Canonical, which encompasses a broad range of roles and responsibilities including packaging, toolchain development,." [ref=e2239] [cursor=pointer]:
+                    - gridcell [ref=e2240]
+                    - gridcell "Samir Kamerkar, Written Interview for Junior Ubuntu Software Engineering Role, May 20, Dear Igor Thank you for your interest in joining our Ubuntu Engineering team at Canonical, which encompasses a broad range of roles and responsibilities including packaging, toolchain development,." [ref=e2241]:
+                      - checkbox "Samir Kamerkar, Written Interview for Junior Ubuntu Software Engineering Role, May 20, Dear Igor Thank you for your interest in joining our Ubuntu Engineering team at Canonical, which encompasses a broad range of roles and responsibilities including packaging, toolchain development,." [ref=e2242]
+                    - gridcell "Not starred" [ref=e2243]:
+                      - button "Not starred" [ref=e2244]
+                    - gridcell "Samir Kamerkar" [ref=e2245]:
+                      - generic [ref=e2247]: Samir Kamerkar
+                    - gridcell "Written Interview for Junior Ubuntu Software Engineering Role - Dear Igor Thank you for your interest in joining our Ubuntu Engineering team at Canonical, which encompasses a broad range of roles and responsibilities including packaging, toolchain development," [ref=e2248]:
+                      - link "Written Interview for Junior Ubuntu Software Engineering Role - Dear Igor Thank you for your interest in joining our Ubuntu Engineering team at Canonical, which encompasses a broad range of roles and responsibilities including packaging, toolchain development," [ref=e2249]:
+                        - generic [ref=e2250]:
+                          - generic [ref=e2252]: Written Interview for Junior Ubuntu Software Engineering Role
+                          - generic [ref=e2253]:
+                            - generic [ref=e2254]: "-"
+                            - text: Dear Igor Thank you for your interest in joining our Ubuntu Engineering team at Canonical, which encompasses a broad range of roles and responsibilities including packaging, toolchain development,
+                    - gridcell [ref=e2255]
+                    - gridcell "Wed, May 20, 2026, 10:58 PM" [ref=e2256]:
+                      - generic "Wed, May 20, 2026, 10:58 PM" [ref=e2257]: May 20
+                    - gridcell
+                  - row "unread, Starbucks Careers, Welcome to Starbucks Careers, May 20, Welcome to Starbucks Careers! Let's get started with your job search! Log in today to complete next steps. Update My Profile Build your candidate profile Add your experience and skills to enhance." [ref=e2258] [cursor=pointer]:
+                    - gridcell [ref=e2259]
+                    - gridcell "unread, Starbucks Careers, Welcome to Starbucks Careers, May 20, Welcome to Starbucks Careers! Let's get started with your job search! Log in today to complete next steps. Update My Profile Build your candidate profile Add your experience and skills to enhance." [ref=e2260]:
+                      - checkbox "unread, Starbucks Careers, Welcome to Starbucks Careers, May 20, Welcome to Starbucks Careers! Let's get started with your job search! Log in today to complete next steps. Update My Profile Build your candidate profile Add your experience and skills to enhance." [ref=e2261]
+                    - gridcell "Not starred" [ref=e2262]:
+                      - button "Not starred" [ref=e2263]
+                    - gridcell "Starbucks Careers" [ref=e2264]:
+                      - generic [ref=e2266]: Starbucks Careers
+                    - gridcell "Welcome to Starbucks Careers - Welcome to Starbucks Careers! Let's get started with your job search! Log in today to complete next steps. Update My Profile Build your candidate profile Add your experience and skills to enhance" [ref=e2267]:
+                      - link "Welcome to Starbucks Careers - Welcome to Starbucks Careers! Let's get started with your job search! Log in today to complete next steps. Update My Profile Build your candidate profile Add your experience and skills to enhance" [ref=e2268]:
+                        - generic [ref=e2269]:
+                          - generic [ref=e2271]: Welcome to Starbucks Careers
+                          - generic [ref=e2272]:
+                            - generic [ref=e2273]: "-"
+                            - text: Welcome to Starbucks Careers! Let's get started with your job search! Log in today to complete next steps. Update My Profile Build your candidate profile Add your experience and skills to enhance
+                    - gridcell [ref=e2274]
+                    - gridcell "Wed, May 20, 2026, 6:26 PM" [ref=e2275]:
+                      - generic "Wed, May 20, 2026, 6:26 PM" [ref=e2276]: May 20
+                    - gridcell
+                  - row "Human Resources, Application Received, May 20, Dear Igor, Thank you for your interest in Qumulo and the Software Engineer, Core Data Services position. We have received your application and it is currently under review. If your qualifications fit." [ref=e2277] [cursor=pointer]:
+                    - gridcell [ref=e2278]
+                    - gridcell "Human Resources, Application Received, May 20, Dear Igor, Thank you for your interest in Qumulo and the Software Engineer, Core Data Services position. We have received your application and it is currently under review. If your qualifications fit." [ref=e2279]:
+                      - checkbox "Human Resources, Application Received, May 20, Dear Igor, Thank you for your interest in Qumulo and the Software Engineer, Core Data Services position. We have received your application and it is currently under review. If your qualifications fit." [ref=e2280]
+                    - gridcell "Not starred" [ref=e2281]:
+                      - button "Not starred" [ref=e2282]
+                    - gridcell "Human Resources" [ref=e2283]:
+                      - generic [ref=e2285]: Human Resources
+                    - gridcell "Application Received - Dear Igor, Thank you for your interest in Qumulo and the Software Engineer, Core Data Services position. We have received your application and it is currently under review. If your qualifications fit" [ref=e2286]:
+                      - link "Application Received - Dear Igor, Thank you for your interest in Qumulo and the Software Engineer, Core Data Services position. We have received your application and it is currently under review. If your qualifications fit" [ref=e2287]:
+                        - generic [ref=e2288]:
+                          - generic [ref=e2290]: Application Received
+                          - generic [ref=e2291]:
+                            - generic [ref=e2292]: "-"
+                            - text: Dear Igor, Thank you for your interest in Qumulo and the Software Engineer, Core Data Services position. We have received your application and it is currently under review. If your qualifications fit
+                    - gridcell [ref=e2293]
+                    - gridcell "Wed, May 20, 2026, 6:26 PM" [ref=e2294]:
+                      - generic "Wed, May 20, 2026, 6:26 PM" [ref=e2295]: May 20
+                    - gridcell
+          - contentinfo [ref=e1212]:
+            - link "0% of 15 GB used Follow link to manage storage" [ref=e1217] [cursor=pointer]:
+              - /url: https://drive.google.com/u/0/settings/storage?hl=en&utm_medium=web&utm_source=gmail&utm_campaign=storage_meter&utm_content=storage_normal
+              - generic [ref=e1219]:
+                - generic [ref=e1220]: 0% of 15 GB used
+                - img "Follow link to manage storage" [ref=e1221]
+            - generic [ref=e1225]:
+              - link "Terms" [ref=e1226] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en/policies/terms/
+              - text: ·
+              - link "Privacy" [ref=e1227] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en/policies/privacy/
+              - text: ·
+              - link "Program Policies" [ref=e1228] [cursor=pointer]:
+                - /url: https://www.google.com/gmail/about/policy/
+            - generic [ref=e2296]:
+              - generic [ref=e2297]: "Last account activity: 49 minutes ago"
+              - link "Details" [ref=e2298] [cursor=pointer]
+      - generic [ref=e1231]:
+        - complementary "Side panel" [ref=e1232]:
+          - tablist [ref=e2299]:
+            - tab "Calendar"
+            - tab "Keep"
+            - tab "Tasks"
+            - tab "Contacts"
+            - separator [disabled] [ref=e2300]
+            - tab "Get Add-ons"
+        - generic:
+          - button "Hide side panel":
+            - img [ref=e2303] [cursor=pointer]

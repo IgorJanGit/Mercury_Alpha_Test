@@ -1,0 +1,47 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "DataAnnotation" [ref=e3] [cursor=pointer]:
+      - /url: /?return_url=%2Fworkers%2Fprojects
+      - img "DataAnnotation" [ref=e4]
+    - text: 
+    - generic [ref=e5]:
+      - list [ref=e6]:
+        - listitem
+        - listitem [ref=e7]:
+          - link "Work on projects" [ref=e8] [cursor=pointer]:
+            - /url: /workers/projects
+        - listitem [ref=e9]:
+          - link "Transfer Funds" [ref=e10] [cursor=pointer]:
+            - /url: /workers/payments
+        - listitem [ref=e11]:
+          - link "Inbox" [ref=e12] [cursor=pointer]:
+            - /url: /workers/inbox
+            - text: Inbox
+      - list [ref=e13]:
+        - listitem [ref=e14]:
+          - button "Igor Janotti" [ref=e15] [cursor=pointer]: Igor Janotti
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - text: Your email address has been successfully confirmed.
+      - button "Close" [ref=e19] [cursor=pointer]: ×
+    - generic [ref=e22]:
+      - heading "Accept Terms of Service" [level=2] [ref=e23]
+      - generic [ref=e24]:
+        - checkbox "I agree to the Task Confidentiality Agreement and Terms of Use" [ref=e26]
+        - generic [ref=e28]:
+          - text: I agree to the
+          - link "Task Confidentiality Agreement" [ref=e29] [cursor=pointer]:
+            - /url: /contract/46
+          - text: and
+          - link "Terms of Use" [ref=e30] [cursor=pointer]:
+            - /url: /contract/43
+      - button "Continue" [disabled] [ref=e31]
+  - contentinfo [ref=e32]:
+    - separator [ref=e33]
+    - generic [ref=e34]:
+      - paragraph [ref=e35]:
+        - link "Code of Conduct" [ref=e36] [cursor=pointer]:
+          - /url: https://docs.google.com/document/u/1/d/e/2PACX-1vQ3pmQsDlC3_aA4zcV1g3Bd9-KYrGPg9Z37FMt0C8UdBObA5qAa9f36uEDAtXtT_NCecyqKAH6xD7UZ/pub
+        - link "Support" [ref=e37] [cursor=pointer]:
+          - /url: https://app.dataannotation.tech/workers/support
+      - text: © 2026 DataAnnotation. All rights reserved.

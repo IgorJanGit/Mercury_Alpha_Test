@@ -1,0 +1,802 @@
+- generic [ref=e1]:
+  - generic:
+    - region "Toast message":
+      - heading "0 notifications total" [level=2] [ref=e3]
+      - alert
+  - dialog "Apply to CBTS" [active] [ref=e357]:
+    - generic [ref=e358]: Dialog content start.
+    - button "Dismiss" [ref=e359] [cursor=pointer]:
+      - img [ref=e360]
+    - heading "Apply to CBTS" [level=2] [ref=e364]
+    - region "Your job application progress is at 0 percent." [ref=e366]:
+      - generic [ref=e367]:
+        - progressbar [ref=e370]: "Current value: 0"
+        - note "Your job application progress is at 0 percent." [ref=e371]: 0%
+      - generic [ref=e373]:
+        - generic [ref=e375]:
+          - heading "Contact info" [level=3] [ref=e376]
+          - generic [ref=e377]:
+            - img "Igor Janotti" [ref=e379]
+            - generic [ref=e380]:
+              - generic [ref=e381]: Igor Janotti
+              - generic [ref=e382]: Software Engineer at Bellevue College
+              - generic [ref=e383]: Issaquah, Washington, United States
+          - generic [ref=e386]:
+            - generic [ref=e387]:
+              - generic [ref=e388]: Email address
+              - text: "*"
+            - generic [ref=e389]: Required
+            - combobox "Email address *" [ref=e390]:
+              - option "Select an option"
+              - option "igorjanottibusiness@gmail.com" [selected]
+          - generic [ref=e393]:
+            - generic [ref=e394]:
+              - generic [ref=e395]: Phone country code
+              - text: "*"
+            - generic [ref=e396]: Required
+            - combobox "Phone country code *" [ref=e397]:
+              - option "Select an option"
+              - option "United States (+1)" [selected]
+              - option "Afghanistan (+93)"
+              - option "Albania (+355)"
+              - option "Algeria (+213)"
+              - option "American Samoa (+1)"
+              - option "Andorra (+376)"
+              - option "Angola (+244)"
+              - option "Anguilla (+1)"
+              - option "Antarctica (+0)"
+              - option "Antigua & Barbuda (+1)"
+              - option "Argentina (+54)"
+              - option "Armenia (+374)"
+              - option "Aruba (+297)"
+              - option "Australia (+61)"
+              - option "Austria (+43)"
+              - option "Azerbaijan (+994)"
+              - option "Bahamas (+1)"
+              - option "Bahrain (+973)"
+              - option "Bangladesh (+880)"
+              - option "Barbados (+1)"
+              - option "Belarus (+375)"
+              - option "Belgium (+32)"
+              - option "Belize (+501)"
+              - option "Benin (+229)"
+              - option "Bermuda (+1)"
+              - option "Bhutan (+975)"
+              - option "Bolivia (+591)"
+              - option "Bosnia & Herzegovina (+387)"
+              - option "Botswana (+267)"
+              - option "Bouvet Island (+0)"
+              - option "Brazil (+55)"
+              - option "British Indian Ocean Territory (+246)"
+              - option "British Virgin Islands (+1)"
+              - option "Brunei (+673)"
+              - option "Bulgaria (+359)"
+              - option "Burkina Faso (+226)"
+              - option "Burundi (+257)"
+              - option "Cambodia (+855)"
+              - option "Cameroon (+237)"
+              - option "Canada (+1)"
+              - option "Cape Verde (+238)"
+              - option "Caribbean Netherlands (+599)"
+              - option "Cayman Islands (+1)"
+              - option "Central African Republic (+236)"
+              - option "Chad (+235)"
+              - option "Chile (+56)"
+              - option "China (+86)"
+              - option "Christmas Island (+61)"
+              - option "Cocos (Keeling) Islands (+61)"
+              - option "Colombia (+57)"
+              - option "Comoros (+269)"
+              - option "Congo - Brazzaville (+242)"
+              - option "Congo - Kinshasa (+243)"
+              - option "Cook Islands (+682)"
+              - option "Costa Rica (+506)"
+              - option "Croatia (+385)"
+              - option "Cuba (+53)"
+              - option "Curaçao (+599)"
+              - option "Cyprus (+357)"
+              - option "Czechia (+420)"
+              - option "Côte d’Ivoire (+225)"
+              - option "Denmark (+45)"
+              - option "Djibouti (+253)"
+              - option "Dominica (+1)"
+              - option "Dominican Republic (+1)"
+              - option "Ecuador (+593)"
+              - option "Egypt (+20)"
+              - option "El Salvador (+503)"
+              - option "Equatorial Guinea (+240)"
+              - option "Eritrea (+291)"
+              - option "Estonia (+372)"
+              - option "Eswatini (+268)"
+              - option "Ethiopia (+251)"
+              - option "Falkland Islands (+500)"
+              - option "Faroe Islands (+298)"
+              - option "Fiji (+679)"
+              - option "Finland (+358)"
+              - option "France (+33)"
+              - option "French Guiana (+594)"
+              - option "French Polynesia (+689)"
+              - option "French Southern Territories (+0)"
+              - option "Gabon (+241)"
+              - option "Gambia (+220)"
+              - option "Georgia (+995)"
+              - option "Germany (+49)"
+              - option "Ghana (+233)"
+              - option "Gibraltar (+350)"
+              - option "Greece (+30)"
+              - option "Greenland (+299)"
+              - option "Grenada (+1)"
+              - option "Guadeloupe (+590)"
+              - option "Guam (+1)"
+              - option "Guatemala (+502)"
+              - option "Guernsey (+44)"
+              - option "Guinea (+224)"
+              - option "Guinea-Bissau (+245)"
+              - option "Guyana (+592)"
+              - option "Haiti (+509)"
+              - option "Heard & McDonald Islands (+0)"
+              - option "Honduras (+504)"
+              - option "Hong Kong SAR China (+852)"
+              - option "Hungary (+36)"
+              - option "Iceland (+354)"
+              - option "India (+91)"
+              - option "Indonesia (+62)"
+              - option "Iran (+98)"
+              - option "Iraq (+964)"
+              - option "Ireland (+353)"
+              - option "Isle of Man (+44)"
+              - option "Israel (+972)"
+              - option "Italy (+39)"
+              - option "Jamaica (+1)"
+              - option "Japan (+81)"
+              - option "Jersey (+44)"
+              - option "Jordan (+962)"
+              - option "Kazakhstan (+7)"
+              - option "Kenya (+254)"
+              - option "Kiribati (+686)"
+              - option "Kuwait (+965)"
+              - option "Kyrgyzstan (+996)"
+              - option "Laos (+856)"
+              - option "Latvia (+371)"
+              - option "Lebanon (+961)"
+              - option "Lesotho (+266)"
+              - option "Liberia (+231)"
+              - option "Libya (+218)"
+              - option "Liechtenstein (+423)"
+              - option "Lithuania (+370)"
+              - option "Luxembourg (+352)"
+              - option "Macao SAR China (+853)"
+              - option "Madagascar (+261)"
+              - option "Malawi (+265)"
+              - option "Malaysia (+60)"
+              - option "Maldives (+960)"
+              - option "Mali (+223)"
+              - option "Malta (+356)"
+              - option "Marshall Islands (+692)"
+              - option "Martinique (+596)"
+              - option "Mauritania (+222)"
+              - option "Mauritius (+230)"
+              - option "Mayotte (+262)"
+              - option "Mexico (+52)"
+              - option "Micronesia (+691)"
+              - option "Moldova (+373)"
+              - option "Monaco (+377)"
+              - option "Mongolia (+976)"
+              - option "Montenegro (+382)"
+              - option "Montserrat (+1)"
+              - option "Morocco (+212)"
+              - option "Mozambique (+258)"
+              - option "Myanmar (Burma) (+95)"
+              - option "Namibia (+264)"
+              - option "Nauru (+674)"
+              - option "Nepal (+977)"
+              - option "Netherlands (+31)"
+              - option "New Caledonia (+687)"
+              - option "New Zealand (+64)"
+              - option "Nicaragua (+505)"
+              - option "Niger (+227)"
+              - option "Nigeria (+234)"
+              - option "Niue (+683)"
+              - option "Norfolk Island (+672)"
+              - option "North Korea (+850)"
+              - option "North Macedonia (+389)"
+              - option "Northern Mariana Islands (+1)"
+              - option "Norway (+47)"
+              - option "Oman (+968)"
+              - option "Pakistan (+92)"
+              - option "Palau (+680)"
+              - option "Palestinian Territories (+970)"
+              - option "Panama (+507)"
+              - option "Papua New Guinea (+675)"
+              - option "Paraguay (+595)"
+              - option "Peru (+51)"
+              - option "Philippines (+63)"
+              - option "Pitcairn Islands (+0)"
+              - option "Poland (+48)"
+              - option "Portugal (+351)"
+              - option "Puerto Rico (+1)"
+              - option "Qatar (+974)"
+              - option "Romania (+40)"
+              - option "Russia (+7)"
+              - option "Rwanda (+250)"
+              - option "Réunion (+262)"
+              - option "Samoa (+685)"
+              - option "San Marino (+378)"
+              - option "Saudi Arabia (+966)"
+              - option "Senegal (+221)"
+              - option "Serbia (+381)"
+              - option "Seychelles (+248)"
+              - option "Sierra Leone (+232)"
+              - option "Singapore (+65)"
+              - option "Sint Maarten (+1)"
+              - option "Slovakia (+421)"
+              - option "Slovenia (+386)"
+              - option "Solomon Islands (+677)"
+              - option "Somalia (+252)"
+              - option "South Africa (+27)"
+              - option "South Georgia & South Sandwich Islands (+0)"
+              - option "South Korea (+82)"
+              - option "South Sudan (+211)"
+              - option "Spain (+34)"
+              - option "Sri Lanka (+94)"
+              - option "St. Barthélemy (+590)"
+              - option "St. Helena (+290)"
+              - option "St. Kitts & Nevis (+1)"
+              - option "St. Lucia (+1)"
+              - option "St. Martin (+590)"
+              - option "St. Pierre & Miquelon (+508)"
+              - option "St. Vincent & Grenadines (+1)"
+              - option "Sudan (+249)"
+              - option "Suriname (+597)"
+              - option "Svalbard & Jan Mayen (+47)"
+              - option "Sweden (+46)"
+              - option "Switzerland (+41)"
+              - option "Syria (+963)"
+              - option "São Tomé & Príncipe (+239)"
+              - option "Taiwan (+886)"
+              - option "Tajikistan (+992)"
+              - option "Tanzania (+255)"
+              - option "Thailand (+66)"
+              - option "Timor-Leste (+670)"
+              - option "Togo (+228)"
+              - option "Tokelau (+690)"
+              - option "Tonga (+676)"
+              - option "Trinidad & Tobago (+1)"
+              - option "Tunisia (+216)"
+              - option "Turkey (+90)"
+              - option "Turkmenistan (+993)"
+              - option "Turks & Caicos Islands (+1)"
+              - option "Tuvalu (+688)"
+              - option "U.S. Outlying Islands (+0)"
+              - option "U.S. Virgin Islands (+1)"
+              - option "Uganda (+256)"
+              - option "Ukraine (+380)"
+              - option "United Arab Emirates (+971)"
+              - option "United Kingdom (+44)"
+              - option "Uruguay (+598)"
+              - option "Uzbekistan (+998)"
+              - option "Vanuatu (+678)"
+              - option "Vatican City (+39)"
+              - option "Venezuela (+58)"
+              - option "Vietnam (+84)"
+              - option "Wallis & Futuna (+681)"
+              - option "Western Sahara (+212)"
+              - option "Yemen (+967)"
+              - option "Zambia (+260)"
+              - option "Åland Islands (+358)"
+              - option "Zimbabwe (+263)"
+          - generic [ref=e402]:
+            - generic [ref=e403]: Mobile phone number*
+            - textbox "Mobile phone number*" [ref=e404]: (425) 638-3519
+        - generic [ref=e405]:
+          - paragraph [ref=e406]: Submitting this application won’t change your LinkedIn profile.
+          - paragraph [ref=e407]:
+            - text: Application powered by LinkedIn.
+            - link "Visit help center to know more" [ref=e408] [cursor=pointer]:
+              - /url: /help/linkedin/answer/71792?lang=en_US
+              - text: Help Center
+        - button "Continue to next step" [ref=e410] [cursor=pointer]:
+          - generic [ref=e411]: Next
+    - generic [ref=e412]: Dialog content end.
+  - region [ref=e4]
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - button [ref=e413] [cursor=pointer]:
+        - generic [ref=e9]: Skip to search
+      - button [ref=e414] [cursor=pointer]:
+        - generic [ref=e11]: Skip to main content
+      - button [ref=e415] [cursor=pointer]:
+        - generic [ref=e13]: Keyboard shortcuts
+      - button [ref=e416] [cursor=pointer]:
+        - img [ref=e15]
+        - generic [ref=e17]: Close jump menu
+    - banner [ref=e417]:
+      - generic [ref=e19]:
+        - link [ref=e418] [cursor=pointer]:
+          - /url: https://www.linkedin.com/feed/?nis=true
+          - img [ref=e419]:
+            - img [ref=e24]
+        - generic [ref=e28]:
+          - combobox [ref=e420]
+          - generic:
+            - img
+        - navigation [ref=e421]:
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - link [ref=e422] [cursor=pointer]:
+                - /url: https://www.linkedin.com/feed/?nis=true&
+                - generic [ref=e34]:
+                  - generic [ref=e37]: new feed updates notifications
+                  - img [ref=e41]
+                - generic [ref=e423]: Home
+            - listitem [ref=e44]:
+              - link [ref=e424] [cursor=pointer]:
+                - /url: https://www.linkedin.com/mynetwork/?
+                - img [ref=e49]
+                - generic [ref=e425]: My Network
+            - listitem [ref=e52]:
+              - link [ref=e426] [cursor=pointer]:
+                - /url: https://www.linkedin.com/jobs/?
+                - img [ref=e57]
+                - generic [ref=e427]: Jobs
+            - listitem [ref=e60]:
+              - link [ref=e428] [cursor=pointer]:
+                - /url: https://www.linkedin.com/messaging/?
+                - img [ref=e65]
+                - generic [ref=e429]: Messaging
+            - listitem [ref=e68]:
+              - link [ref=e430] [cursor=pointer]:
+                - /url: https://www.linkedin.com/notifications/?
+                - generic [ref=e70]:
+                  - generic [ref=e71]:
+                    - generic [ref=e72]: "19"
+                    - generic [ref=e73]: 19 new notifications
+                  - img [ref=e77]
+                - generic [ref=e431]: Notifications
+            - listitem [ref=e80]:
+              - button [ref=e432] [cursor=pointer]:
+                - img [ref=e433]
+                - generic [ref=e84]:
+                  - text: Me
+                  - img [ref=e85]
+            - listitem [ref=e87]:
+              - button [ref=e434] [cursor=pointer]:
+                - img [ref=e93]
+                - generic [ref=e435]:
+                  - text: For Business
+                  - img [ref=e96]
+            - listitem [ref=e98]:
+              - link [ref=e436] [cursor=pointer]:
+                - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product&referenceId=krGBYn0xS92%2BOCR9GbCzVA%3D%3D&isSS=false&upsellSlotId=NAV_SPOTLIGHT&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4424431779%2F
+                - generic [ref=e101]:
+                  - img [ref=e102]
+                  - generic [ref=e104]: Try Premium for $0
+    - generic [ref=e105]:
+      - generic [ref=e108]:
+        - main [ref=e109]:
+          - generic [ref=e112]:
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - generic [ref=e118]:
+                  - link [ref=e437] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/cbts-technology-covered/life
+                    - img [ref=e438]
+                  - link [ref=e490] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/cbts-technology-covered/life
+                    - text: CBTS
+                - generic [ref=e125]:
+                  - button [ref=e440] [cursor=pointer]:
+                    - img [ref=e129]
+                    - generic [ref=e131]: Share
+                  - button [ref=e441] [cursor=pointer]:
+                    - img [ref=e134]
+                    - generic [ref=e136]: Show more options
+              - generic [ref=e138]:
+                - heading [level=1] [ref=e442]: Full Stack Software Engineer (W2 Contract Only/ No 3rd Parties)
+                - button [ref=e443] [cursor=pointer]:
+                  - img [ref=e144]
+              - generic [ref=e148]:
+                - generic [ref=e491]: United States
+                - generic [ref=e492]: ·
+                - strong [ref=e494]:
+                  - generic [ref=e495]: 57 minutes ago
+                - generic [ref=e496]: ·
+                - generic [ref=e497]: 63 applicants
+                - paragraph [ref=e498]:
+                  - generic [ref=e499]: Promoted by hirer
+                  - generic [ref=e500]: ·
+                  - generic [ref=e501]: No response insights available yet
+              - generic [ref=e160]:
+                - button [ref=e502] [cursor=pointer]:
+                  - strong [ref=e504]: Remote
+                - button [ref=e505] [cursor=pointer]:
+                  - strong [ref=e507]: Contract
+              - generic [ref=e168]:
+                - button [ref=e461] [cursor=pointer]:
+                  - img [ref=e172]
+                  - generic [ref=e174]: Easy Apply
+                - button [ref=e508] [cursor=pointer]:
+                  - generic [ref=e509]: Save
+                  - generic [ref=e510]: Save Full Stack Software Engineer (W2 Contract Only/ No 3rd Parties) at CBTS
+            - generic [ref=e511]:
+              - heading [level=2] [ref=e512]: How your profile and resume fit this job
+              - paragraph [ref=e513]:
+                - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                - link [ref=e514] [cursor=pointer]:
+                  - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=a4PJzqkrTWCkUsPDj86dJw%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                  - text: Try Premium for $0
+              - list [ref=e519]:
+                - listitem [ref=e520]:
+                  - button [ref=e521] [cursor=pointer]:
+                    - img [ref=e522]
+                    - generic [ref=e524]: Show match details
+                - listitem [ref=e525]:
+                  - button [ref=e526] [cursor=pointer]:
+                    - img [ref=e527]
+                    - generic [ref=e529]: Tailor my resume
+                - listitem [ref=e530]:
+                  - button [ref=e531] [cursor=pointer]:
+                    - img [ref=e532]
+                    - generic [ref=e534]: Help me stand out
+            - generic [ref=e179]:
+              - heading [level=2] [ref=e465]: Meet the hiring team
+              - generic [ref=e182]:
+                - link [ref=e466] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/prem-kumar-pk-0a02044a
+                  - img [ref=e467]
+                - generic [ref=e187]:
+                  - link [ref=e468] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/prem-kumar-pk-0a02044a
+                    - generic [ref=e189]:
+                      - strong [ref=e190]: Prem Kumar (PK)
+                      - img [ref=e192]
+                  - generic [ref=e195]: 3rd+
+                  - generic [ref=e196]:
+                    - generic [ref=e197]: "| Son, Husband & Father | Global Talent | Stakeholder Management | Project Management | Leadership Hiring | Workforce Planning | Staff Augmentation | SAP SuccessFactors |"
+                    - generic [ref=e198]: Job poster
+                - button [ref=e535] [cursor=pointer]:
+                  - generic [ref=e536]: Message
+            - generic [ref=e203]:
+              - article [ref=e204]:
+                - generic [ref=e206]:
+                  - heading [level=2] [ref=e472]: About the job
+                  - paragraph [ref=e209]:
+                    - paragraph [ref=e211]:
+                      - strong [ref=e213]: "Job Title: Full Stack Software Engineer"
+                    - paragraph [ref=e215]:
+                      - strong [ref=e217]: "Location: Remote"
+                    - paragraph [ref=e219]:
+                      - strong [ref=e221]: "Duration: 6-Month Contract"
+                    - paragraph [ref=e223]:
+                      - strong [ref=e225]: "Pay Rate: $60/hour on W2"
+                    - paragraph [ref=e227]
+                    - paragraph [ref=e229]:
+                      - strong [ref=e231]: Position Overvie
+                    - paragraph [ref=e233]:
+                      - text: wWe are seeking a highly motivated
+                      - strong [ref=e235]: Full Stack Software Enginee
+                      - text: r to join a dynamic engineering team focused on building scalable, accessible, and cloud-native applications. This role will be responsible for developing end-to-end solutions across frontend, backend, databases, and cloud infrastructure while collaborating closely with product managers, data scientists, and engineering teams
+                    - paragraph [ref=e237]: .The ideal candidate will have hands-on experience with modern web technologies, cloud platforms, and AI integrations. This position offers the opportunity to work on innovative products that leverage emerging technologies, including Large Language Models (LLMs), AI-powered features, and cloud-native architectures
+                    - paragraph [ref=e239]
+                    - paragraph [ref=e241]:
+                      - strong [ref=e243]: . Key Responsibiliti
+                    - list [ref=e245]:
+                      - listitem [ref=e246]: esDesign, develop, test, and maintain scalable full stack web applications and platform capabilitie
+                      - listitem [ref=e247]: s.Build responsive and user-friendly frontend applications using Angular or Reac
+                      - listitem [ref=e248]: t.Develop backend APIs and services using Python, Node.js, or Golan
+                      - listitem [ref=e249]: g.Design and maintain relational and NoSQL database solutions including MySQL, PostgreSQL, and DynamoD
+                      - listitem [ref=e250]: B.Implement and support cloud-native applications using AWS or Azure cloud platform
+                      - listitem [ref=e251]: s.Develop Infrastructure as Code (IaC) solutions using Terraform to automate cloud resource provisioning and deploymen
+                      - listitem [ref=e252]: t.Collaborate with product managers, data scientists, designers, and engineers to deliver high-quality software solution
+                      - listitem [ref=e253]: s.Integrate accessibility standards and best practices into application development, ensuring compliance with WCAG 2.2 AA guideline
+                      - listitem [ref=e254]: s.Evaluate and implement AI-powered capabilities that enhance user experiences and business outcome
+                      - listitem [ref=e255]: s.Work with Large Language Model (LLM) technologies and frameworks such as LangChain or similar AI integration tool
+                      - listitem [ref=e256]: s.Participate in the design and implementation of Retrieval-Augmented Generation (RAG) and other modern AI solution pattern
+                      - listitem [ref=e257]: s.Implement application security best practices and ensure compliance with data privacy and protection requirement
+                      - listitem [ref=e258]: s.Contribute to CI/CD pipelines, automated testing, deployment automation, and release management processe
+                      - listitem [ref=e259]: s.Monitor, troubleshoot, and optimize application performance, scalability, reliability, and cloud infrastructure cost
+                      - listitem [ref=e260]: s.Apply software engineering best practices to ensure maintainable, resilient, and high-performing solution
+                    - paragraph [ref=e262]
+                    - paragraph [ref=e264]:
+                      - strong [ref=e266]: s. Required Qualificati
+                    - list [ref=e268]:
+                      - listitem [ref=e269]: ons3+ years of professional experience in product development or enterprise software engineeri
+                      - listitem [ref=e270]: ng.Experience developing full stack applications usi
+                      - listitem [ref=e271]: "ng:Frontend: Angular and/or Re"
+                      - listitem [ref=e272]: "actBackend: Python, Node.js, or Gol"
+                      - listitem [ref=e273]: "angDatabases: MySQL, PostgreSQL, DynamoDB, or other NoSQL databa"
+                      - listitem [ref=e274]: "sesCloud Platforms: AWS and/or Az"
+                      - listitem [ref=e275]: ureExperience developing and consuming RESTful APIs and microservic
+                      - listitem [ref=e276]: es.Experience implementing accessibility standards in web applications, including WCAG complian
+                      - listitem [ref=e277]: ce.Hands-on experience with Infrastructure as Code tools such as Terrafo
+                      - listitem [ref=e278]: rm.Strong understanding of software development lifecycle, testing, deployment, monitoring, and performance optimizati
+                      - listitem [ref=e279]: on.Experience working in Agile development environmen
+                      - listitem [ref=e280]: ts.Strong communication, collaboration, and problem-solving skil
+                    - paragraph [ref=e282]
+                    - text: ls.
+              - button [ref=e473] [cursor=pointer]:
+                - img [ref=e285]
+                - generic [ref=e287]: See more
+            - generic [ref=e289]:
+              - generic [ref=e290]:
+                - heading [level=2] [ref=e474]: Set alert for similar jobs
+                - generic [ref=e293]: Full Stack Engineer, United States
+              - generic [ref=e295] [cursor=pointer]:
+                - generic [ref=e296]: "Off"
+                - generic [ref=e297]: Set alert
+                - switch
+            - generic [ref=e542]:
+              - heading [level=3] [ref=e543]: Job search faster with Premium
+              - paragraph [ref=e544]: Access company insights like strategic priorities, headcount trends, and more
+              - generic [ref=e545]:
+                - list [ref=e547]:
+                  - listitem [ref=e548]
+                  - listitem [ref=e550]
+                  - listitem [ref=e552]
+                - paragraph [ref=e554]: Millions of members use Premium
+              - link [ref=e555] [cursor=pointer]:
+                - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_match_upsell%3AJob+Seeker%3AIn-Product&utype=job&referenceId=J%2Bnh61bOTqebY7EueMNipw%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_MATCH&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4424431779%2F
+                - text: Try Premium for $0
+              - paragraph [ref=e556]: 1-month free trial with 24/7 support. Easy to cancel. We’ll remind you 7 days before your trial ends.
+            - generic [ref=e299]:
+              - generic [ref=e300]:
+                - heading [level=2] [ref=e475]: About the company
+                - generic [ref=e302]:
+                  - generic [ref=e303]:
+                    - link [ref=e476] [cursor=pointer]:
+                      - /url: /company/cbts-technology-covered/life/
+                      - img [ref=e477]
+                    - generic [ref=e307]:
+                      - link [ref=e478] [cursor=pointer]:
+                        - /url: /company/cbts-technology-covered/life/
+                        - text: CBTS
+                      - generic [ref=e310]: 604,036 followers
+                  - button [ref=e479] [cursor=pointer]:
+                    - img [ref=e312]
+                    - generic [ref=e313]: Follow
+                - generic [ref=e314]:
+                  - text: IT Services and IT Consulting
+                  - generic [ref=e315]: • 1,001-5,000 employees
+                  - generic [ref=e316]: • 2,552 on LinkedIn
+                - paragraph [ref=e317]:
+                  - generic [ref=e318]:
+                    - text: "CBTS (#44 CRN Solution Provider 500) serves enterprise and midmarket clients in all industries across North America. We combine deep technical expertise with a full suite of flexible technology solutions—including Application Modernization, Managed Hybrid Cloud, Cybersecurity, Digital Workplace, and Infrastructure solutions. From developing and deploying modern AI-enabled applications and the secure, scalable infrastructure platforms on which they run, to managing, monitoring, and optimizing their operations, we are your trusted partner. CBTS stays at the forefront of technology trends in order to offer best-of-breed solutions to our clients. We partner with all leading technology manufacturers across the broad IT landscape and offer customized solutions to achieve our clients’ measurable business outcomes. Clients leverage our flexible OpEx or CapEx delivery model to: • Enable collaboration, workforce mobility, and omni-channel customer experience. • Modernize e-commerce platforms, web presence, and applications to digitally transform their businesses. • Improve data protection and security strategies that address ongoing cyber threats and meet industry compliance requirements. • Implement cloud strategies that improve business agility, speed to market, and reduce costs. • Manage technology infrastructure and maintain 24x7x365 operational uptime."
+                    - generic [ref=e319]:
+                      - generic [ref=e320]: …
+                      - button [ref=e481] [cursor=pointer]: show more
+                - generic [ref=e560]:
+                  - heading [level=3] [ref=e561]: Interested in working with us in the future?
+                  - paragraph [ref=e562]:
+                    - generic [ref=e563]:
+                      - text: Members who share that they’re interested in a company may be 2x as likely to get a message from a recruiter than those who don’t.
+                      - link [ref=e564] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/help/linkedin/answer/a1380509
+                        - text: Learn more
+                  - button [ref=e565] [cursor=pointer]:
+                    - generic [ref=e566]: I’m interested
+              - link [ref=e482] [cursor=pointer]:
+                - /url: /company/cbts-technology-covered/life/
+                - text: Show more
+            - heading [level=2] [ref=e568]: More jobs
+            - list [ref=e570]:
+              - listitem [ref=e571]:
+                - link [ref=e573] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4424436365&referenceJobId=4424431779&originToLandingJobPostings=4424436365&trackingId=2eg0%2B5qGUWedGxq6rBomCQ%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=CwEAAAGek9842vl02SS6HcAGc7MXTIm1C0-9q5bOu3dyFR417FblIbG-ThtzuxMA7MszUy94nTGI6-zFqSLvcxOSr0b8-x0_ai500_Dbk0dbxd9x-iNn16bkoORCKqn42FJX3eZGS_cfevJ0mbEsBuDqpOIrz9uSrO7UXrQAOcE_YNmZyftqbpPjwUofEbpCKQFxzEoHmANaVDGD1wBvt3kraymj7BpfOBVZAEBAQ2dLSCQa7Wp4g3llw_xtULWcDVBI1z_U5rYN6R4_za9yrGGDR3cnYjdLuOvnsHzcYPcHDkkThpVcv6wb_RfNdCsxDxYlcIo5Y0A6EthPcy096OZx3Z8Mbrtc_ahxUgmzcx7UiRvXUldNBhe9zC0Vn25-6Q_SlwxPoPj3R-jY1tQGl00gG_ZlX8lg1FHysXNyzKP68-pkCCK_pLI0mlItV2BM3ttYsgzEJbst6lvQDGhxK61x4Ot3QzSzuvZz
+                  - generic [ref=e575]:
+                    - img [ref=e580]
+                    - generic [ref=e581]:
+                      - generic [ref=e582]:
+                        - strong [ref=e585]: Javascript Developer
+                        - generic [ref=e587]: FetchJobs.co
+                        - generic [ref=e589]: United States (Remote)
+                        - generic [ref=e591]: Medical benefit
+                      - list [ref=e593]:
+                        - listitem [ref=e594]:
+                          - time [ref=e595]: 1 hour ago
+              - listitem [ref=e596]:
+                - link [ref=e598] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4423521718&referenceJobId=4424431779&originToLandingJobPostings=4423521718&trackingId=bIs6RSU5FU%2Fo22ZA0UCtZw%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=CwEAAAGek9842jfTzUWQDW3B0IxzG3bA7naqYF0U1T8GIc3IDacfYOOofyTghGrpLWMnw2o67RPfW5VLhfKH7mmEwTo5qh8dfJ3pMEbIdyJPrNmqg4e0GtQQSabFZ6FZCY5nUPE39_bfpyJwCuB-T88w7yNr0HP3cuc3dXS5E8_pxUlAT0wgsrfGxEap6f_IVJC4pl6vhitdFLLSyKL0t4pyHHG_rfUCufLJ8mkUhp8hByMz9Euma5eu0Hg-COyoIktq9nMNuzFyCjiWUFTInJFBgdd3f9BT0yCXcnAsaHLTzJ7IarKtr8L2rMRm6CAah2FVTKuTYUoYwXRy0vjOBGQrgoWRd82mQNWo1iIyV41bCW3wYK_PhJptG9D9btFme6JPmt4V07vGs-RDKle16yT3QfWhuF41S7Oc-W-69d84sYn8Q0wGRpPn1VCRQ2vhjiJgootAO_p9bYnTvFavuW00NtA5T6XdvO0DJMKsttak-Na2
+                  - generic [ref=e600]:
+                    - img [ref=e605]
+                    - generic [ref=e606]:
+                      - generic [ref=e607]:
+                        - strong [ref=e610]: Blockchain Distributed System Engineer
+                        - generic [ref=e612]: Birdai Labs, Inc
+                        - generic [ref=e614]: United States (Remote)
+                      - list [ref=e616]:
+                        - listitem [ref=e617]:
+                          - time [ref=e618]: 54 minutes ago
+                        - listitem [ref=e619]:
+                          - img [ref=e620]:
+                            - img [ref=e621]
+                          - generic [ref=e623]: Easy Apply
+              - listitem [ref=e624]:
+                - link [ref=e626] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4423501943&referenceJobId=4424431779&originToLandingJobPostings=4423501943&trackingId=c3vPUWTr2tSa%2FetoISAAQg%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e628]:
+                    - img [ref=e633]
+                    - generic [ref=e634]:
+                      - generic [ref=e635]:
+                        - strong [ref=e638]: Junior Software Engineer (Remote)
+                        - generic [ref=e640]: HireMe
+                        - generic [ref=e642]: United States (Remote)
+                      - list [ref=e644]:
+                        - listitem [ref=e645]:
+                          - time [ref=e646]: 2 hours ago
+              - listitem [ref=e647]:
+                - link [ref=e649] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4424343907&referenceJobId=4424431779&originToLandingJobPostings=4424343907&trackingId=nZA0Locs6kD8BPabaa%2Bwig%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e651]:
+                    - img [ref=e656]
+                    - generic [ref=e657]:
+                      - generic [ref=e658]:
+                        - strong [ref=e661]: Software Engineer — Atlas
+                        - generic [ref=e663]: Atlas
+                        - generic [ref=e665]: United States (Remote)
+                      - list [ref=e667]:
+                        - listitem [ref=e668]:
+                          - time [ref=e669]: 11 hours ago
+                        - listitem [ref=e670]:
+                          - img [ref=e671]:
+                            - img [ref=e672]
+                          - generic [ref=e674]: Easy Apply
+              - listitem [ref=e675]:
+                - link [ref=e677] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4424428228&referenceJobId=4424431779&originToLandingJobPostings=4424428228&trackingId=SgaYAAw73gO2YvTfVGKvmQ%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e679]:
+                    - img [ref=e684]
+                    - generic [ref=e685]:
+                      - generic [ref=e686]:
+                        - strong [ref=e689]: Middle Level Software Engineer
+                        - generic [ref=e691]: Xpert Development
+                        - generic [ref=e693]: United States (Remote)
+                      - list [ref=e695]:
+                        - listitem [ref=e696]:
+                          - time [ref=e697]: 3 hours ago
+              - listitem [ref=e698]:
+                - link [ref=e700] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4420722011&referenceJobId=4424431779&originToLandingJobPostings=4420722011&trackingId=qMy2djo7DDF4UhkDvOm92g%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e702]:
+                    - img [ref=e707]
+                    - generic [ref=e708]:
+                      - generic [ref=e709]:
+                        - strong [ref=e712]: Junior Software Engineer
+                        - generic [ref=e714]: Siyata.AI
+                        - generic [ref=e716]: Texas, United States (Remote)
+                      - list [ref=e718]:
+                        - listitem [ref=e719]:
+                          - time [ref=e720]: 6 hours ago
+                        - listitem [ref=e721]:
+                          - img [ref=e722]:
+                            - img [ref=e723]
+                          - generic [ref=e725]: Easy Apply
+              - listitem [ref=e726]:
+                - link [ref=e728] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4414283684&referenceJobId=4424431779&originToLandingJobPostings=4414283684&trackingId=RMtse0o4tmWC9eqlTiYswg%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e730]:
+                    - img [ref=e735]
+                    - generic [ref=e736]:
+                      - generic [ref=e737]:
+                        - strong [ref=e740]: Junior Software Engineer
+                        - generic [ref=e742]: Visory Health
+                        - generic [ref=e744]: United States (Remote)
+                        - list [ref=e746]:
+                          - listitem [ref=e747]:
+                            - img [ref=e750]
+                            - generic [ref=e752]: Actively reviewing applicants
+                      - list [ref=e754]:
+                        - listitem [ref=e755]:
+                          - time [ref=e756]: 3 weeks ago
+                        - listitem [ref=e757]:
+                          - img [ref=e758]:
+                            - img [ref=e759]
+                          - generic [ref=e761]: Easy Apply
+              - listitem [ref=e762]:
+                - link [ref=e764] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4424201321&referenceJobId=4424431779&originToLandingJobPostings=4424201321&trackingId=%2BDlzNg71PY2UYHr9NcPF%2FA%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e766]:
+                    - img [ref=e771]
+                    - generic [ref=e772]:
+                      - generic [ref=e773]:
+                        - generic [ref=e775]:
+                          - strong [ref=e776]: Frontend Developer
+                          - img [ref=e778]
+                        - generic [ref=e781]: Nourmand & Associates
+                        - generic [ref=e783]: United States (Remote)
+                      - list [ref=e785]:
+                        - listitem [ref=e786]:
+                          - time [ref=e787]: 1 day ago
+                        - listitem [ref=e788]:
+                          - img [ref=e789]:
+                            - img [ref=e790]
+                          - generic [ref=e792]: Easy Apply
+              - listitem [ref=e793]:
+                - link [ref=e795] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4423014610&referenceJobId=4424431779&originToLandingJobPostings=4423014610&trackingId=Dpzg13ID54bSfJFnDPaT7w%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=BUDGET_EXHAUSTED_JOB
+                  - generic [ref=e797]:
+                    - img [ref=e802]
+                    - generic [ref=e803]:
+                      - generic [ref=e804]:
+                        - strong [ref=e807]: Software Engineer
+                        - generic [ref=e809]: Dalton Mills
+                        - generic [ref=e811]: United States (Remote)
+                        - generic [ref=e813]: 4 benefits
+                      - list [ref=e815]:
+                        - listitem [ref=e816]:
+                          - time [ref=e817]: 22 hours ago
+                        - listitem [ref=e818]:
+                          - img [ref=e819]:
+                            - img [ref=e820]
+                          - generic [ref=e822]: Easy Apply
+              - listitem [ref=e823]:
+                - link [ref=e825] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4423550084&referenceJobId=4424431779&originToLandingJobPostings=4423550084&trackingId=8bIHptqsvX96Jk%2Fdy4U6gg%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=CwEAAAGek9842mB1hOue46817a5GraaptlmJOMXUr4f-uu9n_9env1thegQLLk0k70e0ru13SOgWtkKTnTEsHUqfwS6pAI-3nKnopPHAl7L5lSO8L0FN2C2aMZO530AO69lduFVypGUgFUG9DwJJSrNjVNAWs2MVoXBHYp7Lc1I3_X64spGvQ75UzD7KnZz_58Dqrh2CUIj6jITKkDc9XGPymxrrD_MdPsA62wIfh73tuchQ6IQvm8H2McIwRux-agq8XiREd57iGYu8LeyOd76vxLSwt6GsI--oJLeNndRQpZusTAnSlxONU7ScsrjDWKmFNZOqJruW3TDLOffP-Zt5qDqRl0e4oQrWp0z2VfM3GlmtDwnmg4rYZcAkxleCfZCDzU3-yno_Xu87viC-2LALAgegDtOi5UXdsXDGFyIamoZaa-ALEO7IjGnrpKo5VMoBxsgIJdKI-0d45nnNXVxwKRY13_EUygoPC6ED8fGaqCKS
+                  - generic [ref=e827]:
+                    - img [ref=e832]
+                    - generic [ref=e833]:
+                      - generic [ref=e834]:
+                        - strong [ref=e837]: Software Development Engineer
+                        - generic [ref=e839]: TalentAlly
+                        - generic [ref=e841]: United States (Remote)
+                        - generic [ref=e843]: 401(k) benefit
+                      - list [ref=e845]:
+                        - listitem [ref=e846]:
+                          - time [ref=e847]: 8 minutes ago
+              - listitem [ref=e848]:
+                - link [ref=e850] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4420609942&referenceJobId=4424431779&originToLandingJobPostings=4420609942&trackingId=xhQrXTt0s3rltvSCUS6vvw%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=CwEAAAGek9842jRTJ_WXwcvapYtVmxSx6VtCYRx32PiSkUbcmWq9Buu3jEWvKXGKdgdYvAXJ74hs6nSKffd7T_kNgRg3BuHCnfPmYMWSj6EIhXgfxyKoFaOB1OAjIODjRfsV8eObe1SLrL8tqh1i7ASVK19iPAM19JFbm46AfIF57YQXW7JQl_0C41E1_37bX4My_rIOMUHrwuKxxr7-11xfdBWpPX8AU1D-7-svK1UgWDWagtgb_4iblkdpk1YUjselJjHYhvnBkgOunE-v_i5e410T_4h0lGT9z7cIlauEisVeDA71sch87xecZPoF21tJpA8xSnfP3nNPlE9BX8_xlBg2DIYQaZ5FxLYSmpoYn_FGj9MKe4MPoy3I46v5QcAAnZmTCiyUnZVimJJ-nQVBsJl8IaBEBU1QFPCg1w8uw-8D4SG-G-6uwbQj3H2v_NyqRiPvuOWK-DRDGHs6tyjFPz4DfLH6umN19PC8QntBGVcIk2zKHL_u
+                  - generic [ref=e852]:
+                    - img [ref=e857]
+                    - generic [ref=e858]:
+                      - generic [ref=e859]:
+                        - generic [ref=e861]:
+                          - strong [ref=e862]: Software Engineer - Full Stack
+                          - img [ref=e864]
+                        - generic [ref=e867]: Premier Inc.
+                        - generic [ref=e869]: United States (Remote)
+                        - generic [ref=e871]: 401(k), +1 benefit
+                      - list [ref=e873]:
+                        - listitem [ref=e874]:
+                          - time [ref=e875]: 6 days ago
+              - listitem [ref=e876]:
+                - link [ref=e878] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/jobs/collections/similar-jobs?currentJobId=4423551092&referenceJobId=4424431779&originToLandingJobPostings=4423551092&trackingId=Naj7cE5f13bIZmPLVms%2F5w%3D%3D&refId=BYyhpr%2BbD8mgQyUuJ4EZgw%3D%3D&eBP=CwEAAAGek9842mfX9Mw_3YhtQWNlwyEIXWftYwxUOCmYoHluJ5aAdtNxGLb5a7lQeCl7NSFSaJUkU7aD0QC15aggrKZ3lYgy8LHvaaBoZRZh2hvKqGCCIkxLqRhBA2K2QjOVixVAtCQnNaYDGjvU96V6y5WZIXqJ0ANRq_B002ZDaNOtFldNDGcBgCGEQnu5X596QsxkFK5so4by1302pZ7gsd8Al7fSHTXsiohkWBQHdDxCamTC8J1AwCsElSAVj3jM6ko2ntP8ZPQGmUpHrGBbiebm1C4hZQ5_lIA9upijifjvDke4ge4rdrTgOgQ16Uel18gbbxG3gzNL1Z_gi9olltX-7B5NyrZKWo7yWUa2IES8M9PekOXTuaURO967A4F99-3bnA_9Ps5eL11ezJ4xd1jDSbWs76YZHmQgeWtmho0Ed-LQE4XNZKGbwix_sd1nHVMT1VHKFOz6B9MvFVrE2f3wjj8YqBMwyYWnu4Y8YI4Hrn6JNg
+                  - generic [ref=e880]:
+                    - img [ref=e885]
+                    - generic [ref=e886]:
+                      - generic [ref=e887]:
+                        - strong [ref=e890]: Software Development Engineer
+                        - generic [ref=e892]: TalentAlly
+                        - generic [ref=e894]: Tewksbury, MA (Remote)
+                        - generic [ref=e896]: 401(k) benefit
+                      - list [ref=e898]:
+                        - listitem [ref=e899]:
+                          - time [ref=e900]: 7 minutes ago
+            - link [ref=e902] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/collections/similar-jobs?referenceJobId=4424431779
+              - text: See more jobs like this
+        - complementary [ref=e324]:
+          - generic [ref=e326]:
+            - paragraph [ref=e327]: Looking for talent?
+            - link [ref=e483] [cursor=pointer]:
+              - /url: https://www.linkedin.com/talent/job-posting-redirect?trk=flagship3_job_detail
+              - text: Post a job
+      - contentinfo [ref=e330]
+    - generic [ref=e333]:
+      - generic [ref=e335] [cursor=pointer]:
+        - generic [ref=e336]:
+          - img [ref=e484]
+          - generic [ref=e904]: Status is online
+        - button [ref=e485]:
+          - generic [ref=e339]:
+            - generic [ref=e340]: Messaging
+            - generic [ref=e341]: You are on the messaging overlay. Press enter to open the list of conversations.
+      - generic [ref=e342]:
+        - button [ref=e486] [cursor=pointer]:
+          - img [ref=e487]
+        - button [ref=e488] [cursor=pointer]:
+          - img [ref=e349]
+          - generic [ref=e351]: Compose message
+        - button [ref=e489] [cursor=pointer]:
+          - img [ref=e353]
+          - generic [ref=e355]: You are on the messaging overlay. Press enter to open the list of conversations.

@@ -1,0 +1,57 @@
+company: "Pacific Northwest National Laboratory"
+title: "Software Engineer Intern"
+type: "internship"
+location: "Bellevue, WA"
+start_date: "Jun 2025"
+end_date: "May 2026"
+company_description: "Pacific Northwest National Laboratory (PNNL) is a US Department of Energy national lab specializing in scientific research across energy, environment, and national security."
+
+bullets:
+  - "Contributed to a distributed agent-based system for managing real-world energy and building infrastructure"
+  - "Developed BACnet device discovery and scanning system to improve visibility of networked building devices"
+  - "Implemented networked services enabling communication across distributed system components"
+  - "Built event-driven backend features focused on reliability, scalability, and fault tolerance"
+  - "Debugged and resolved system-level issues across services, improving runtime stability and performance"
+  - "Worked in Linux environments for deployment, testing, and system diagnostics"
+
+tech_used:
+  - "Python"
+  - "BACnet"
+  - "Distributed Systems"
+  - "Event-Driven Architecture"
+  - "Linux"
+  - "Networked Services"
+  - "Pydantic AI"
+  - "LLMs"
+
+projects:
+  - name: "VOLTTRON AI: Conversational Smart-Grid Control Interface"
+    file: "knowledge/projects/volttron-ai.yaml"
+    summary: >-
+      Built a model-agnostic conversational interface for the VOLTTRON smart-grid platform
+      using Pydantic AI, enabling natural language control of energy systems via a structured
+      AI tool-calling layer. Developed during the PNNL internship as part of the broader
+      distributed energy infrastructure work.
+
+bullet_variants:
+  technical:
+    - "Developed BACnet device discovery and scanning system in Python, implementing protocol-level communication to enumerate and track networked building devices across distributed infrastructure"
+    - "Implemented networked services using event-driven patterns to enable asynchronous communication between distributed agent-based system components"
+    - "Built fault-tolerant backend features within a multi-agent architecture managing real-world energy and building systems, emphasizing reliability and graceful error recovery"
+    - "Debugged system-level issues across distributed services in Linux using log analysis and runtime diagnostics, improving process stability and reducing failure rates"
+    - "Contributed to distributed agent-based control system architecture designed for managing large-scale energy and building infrastructure"
+    - "Operated in Linux environments for service deployment, integration testing, and system-level diagnostics"
+  impact:
+    - "Improved visibility of networked building devices by delivering a BACnet discovery and scanning system that automated device enumeration across distributed infrastructure"
+    - "Increased cross-service communication reliability by implementing networked service layers enabling coordination across distributed system components"
+    - "Strengthened system fault tolerance by building event-driven backend features focused on reliability and graceful degradation under failure conditions"
+    - "Improved runtime stability and performance by identifying and resolving system-level bugs across distributed services"
+    - "Contributed to mission-critical energy infrastructure management by developing features within a distributed agent-based control system"
+    - "Accelerated development and testing cycles by leveraging Linux tooling for deployment automation and system diagnostics"
+  leadership:
+    - "Owned end-to-end development of BACnet device discovery and scanning system, from protocol research through implementation and integration testing"
+    - "Designed and implemented networked service interfaces enabling reliable communication across distributed system components with no prior specification"
+    - "Took initiative to debug and resolve system-level issues across multiple services, improving overall platform stability without being directly assigned the problems"
+    - "Contributed independently to a production-grade distributed agent system managing real-world energy and building infrastructure"
+    - "Built event-driven backend features from scratch, making architecture decisions around reliability, scalability, and fault tolerance"
+    - "Self-directed work across Linux deployment, testing, and diagnostics environments with minimal supervision"

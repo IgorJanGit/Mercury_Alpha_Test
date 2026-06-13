@@ -1,0 +1,30 @@
+- generic [ref=e60]:
+  - generic [ref=e61]:
+    - img [ref=e62]
+    - generic [ref=e76]:
+      - paragraph [ref=e77]: “I get to apply my expertise to problems that actually matter- on my own schedule, without anyone slowing me down.”
+      - generic [ref=e78]:
+        - paragraph [ref=e79]: Silvia
+        - paragraph [ref=e80]: Research Scientist
+  - generic [ref=e81]:
+    - generic [ref=e84]:
+      - img "DataAnnotation" [ref=e85]
+      - heading "Finish setting up your account" [level=1] [ref=e87]
+      - generic [ref=e89]:
+        - textbox "Create a secure password" [ref=e91]: SecurePass123!@#
+        - textbox "Confirm password" [ref=e93]: SecurePass123!@#
+        - iframe [active] [ref=e98]:
+          - generic [ref=f16e2]:
+            - generic [ref=f16e3]:
+              - checkbox "I'm not a robot" [checked] [active] [ref=f16e7]
+              - generic [ref=f16e11]: I'm not a robot
+            - generic [ref=f16e15]: reCAPTCHA
+        - button "Create an account" [ref=e99] [cursor=pointer]
+      - paragraph [ref=e101]: This is an independent contractor position
+    - generic [ref=e103]:
+      - link "Terms of Use" [ref=e104] [cursor=pointer]:
+        - /url: https://app.dataannotation.tech/contract/43
+      - link "Privacy Policy" [ref=e106] [cursor=pointer]:
+        - /url: https://app.dataannotation.tech/contract/45
+      - link "Cookie Policy" [ref=e108] [cursor=pointer]:
+        - /url: https://app.dataannotation.tech/contract/47

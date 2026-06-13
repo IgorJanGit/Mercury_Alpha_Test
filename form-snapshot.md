@@ -1,0 +1,457 @@
+- generic [active] [ref=e615]:
+  - main [ref=e616]:
+    - generic [ref=e617]:
+      - link "SpaceX Logo" [ref=e619] [cursor=pointer]:
+        - /url: http://www.spacex.com
+        - img "SpaceX Logo" [ref=e620]
+      - generic [ref=e621]:
+        - generic [ref=e623]:
+          - generic [ref=e624]:
+            - heading "Application Software Engineer" [level=1] [ref=e625]
+            - generic [ref=e626]:
+              - img [ref=e627]
+              - generic [ref=e629]: Redmond, WA
+          - button "Apply" [ref=e630] [cursor=pointer]
+        - generic [ref=e631]:
+          - paragraph [ref=e633]: SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+          - generic [ref=e634]:
+            - paragraph [ref=e635]:
+              - strong [ref=e636]: APPLICATION SOFTWARE ENGINEER
+            - paragraph [ref=e637]: The application software team is the central nervous system of SpaceX – we create mission critical applications that are used throughout SpaceX to accelerate launch vehicle production and flight as well as systems that allow Starlink to grow into a worldwide fast, reliable Internet service. We are looking for engineers who treat fellow teammates with fairness, respect, and support.
+            - paragraph [ref=e638]: Our team is currently creating and evolving systems to enable rapid build and reuse of Starship as well as designing the next generation manufacturing software that will be used in high throughput factories for Starlink. Other applications range from platforms that support concurrent streams of data from many always-on assets to manage the world’s largest satellite constellation to public facing systems where customers can join our Starlink network globally. We work closely with engineers throughout the company to create and update our systems with respect to crewed launches, Starship flights, changes to the Starlink network and much more.
+            - paragraph [ref=e639]: Aerospace experience is not required to be successful here - rather we look for smart, motivated, respectful, collaborative engineers who love solving problems and want to make an impact on a super inspiring mission. You will have full ownership of challenging problems, working with a team of enthusiastic engineers with diverse perspectives to design and produce solutions that enable SpaceX to move towards our goals at a rapid pace. The success of the missions at SpaceX depends on the software that you and your team produce.
+            - paragraph [ref=e640]:
+              - strong [ref=e641]: "RESPONSIBILITIES:"
+            - list [ref=e642]:
+              - listitem [ref=e643]: Develop highly reliable software solutions that are used across SpaceX
+              - listitem [ref=e644]: Create new applications that improve how SpaceX operates
+              - listitem [ref=e645]: Build prototypes to prove out key design concepts and quantify technical constraints
+              - listitem [ref=e646]: Own all aspects of software engineering and product development
+              - listitem [ref=e647]: Deep dive into your users’ problems to find and create efficient solutions
+              - listitem [ref=e648]: Bring your voice to the table in team collaborations on architecture, design, and code reviews
+            - paragraph [ref=e649]:
+              - strong [ref=e650]: "BASIC QUALIFICATIONS:"
+            - list [ref=e651]:
+              - listitem [ref=e652]: Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree
+              - listitem [ref=e653]: 1+ years of experience in full stack development
+            - paragraph [ref=e654]:
+              - strong [ref=e655]: "PREFERRED SKILLS AND EXPERIENCE:"
+            - list [ref=e656]:
+              - listitem [ref=e657]: Programming experience in Python, C#.NET, Go, Scala, Java, or similar object-oriented language
+              - listitem [ref=e658]: 1+ years of rigorous experience building single page web applications
+              - listitem [ref=e659]: Experience with version control, continuous integration, and continuous delivery concepts
+              - listitem [ref=e660]: Expertise in designing software systems
+              - listitem [ref=e661]: Deep understanding of testing, continuous integration, build, deployment & monitoring
+              - listitem [ref=e662]: Expertise in profiling and improving application performance
+              - listitem [ref=e663]: Experience with build systems (Make, Bazel/Pants/Buck, Gradle) and package management tools (pip, npm)
+              - listitem [ref=e664]: Experience with UNIX-like operating systems and tools like Terraform, Ansible, Puppet for managing them
+              - listitem [ref=e665]: Experience working with in-stream data processing using Apache Kafka, RabbitMQ, ActiveMQ, or similar technologies
+              - listitem [ref=e666]: Production experience with Docker and Kubernetes
+              - listitem [ref=e667]: Front-end experience in Angular, React, or similar JavaScript framework
+              - listitem [ref=e668]: Database experience with PostgreSQL, SQL Server, or similar database technologies
+            - paragraph [ref=e669]:
+              - strong [ref=e670]: "ADDITIONAL REQUIREMENTS:"
+            - list [ref=e671]:
+              - listitem [ref=e672]: You may be asked to work extended hours/weekends dependent on launch cadence
+              - listitem [ref=e673]: This role requires you to be onsite. Remote and/or hybrid work will not be considered
+            - generic [ref=e674]:
+              - strong [ref=e675]: "COMPENSATION AND BENEFITS:"
+              - text: "Pay Range:"
+              - text: "Software Engineer/Level I: $125,000.00 - $145,000.00/per year"
+              - text: "Software Engineer/Level II: $145,000.00 - $175,000.00/per year"
+            - generic [ref=e676]:
+              - paragraph [ref=e677]: "Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience."
+              - paragraph [ref=e678]: Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock, stock options, or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.
+            - paragraph [ref=e679]
+            - paragraph [ref=e680]
+          - generic [ref=e681]:
+            - paragraph [ref=e682]:
+              - strong [ref=e683]: "ITAR REQUIREMENTS:"
+            - list [ref=e684]:
+              - listitem [ref=e685]:
+                - text: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR
+                - link "here" [ref=e686] [cursor=pointer]:
+                  - /url: https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&sys_id=24d528fddbfc930044f9ff621f961987
+                - text: .
+            - paragraph [ref=e687]: SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+            - paragraph [ref=e688]:
+              - text: Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to
+              - link "EEOCompliance@spacex.com" [ref=e689] [cursor=pointer]:
+                - /url: mailto:EEOCompliance@spacex.com
+              - emphasis [ref=e690]: .
+        - generic [ref=e691]:
+          - img [ref=e692]
+          - generic [ref=e694]:
+            - paragraph [ref=e695]: Create a Job Alert
+            - paragraph [ref=e696]: Interested in building your career at SpaceX? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e697] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=spacex&source=job_alert_post
+      - separator [ref=e698]
+      - generic [ref=e699]:
+        - generic [ref=e700]:
+          - generic [ref=e701]:
+            - heading "Apply for this job" [level=2] [ref=e703]
+            - generic [ref=e704]:
+              - paragraph [ref=e706]: "*"
+              - paragraph [ref=e707]: indicates a required field
+          - button "Autofill with MyGreenhouse" [ref=e710] [cursor=pointer]
+        - generic [ref=e711]:
+          - generic [ref=e712]:
+            - generic [ref=e715]:
+              - generic [ref=e716]: First Name*
+              - textbox "First Name" [ref=e717]
+            - generic [ref=e720]:
+              - generic [ref=e721]: Last Name*
+              - textbox "Last Name" [ref=e722]
+            - generic [ref=e725]:
+              - generic [ref=e726]: Preferred First Name
+              - textbox "Preferred First Name" [ref=e727]
+            - generic [ref=e730]:
+              - generic [ref=e731]: Email*
+              - textbox "Email" [ref=e732]
+            - group "Phone" [ref=e734]:
+              - generic [ref=e735]: Phone
+              - generic [ref=e738]:
+                - generic [ref=e739]: Country*
+                - generic [ref=e740]:
+                  - log [ref=e742]
+                  - generic [ref=e744]:
+                    - combobox "Country" [ref=e747]
+                    - button "Toggle flyout" [ref=e749] [cursor=pointer]:
+                      - img [ref=e750]
+                  - textbox
+              - generic [ref=e754]:
+                - generic [ref=e755]: Phone*
+                - textbox "Phone" [ref=e757]
+            - generic [ref=e758]:
+              - generic [ref=e760]:
+                - generic [ref=e761]: Location (City)*
+                - generic [ref=e762]:
+                  - log [ref=e764]
+                  - combobox "Location (City)" [ref=e769]
+                  - textbox
+              - button "Locate me" [ref=e770] [cursor=pointer]
+            - group "Resume/CV*" [ref=e772]:
+              - generic [ref=e773]: Resume/CV*
+              - generic [ref=e775]:
+                - generic [ref=e777]:
+                  - button "Attach" [ref=e778] [cursor=pointer]
+                  - generic [ref=e779]: Attach
+                  - button "Attach" [ref=e780]
+                - generic [ref=e782]:
+                  - button "Enter manually" [ref=e783] [cursor=pointer]
+                  - generic [ref=e784]: Enter manually
+                - paragraph [ref=e785]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e786]:
+            - generic [ref=e787]:
+              - separator [ref=e788]
+              - paragraph [ref=e790]: Education
+              - generic [ref=e792]:
+                - generic [ref=e793]: School*
+                - generic [ref=e794]:
+                  - log [ref=e796]
+                  - generic [ref=e798]:
+                    - generic [ref=e799]:
+                      - generic [ref=e800]: Select...
+                      - combobox "School" [ref=e802]
+                    - button "Toggle flyout" [ref=e804] [cursor=pointer]:
+                      - img [ref=e805]
+                  - textbox
+              - generic [ref=e808]:
+                - generic [ref=e809]: Degree*
+                - generic [ref=e810]:
+                  - log [ref=e812]
+                  - generic [ref=e814]:
+                    - generic [ref=e815]:
+                      - generic [ref=e816]: Select...
+                      - combobox "Degree" [ref=e818]
+                    - button "Toggle flyout" [ref=e820] [cursor=pointer]:
+                      - img [ref=e821]
+                  - textbox
+              - generic [ref=e824]:
+                - generic [ref=e825]: Discipline
+                - generic [ref=e826]:
+                  - log [ref=e828]
+                  - generic [ref=e830]:
+                    - generic [ref=e831]:
+                      - generic [ref=e832]: Select...
+                      - combobox "Discipline" [ref=e834]
+                    - button "Toggle flyout" [ref=e836] [cursor=pointer]:
+                      - img [ref=e837]
+            - button "Add another" [ref=e839] [cursor=pointer]
+          - generic [ref=e840]:
+            - separator [ref=e841]
+            - generic [ref=e844]:
+              - generic [ref=e845]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e846]
+            - group "Portfolio or Cover Letter" [ref=e848]:
+              - generic [ref=e849]: Portfolio or Cover Letter
+              - generic [ref=e851]:
+                - generic [ref=e853]:
+                  - button "Attach" [ref=e854] [cursor=pointer]
+                  - generic [ref=e855]: Attach
+                  - button "Attach" [ref=e856]
+                - paragraph [ref=e857]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - generic [ref=e858]:
+              - generic [ref=e860]:
+                - generic [ref=e861]: How did you hear about this job?*
+                - generic [ref=e862]:
+                  - log [ref=e864]
+                  - generic [ref=e866]:
+                    - generic [ref=e867]:
+                      - generic [ref=e868]: Select...
+                      - combobox "How did you hear about this job?" [ref=e870]
+                    - button "Toggle flyout" [ref=e872] [cursor=pointer]:
+                      - img [ref=e873]
+                  - textbox
+              - paragraph [ref=e877]: If event or other, please specify below.
+            - generic [ref=e880]:
+              - generic [ref=e881]: Please specify
+              - textbox "Please specify" [ref=e882]
+            - generic [ref=e883]:
+              - generic [ref=e885]:
+                - generic [ref=e886]: GPA (Undergraduate)*
+                - generic [ref=e887]:
+                  - log [ref=e889]
+                  - generic [ref=e891]:
+                    - generic [ref=e892]:
+                      - generic [ref=e893]: Select...
+                      - combobox "GPA (Undergraduate)" [ref=e895]
+                    - button "Toggle flyout" [ref=e897] [cursor=pointer]:
+                      - img [ref=e898]
+                  - textbox
+              - paragraph [ref=e902]: Please convert your GPA to a 4.0 scale. Select "Not applicable/Do not recall" if you do not have or do not remember your undergraduate GPA.
+            - generic [ref=e903]:
+              - generic [ref=e905]:
+                - generic [ref=e906]: GPA (Graduate)*
+                - generic [ref=e907]:
+                  - log [ref=e909]
+                  - generic [ref=e911]:
+                    - generic [ref=e912]:
+                      - generic [ref=e913]: Select...
+                      - combobox "GPA (Graduate)" [ref=e915]
+                    - button "Toggle flyout" [ref=e917] [cursor=pointer]:
+                      - img [ref=e918]
+                  - textbox
+              - paragraph [ref=e922]: Please convert your GPA to a 4.0 scale. Select "Not applicable/Do not recall" if you do not have or do not remember your graduate GPA.
+            - generic [ref=e923]:
+              - generic [ref=e925]:
+                - generic [ref=e926]: GPA (Doctorate)*
+                - generic [ref=e927]:
+                  - log [ref=e929]
+                  - generic [ref=e931]:
+                    - generic [ref=e932]:
+                      - generic [ref=e933]: Select...
+                      - combobox "GPA (Doctorate)" [ref=e935]
+                    - button "Toggle flyout" [ref=e937] [cursor=pointer]:
+                      - img [ref=e938]
+                  - textbox
+              - paragraph [ref=e942]: Please convert your GPA to a 4.0 scale. Select "Not applicable/Do not recall" if you do not have or do not remember your doctorate GPA.
+            - generic [ref=e945]:
+              - generic [ref=e946]: SAT Score*
+              - generic [ref=e947]:
+                - log [ref=e949]
+                - generic [ref=e951]:
+                  - generic [ref=e952]:
+                    - generic [ref=e953]: Select...
+                    - combobox "SAT Score" [ref=e955]
+                  - button "Toggle flyout" [ref=e957] [cursor=pointer]:
+                    - img [ref=e958]
+                - textbox
+            - generic [ref=e962]:
+              - generic [ref=e963]: ACT Score*
+              - generic [ref=e964]:
+                - log [ref=e966]
+                - generic [ref=e968]:
+                  - generic [ref=e969]:
+                    - generic [ref=e970]: Select...
+                    - combobox "ACT Score" [ref=e972]
+                  - button "Toggle flyout" [ref=e974] [cursor=pointer]:
+                    - img [ref=e975]
+                - textbox
+            - generic [ref=e979]:
+              - generic [ref=e980]: GRE Score*
+              - generic [ref=e981]:
+                - log [ref=e983]
+                - generic [ref=e985]:
+                  - generic [ref=e986]:
+                    - generic [ref=e987]: Select...
+                    - combobox "GRE Score" [ref=e989]
+                  - button "Toggle flyout" [ref=e991] [cursor=pointer]:
+                    - img [ref=e992]
+                - textbox
+            - generic [ref=e996]:
+              - generic [ref=e997]: Active Security Clearance(s)*
+              - generic [ref=e998]:
+                - log [ref=e1000]
+                - generic [ref=e1002]:
+                  - generic [ref=e1003]:
+                    - generic [ref=e1004]: Select...
+                    - combobox "Active Security Clearance(s)" [ref=e1006]
+                  - button "Toggle flyout" [ref=e1008] [cursor=pointer]:
+                    - img [ref=e1009]
+                - textbox
+            - generic [ref=e1013]:
+              - generic [ref=e1014]: SpaceX Employment History*
+              - generic [ref=e1015]:
+                - log [ref=e1017]
+                - generic [ref=e1019]:
+                  - generic [ref=e1020]:
+                    - generic [ref=e1021]: Select...
+                    - combobox "SpaceX Employment History" [ref=e1023]
+                  - button "Toggle flyout" [ref=e1025] [cursor=pointer]:
+                    - img [ref=e1026]
+                - textbox
+            - generic [ref=e1030]:
+              - generic [ref=e1031]: Can you perform all of the essential functions of this role with or without reasonable accommodations?*
+              - generic [ref=e1032]:
+                - log [ref=e1034]
+                - generic [ref=e1036]:
+                  - generic [ref=e1037]:
+                    - generic [ref=e1038]: Select...
+                    - combobox "Can you perform all of the essential functions of this role with or without reasonable accommodations?" [ref=e1040]
+                  - button "Toggle flyout" [ref=e1042] [cursor=pointer]:
+                    - img [ref=e1043]
+                - textbox
+            - generic [ref=e1047]:
+              - generic [ref=e1048]: Are you legally authorized to work in the United States?*
+              - generic [ref=e1049]:
+                - log [ref=e1051]
+                - generic [ref=e1053]:
+                  - generic [ref=e1054]:
+                    - generic [ref=e1055]: Select...
+                    - combobox "Are you legally authorized to work in the United States?" [ref=e1057]
+                  - button "Toggle flyout" [ref=e1059] [cursor=pointer]:
+                    - img [ref=e1060]
+                - textbox
+            - generic [ref=e1062]:
+              - generic [ref=e1064]:
+                - generic [ref=e1065]: Citizenship Status*
+                - generic [ref=e1066]:
+                  - log [ref=e1068]
+                  - generic [ref=e1070]:
+                    - generic [ref=e1071]:
+                      - generic [ref=e1072]: Select...
+                      - combobox "Citizenship Status" [ref=e1074]
+                    - button "Toggle flyout" [ref=e1076] [cursor=pointer]:
+                      - img [ref=e1077]
+                  - textbox
+              - paragraph [ref=e1081]:
+                - text: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR) you must be a U.S. citizen, lawful permanent resident of the U.S., protected individual as defined by 8 U.S.C. 1324b(a)(3), or eligible to obtain the required authorizations from the U.S. Department of State. Learn more about ITAR
+                - link "here" [ref=e1083] [cursor=pointer]:
+                  - /url: https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&sys_id=24d528fddbfc930044f9ff621f961987
+                - text: .
+            - generic [ref=e1086]:
+              - generic [ref=e1087]: "If (f) Other, please explain:"
+              - textbox "If (f) Other, please explain:" [ref=e1088]
+          - generic [ref=e1089]:
+            - separator [ref=e1090]
+            - generic [ref=e1091]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e1092]
+              - paragraph [ref=e1093]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e1094]: As set forth in SpaceX’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e1097]:
+              - generic [ref=e1098]: Gender
+              - generic [ref=e1099]:
+                - log [ref=e1101]
+                - generic [ref=e1103]:
+                  - generic [ref=e1104]:
+                    - generic [ref=e1105]: Select...
+                    - combobox "Gender" [ref=e1107]
+                  - button "Toggle flyout" [ref=e1109] [cursor=pointer]:
+                    - img [ref=e1110]
+            - generic [ref=e1112]:
+              - generic [ref=e1114]:
+                - generic [ref=e1115]: Are you Hispanic/Latino?
+                - generic [ref=e1116]:
+                  - log [ref=e1118]
+                  - generic [ref=e1120]:
+                    - generic [ref=e1121]:
+                      - generic [ref=e1122]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e1124]
+                    - button "Toggle flyout" [ref=e1126] [cursor=pointer]:
+                      - img [ref=e1127]
+              - link "Race & Ethnicity Definitions" [ref=e1129] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e1130]:
+              - paragraph [ref=e1131]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e1132]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e1133]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e1134]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e1135]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e1138]:
+              - generic [ref=e1139]: Veteran Status
+              - generic [ref=e1140]:
+                - log [ref=e1142]
+                - generic [ref=e1144]:
+                  - generic [ref=e1145]:
+                    - generic [ref=e1146]: Select...
+                    - combobox "Veteran Status" [ref=e1148]
+                  - button "Toggle flyout" [ref=e1150] [cursor=pointer]:
+                    - img [ref=e1151]
+            - separator [ref=e1153]
+            - generic [ref=e1154]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e1155]
+              - generic [ref=e1156]:
+                - generic [ref=e1157]:
+                  - generic [ref=e1158]: Form CC-305
+                  - generic [ref=e1159]: Page 1 of 1
+                - generic [ref=e1160]:
+                  - generic [ref=e1161]: OMB Control Number 1250-0005
+                  - generic [ref=e1162]: Expires 04/30/2026
+              - strong [ref=e1163]: Why are you being asked to complete this form?
+              - paragraph [ref=e1164]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e1165]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e1166] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e1167]: How do you know if you have a disability?
+              - paragraph [ref=e1168]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e1169]: "Disabilities include, but are not limited to:"
+              - list [ref=e1170]:
+                - listitem [ref=e1171]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e1172]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e1173]: Blind or low vision
+                - listitem [ref=e1174]: Cancer (past or present)
+                - listitem [ref=e1175]: Cardiovascular or heart disease
+                - listitem [ref=e1176]: Celiac disease
+                - listitem [ref=e1177]: Cerebral palsy
+                - listitem [ref=e1178]: Deaf or serious difficulty hearing
+                - listitem [ref=e1179]: Diabetes
+                - listitem [ref=e1180]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e1181]: Epilepsy or other seizure disorder
+                - listitem [ref=e1182]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e1183]: Intellectual or developmental disability
+                - listitem [ref=e1184]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e1185]: Missing limbs or partially missing limbs
+                - listitem [ref=e1186]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e1187]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e1188]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e1189]: Partial or complete paralysis (any cause)
+                - listitem [ref=e1190]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e1191]: Short stature (dwarfism)
+                - listitem [ref=e1192]: Traumatic brain injury
+            - generic [ref=e1195]:
+              - generic [ref=e1196]: Disability Status
+              - generic [ref=e1197]:
+                - log [ref=e1199]
+                - generic [ref=e1201]:
+                  - generic [ref=e1202]:
+                    - generic [ref=e1203]: Select...
+                    - combobox "Disability Status" [ref=e1205]
+                  - button "Toggle flyout" [ref=e1207] [cursor=pointer]:
+                    - img [ref=e1208]
+            - paragraph [ref=e1211]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - button "Submit application" [ref=e1213] [cursor=pointer]
+  - contentinfo [ref=e1214]:
+    - generic [ref=e1215]:
+      - paragraph [ref=e1216]: Powered by
+      - link "Greenhouse logo" [ref=e1217] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e1218]
+  - iframe [ref=e1232]:
+    - generic [ref=f5e6]:
+      - text: protected by
+      - strong [ref=f5e7]: reCAPTCHA

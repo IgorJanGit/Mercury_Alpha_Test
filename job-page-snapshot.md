@@ -1,0 +1,813 @@
+- generic [ref=e2]:
+  - heading "0 notifications" [level=2] [ref=e3]
+  - generic [ref=e4]:
+    - generic:
+      - button [ref=e5] [cursor=pointer]:
+        - generic [ref=e7]: Skip to main content
+      - button [ref=e8] [cursor=pointer]:
+        - img [ref=e10]
+    - generic [ref=e12]:
+      - banner [ref=e14]:
+        - generic [ref=e17]:
+          - button "LinkedIn" [ref=e18] [cursor=pointer]:
+            - img "LinkedIn" [ref=e19]
+          - generic [ref=e21]:
+            - status [ref=e22]
+            - search [ref=e23]:
+              - generic [ref=e24]:
+                - img [ref=e26]
+                - textbox "Search" [ref=e28]
+          - generic [ref=e30]:
+            - figure [ref=e35]
+            - navigation [ref=e39]:
+              - list [ref=e40]:
+                - listitem [ref=e41]:
+                  - button "Home, 1 new notification" [ref=e42] [cursor=pointer]:
+                    - img [ref=e44]
+                    - generic [ref=e48]: Home
+                - listitem [ref=e49]:
+                  - link "My Network, 0 new notifications" [ref=e50] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork
+                    - img [ref=e52]
+                    - generic [ref=e55]: My Network
+                - listitem [ref=e56]:
+                  - link "Jobs, 0 new notifications" [ref=e57] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/
+                    - img [ref=e59]
+                    - generic [ref=e62]: Jobs
+                - listitem [ref=e63]:
+                  - link "Messaging, 0 new notifications" [ref=e64] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/
+                    - img [ref=e66]
+                    - generic [ref=e69]: Messaging
+                - listitem [ref=e70]:
+                  - link "Notifications, 2 new notifications" [ref=e71] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/
+                    - generic [ref=e72]:
+                      - img [ref=e73]
+                      - generic [ref=e75]: "2"
+                    - generic [ref=e77]: Notifications
+                - listitem [ref=e78]:
+                  - button "Me" [ref=e79] [cursor=pointer]:
+                    - figure [ref=e81]
+                    - generic [ref=e83]:
+                      - text: Me
+                      - img [ref=e84]
+            - generic [ref=e87]:
+              - navigation [ref=e88]:
+                - list [ref=e89]:
+                  - listitem [ref=e90]:
+                    - button "For Business" [ref=e91] [cursor=pointer]:
+                      - img [ref=e93]
+                      - generic [ref=e96]:
+                        - text: For Business
+                        - img [ref=e97]
+              - link "Try Premium for $0" [ref=e100] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+                - generic [ref=e101]:
+                  - img [ref=e102]
+                  - paragraph [ref=e108]: Try Premium for $0
+      - generic [ref=e110]:
+        - toolbar
+        - main [ref=e111]:
+          - generic [ref=e113]:
+            - region "Primary content" [ref=e114]:
+              - generic [ref=e117]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]:
+                    - generic [ref=e124]:
+                      - link "Company, Starbucks." [ref=e126] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/starbucks/life/
+                        - generic "Company, Starbucks." [ref=e127]:
+                          - figure [ref=e128]:
+                            - img "Company logo for, Starbucks." [ref=e129]
+                          - paragraph [ref=e130]:
+                            - link "Starbucks" [ref=e131]:
+                              - /url: https://www.linkedin.com/company/starbucks/life/
+                      - button "More options" [ref=e132] [cursor=pointer]:
+                        - img [ref=e134]
+                    - paragraph [ref=e138]:
+                      - text: application developer- ST; Nashville, TN
+                      - link "Verified job" [ref=e139] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Verified job" [ref=e140]:
+                          - img [ref=e141]
+                    - paragraph [ref=e143]: Seattle, WA · 2 weeks ago · Over 100 people clicked apply
+                    - paragraph [ref=e145]:
+                      - generic [ref=e146]: Promoted by hirer · Responses managed off LinkedIn
+                  - generic [ref=e147]:
+                    - link "$79.8K/yr - $154.1K/yr" [ref=e149] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4411470318/
+                      - generic [ref=e151]: $79.8K/yr - $154.1K/yr
+                    - link "On-site" [ref=e153] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4411470318/
+                      - generic [ref=e155]: On-site
+                    - link "Full-time" [ref=e157] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4411470318/
+                      - generic [ref=e159]: Full-time
+                  - generic [ref=e164]:
+                    - link "Apply on company website" [ref=e166] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fapply%2Estarbucks%2Ecom%2Fcareers%2Fjob%2F481078166376%3Fhl%3Den%26utm_source%3Dlinkedin_rtl_sup%26utm_campaign%3Dlinkedin_rtl_sup%26domain%3Dstarbucks%2Ecom%26src%3DJB-12147&urlhash=rvVj&mt=GbgMf0lwwSCu6i1TY0TzDS0cqlNuN4w47dIf-qv3F7uzI8_KPduFC2dBUkTA3bdEQg3Gy4txNBPVk7dRpQgQy0gPckZw&isSdui=true
+                      - generic [ref=e167]:
+                        - img [ref=e168]
+                        - generic [ref=e170]: Apply
+                    - button "Unsave the job" [ref=e172] [cursor=pointer]:
+                      - generic [ref=e174]: Saved
+                - generic [ref=e175]:
+                  - generic [ref=e180]:
+                    - heading "Use AI to assess how you fit" [level=2] [ref=e182]
+                    - paragraph [ref=e185]:
+                      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                      - link "Try Premium for $0" [ref=e186] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=KFBogZBSS1iI3IDLPs0Lsw%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                    - list [ref=e193]:
+                      - listitem [ref=e194]:
+                        - link "Show match details" [ref=e196] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A5b4ec0e611faed95f3f19238cbbbbe669cd994734eb9aad1008124b480c6f270%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A5b4ec0e611faed95f3f19238cbbbbe669cd994734eb9aad1008124b480c6f270&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=enm4pOZ8RZeq%2BOFD6yku2A%3D%3D&customContext=jobPostingId%7E%3A4411470318%2CsubIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4411470318
+                          - generic [ref=e197]:
+                            - img [ref=e198]
+                            - paragraph [ref=e200]: Show match details
+                      - listitem [ref=e201]:
+                        - link "Tailor my resume" [ref=e203] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A5b4ec0e611faed95f3f19238cbbbbe669cd994734eb9aad1008124b480c6f270%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A5b4ec0e611faed95f3f19238cbbbbe669cd994734eb9aad1008124b480c6f270&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=BAqVTf6VTOSksdhnVbSkeA%3D%3D&customContext=jobPostingId%7E%3A4411470318%2CsubIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4411470318
+                          - generic [ref=e204]:
+                            - img [ref=e205]
+                            - paragraph [ref=e207]: Tailor my resume
+                      - listitem [ref=e208]:
+                        - link "Help me stand out" [ref=e210] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A5b4ec0e611faed95f3f19238cbbbbe669cd994734eb9aad1008124b480c6f270%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A5b4ec0e611faed95f3f19238cbbbbe669cd994734eb9aad1008124b480c6f270&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=ZXVRhnlmQwuxJXVALop2JQ%3D%3D&customContext=jobPostingId%7E%3A4411470318%2CsubIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4411470318
+                          - generic [ref=e211]:
+                            - img [ref=e212]
+                            - paragraph [ref=e214]: Help me stand out
+                  - generic [ref=e218]:
+                    - heading "People you can reach out to" [level=2] [ref=e219]
+                    - generic [ref=e220]:
+                      - figure [ref=e221]
+                      - paragraph [ref=e223]: School alumni from Bellevue College
+                      - link "Show all" [ref=e225] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/view/4411470318/
+                        - generic [ref=e227]: Show all
+                  - generic [ref=e233]:
+                    - heading "About the job" [level=2] [ref=e235]
+                    - paragraph [ref=e236]:
+                      - generic [ref=e237]:
+                        - text: "Now Brewing – Application Developers! #tobeapartner"
+                        - text: From the beginning, Starbucks set out to be a different kind of company. One that not only celebrated coffee and the rich tradition, but that also brought a feeling of connection. We are known for developing extraordinary leaders who share this passion and are guided by their service to others.
+                        - text: As an Application Developer, you’ll deliver and support technology solutions that enable business capabilities—partnering across IT and the business to analyze requirements, design and build software, automate testing, and deploy reliable solutions that perform well in production.
+                        - emphasis [ref=e239]: As an Application Developer, you will…
+                        - list [ref=e240]:
+                          - listitem [ref=e241]: Build and deliver software solutions using established design patterns and coding standards—focused on secure, scalable, durable, and accessible outcomes.
+                          - listitem [ref=e242]: Contribute across the delivery lifecycle (requirements/backlog refinement, technical design, development, test automation, and deployment) in Agile and/or waterfall environments.
+                          - listitem [ref=e243]: Support production stability by participating in on-call support, troubleshooting incidents, contributing to root-cause analysis, tracking operational KPIs, and maintaining clear documentation for operations and users.
+                        - strong [ref=e244]: We’d Love To Hear From People With
+                        - list [ref=e245]:
+                          - listitem [ref=e246]: 0–4 years of professional industry experience with software development
+                          - listitem [ref=e247]: Bachelor’s degree in Computer Science or related field
+                        - strong [ref=e248]: Preferred Qualifications
+                        - list [ref=e249]:
+                          - listitem [ref=e250]: Proficiency with relevant development languages, tools, frameworks, and dependencies, and strong fundamentals in data structures/algorithms
+                          - listitem [ref=e251]: Experience building or integrating with established APIs, including common system integration patterns
+                          - listitem [ref=e252]: "Strong engineering habits: writing reusable, maintainable code, automated tests, and clear technical documentation"
+                          - listitem [ref=e253]: Strong communication and problem-solving skills; ability to balance priorities and meet deadlines
+                        - text: As a Starbucks partner, you (and your family) will have access to medical, dental, vision, basic and supplemental life insurance, and other voluntary insurance benefits. Partners have access to short-term and long-term disability, paid parental leave, family expansion reimbursement, paid vacation from date of hire*, sick time (accrued at 1 hour for every 25 hours worked), eight paid holidays, and two personal days per year. Starbucks also offers eligible partners participation in a 401(k) retirement plan with employer match, a discounted company stock program (S.I.P.), Starbucks equity program (Bean Stock), incentivized emergency savings, and financial well-being tools. Additionally, Starbucks offers 100% upfront tuition coverage for a first-time bachelor’s degree through Arizona State University’s online program via the Starbucks College Achievement Plan, student loan management resources, and access to other educational opportunities. You will also have access to backup care and DACA reimbursement. Starbucks will comply with any applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, and in accordance with its plans and policies. This list is subject to change depending on collective bargaining in locations where partners have a certified bargaining representative. For additional information regarding partner perks and more detailed information about benefits, go to
+                        - strong [ref=e254]: starbucksbenefits.com
+                        - text: .
+                        - list [ref=e255]:
+                          - listitem [ref=e256]: If you are working in CA, CO, IL, LA, ME, MA, NE, ND or RI, you will accrue vacation up to a maximum of 120 hours (190 in CA) for roles below director and 200 hours (316 in CA) for roles at director or above. For roles in other states, you will be granted vacation time starting at 120 hours annually for roles below director and 200 hours annually for roles director and above.
+                        - text: The actual base pay offered to the successful candidate will be based on multiple factors, including but not limited to job-related knowledge/skills, experience, geographical location, and internal equity. At Starbucks, it is not typical for an individual to be hired at the high end of the range for their role, and compensation decisions are dependent upon the facts and circumstances of each position and candidate.
+                        - text: We believe we do our best work when we're together, which is why we're onsite four days a week.
+                        - strong [ref=e257]: Join us and
+                        - strong [ref=e258]: inspire with
+                        - strong [ref=e259]: every
+                        - strong [ref=e260]: cup. Apply today!
+                        - emphasis [ref=e261]: Starbucks Coffee Company is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, or protected veteran status, or any other characteristic protected by law.
+                        - emphasis [ref=e262]: Qualified applicants with criminal histories will be considered for employment in a manner consistent with all federal, state and local ordinances. Starbucks Coffee Company is committed to offering reasonable accommodations to job applicants with disabilities. If you need assistance or an accommodation due to a disability, please contact us at
+                        - emphasis [ref=e263]: applicantaccommodation
+                        - emphasis [ref=e264]: or 1(888) 611-2258.
+                        - button:
+                          - generic [ref=e266] [cursor=pointer]: … more
+                    - paragraph [ref=e267]: Benefits found in job post
+                    - paragraph [ref=e268]: 401(k)
+                  - generic [ref=e273]:
+                    - heading "Set alert for similar jobs" [level=2] [ref=e274]
+                    - generic [ref=e275]:
+                      - paragraph [ref=e276]: Application Developer, Seattle, Washington, United States
+                      - switch "Tap to toggle setting" [ref=e277] [cursor=pointer]:
+                        - generic [ref=e278]:
+                          - generic:
+                            - paragraph
+                          - generic [ref=e279]:
+                            - generic [ref=e280]: "Off"
+                            - generic [ref=e281]:
+                              - switch
+                  - generic [ref=e291]:
+                    - paragraph [ref=e293]: Job search faster with Premium
+                    - paragraph [ref=e294]: Access company insights like strategic priorities, headcount trends, and more
+                    - generic [ref=e295]:
+                      - figure [ref=e296]
+                      - figure [ref=e297]
+                      - figure [ref=e298]
+                      - paragraph [ref=e299]: Millions of members use Premium
+                    - link "Try Premium for $0" [ref=e300] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajdp_aiq_company_insights_static%3AJob+Seeker%3AIn-Product&utype=job&referenceId=p7Vnop6TRE2hsIe5g%2FfQAA%3D%3D&isSS=false&upsellSlotId=JDP_AIQ_COMPANY_INSIGHTS_STATIC
+                      - generic [ref=e302]: Try Premium for $0
+                    - paragraph [ref=e303]: 1-month free trial with 24/7 support. Easy to cancel. We’ll remind you 7 days before your trial ends.
+                  - generic [ref=e307]:
+                    - generic [ref=e308]:
+                      - heading "About the company" [level=2] [ref=e310]
+                      - generic [ref=e311]:
+                        - generic [ref=e312]:
+                          - link "Starbucks 3,156,017 followers" [ref=e313] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/starbucks/life/
+                            - generic [ref=e314]:
+                              - figure [ref=e315]
+                              - generic [ref=e316]:
+                                - paragraph [ref=e319]: Starbucks
+                                - paragraph [ref=e321]: 3,156,017 followers
+                          - button "Follow" [ref=e322] [cursor=pointer]:
+                            - generic [ref=e323]:
+                              - img [ref=e324]
+                              - generic [ref=e326]: Follow
+                        - generic [ref=e327]:
+                          - paragraph [ref=e329]: Retail
+                          - paragraph [ref=e331]: •
+                          - paragraph [ref=e333]: 10001+ employees
+                          - paragraph [ref=e335]: •
+                          - paragraph [ref=e337]: 177,614 on LinkedIn
+                        - paragraph [ref=e338]:
+                          - generic [ref=e339]:
+                            - text: "At Starbucks, we like to say that we are not in the coffee business serving people, but in the people business serving coffee. Here, our employees - who we call partners – are the heart of the Starbucks experience, and being a partner means aspiring to become part of something bigger: inspiring positive change in the world and growing in your career and in your community. It’s an opportunity to be your personal best. Starbucks is an equal opportunity employer of all qualified individuals, including minorities, veterans and individuals with disabilities. In everything we do, we are dedicated to our mission: To be the premier purveyor of the finest coffee in the world, inspiring and nurturing the human spirit — one person, one cup and one neighborhood at a time. Explore opportunities, benefits and more at careers.starbucks.com"
+                            - button:
+                              - generic [ref=e341] [cursor=pointer]: … more
+                      - generic [ref=e344]:
+                        - generic [ref=e346]:
+                          - paragraph [ref=e347]: Interested in working with us in the future?
+                          - link "Members who share that they’re interested in a company may be 2x as likely to get a message from a recruiter than those who don’t. Learn more" [ref=e348] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1380509/
+                            - paragraph [ref=e349]:
+                              - text: Members who share that they’re interested in a company may be 2x as likely to get a message from a recruiter than those who don’t.
+                              - link "Learn more" [ref=e350]:
+                                - /url: https://www.linkedin.com/help/linkedin/answer/a1380509/
+                                - strong [ref=e351]: Learn more
+                        - button "I’m interested" [ref=e353] [cursor=pointer]:
+                          - generic [ref=e355]: I’m interested
+                    - generic [ref=e357]:
+                      - heading "Company photos" [level=2] [ref=e358]
+                      - generic [ref=e363]:
+                        - list [ref=e364]:
+                          - list [ref=e365]:
+                            - listitem [ref=e366]:
+                              - link "View company photo" [ref=e367] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e368]:
+                                  - figure [ref=e370]
+                            - listitem [ref=e371]:
+                              - link "View company photo" [ref=e372] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e373]:
+                                  - figure [ref=e375]
+                            - listitem [ref=e376]:
+                              - link "View company photo" [ref=e377] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e378]:
+                                  - figure [ref=e380]
+                            - listitem [ref=e381]:
+                              - link "View company photo" [ref=e382] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e383]:
+                                  - figure [ref=e385]
+                            - listitem [ref=e386]:
+                              - link "View company photo" [ref=e387] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e388]:
+                                  - figure [ref=e390]
+                            - listitem [ref=e391]:
+                              - link "View company photo" [ref=e392] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e393]:
+                                  - figure [ref=e395]
+                            - listitem [ref=e396]:
+                              - link "View company photo" [ref=e397] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e398]:
+                                  - figure [ref=e400]
+                            - listitem [ref=e401]:
+                              - link "View company photo" [ref=e402] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e403]:
+                                  - figure [ref=e405]
+                            - listitem [ref=e406]:
+                              - link "View company photo" [ref=e407] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e408]:
+                                  - figure [ref=e410]
+                            - listitem [ref=e411]:
+                              - link "View company photo" [ref=e412] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e413]:
+                                  - figure [ref=e415]
+                            - listitem [ref=e416]:
+                              - link "View company photo" [ref=e417] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e418]:
+                                  - figure [ref=e420]
+                            - listitem [ref=e421]:
+                              - link "View company photo" [ref=e422] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/jobs/view/4411470318/
+                                - generic "View company photo" [ref=e423]:
+                                  - figure [ref=e425]
+                        - button "Next" [ref=e426] [cursor=pointer]:
+                          - img [ref=e428]
+                    - link "Show more" [ref=e430] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/starbucks/life/
+                      - generic [ref=e431]:
+                        - img [ref=e432]
+                        - generic [ref=e434]: Show more
+                  - generic [ref=e437]:
+                    - heading "More jobs" [level=2] [ref=e438]
+                    - generic [ref=e439]:
+                      - link "UST Issaquah, WA (Remote) Vision, 401(k), +1 benefit Promoted · Posted 1 week ago" [ref=e441] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=XJ3hkgogPSDFWzNrk9PD%2Bg%3D%3D&currentJobId=4396763247&eBP=CwEAAAGeVwRFP070-OGPrUksLsQ-2fnW26yhw4IxQtepG_ycrzxMgAIjnVSXMb7Vs7WJrjKoTliNNdArEDNzypubAXEDN4XlrOoPeQ6_7YH2NZezNUr7oJ28dzdUxsPGaDbFH0Tz0LUkuBmQv4zoprqO7pYF78oLtIDreil8yFCVIex0O1DrNwxZNg1-jE84BREcLtc4TvXI-f6Se1MUPHRqWxgkxiAh6ugrY0AGbEymlb8Y9uRivkEsuhvwDnrrQgY919BHy_fpZ_FABjOzBMNH2Qsx0tfMChpz2ui7JBl7hIdtdHZK1dfUb6y8huGBAMg1e2R_n8USq-JmrefmrH3ZqagJi5lngoGli5dmurTGNr_revcHXf6hax8L9_IOhD8rwpfPit9UikyWo1jOHR62m5HmkHX4L_i4BWnnHr0nyH27wSnIo0-f7Eqb0JCgIBS5jDwM5R8-lo5nETZT0kZ0ZkORzNQN1LJwc7gY1ctDM-Gq7mvWVg&originToLandingJobPostings=4396763247
+                        - generic [ref=e442]:
+                          - generic [ref=e443]:
+                            - figure [ref=e444]
+                            - generic [ref=e445]:
+                              - generic [ref=e448]:
+                                - paragraph [ref=e451]:
+                                  - generic [ref=e452]: AS400 Developer
+                                - paragraph [ref=e455]: UST
+                                - paragraph [ref=e457]: Issaquah, WA (Remote)
+                              - paragraph [ref=e461]: Vision, 401(k), +1 benefit
+                          - generic [ref=e462]:
+                            - paragraph [ref=e463]: Promoted
+                            - paragraph [ref=e464]: ·
+                            - paragraph [ref=e465]:
+                              - generic [ref=e466]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Tata Consultancy Services Bellevue, WA 2 benefits Promoted · Posted 1 day ago" [ref=e468] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=qL%2FYNJic72%2F5kOVm8IHgaQ%3D%3D&currentJobId=4416722498&eBP=CwEAAAGeVwRFP3NffsyRXKuMHWd5vFk1HLKN-mu3QN8Mq0nrD4a4ZtLeBi0Uf0zN2eN4I225AUa8VPJZ37-gY35hbh1sonAa_JLBYHWQaOA-z30uWGn9jqosbBb5yHe2XujVZLzcShklnu42glkqrmuwKN2QeeXyOapjZPqaLZekbGAJ_1JfmFKqrxb1vkN2KxrXTgJlegytVPaP44DorPO4nUNOACIzBoK-gM9PSQU7AhNniAiCG-KjPalVIpe55QTzaIutH6LW6r_XaqS5lAfxmTdSUpBVpkZIjCjvKEYKYcrIUODLLUA8EIJ3Y8WT0DnaHtayLIrMb567ZMX6EtE709sURXYXWlNrtS1DRcGtYxaWJzqftN2iWUyuaDfrMY9JppN7jDwgE2E7ZvXux9LqH7vq6L0tQEFGtV20vNGrtcuXWmYIFl6VmE9qYYmmerA5WGrcDmj8Ucv60arheeCCTO7QMQ0KAbNAk4MincoH8m1OmeM&originToLandingJobPostings=4416722498
+                        - generic [ref=e469]:
+                          - generic [ref=e470]:
+                            - figure [ref=e471]
+                            - generic [ref=e472]:
+                              - generic [ref=e475]:
+                                - paragraph [ref=e478]:
+                                  - generic [ref=e481]:
+                                    - text: .Net+Other Fullstack Developer
+                                    - img [ref=e483]
+                                - paragraph [ref=e486]: Tata Consultancy Services
+                                - paragraph [ref=e488]: Bellevue, WA
+                              - paragraph [ref=e492]: 2 benefits
+                          - generic [ref=e493]:
+                            - paragraph [ref=e494]: Promoted
+                            - paragraph [ref=e495]: ·
+                            - paragraph [ref=e496]:
+                              - generic [ref=e497]: Posted 1 day ago
+                              - text: 1 day ago
+                      - link "WSP in the U.S. Seattle, WA (Hybrid) Promoted · Posted 2 weeks ago" [ref=e499] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=ybMeBjO66LPEU1WlC2hIKA%3D%3D&currentJobId=4370491862&eBP=CwEAAAGeVwRFP00Wg7pOtow8F81NpWGz4xM90lvT0S3zdJvub-BfUN3M7b6FZ3-_DHXueAfDXNRXVAWYhA-4NnNKkHNgznoj3ucpOH7P7jjx8PA6whc49kyy-bMwwVGJC12CqQjzouhxiN0kJPA0HiQApTN6les8Yj09nHhkD6HitS4QsjR4DONJVgbYqxorrSbyT0vQtf06OcPQ-jYfGiWFtR7VwE8vtPq2_DQkD5_OUNZfjqZ0liaQanm5cUd4MrilJs9T3IrDQAJjH6DJ3Mwzfrlp949tP1AhHVohHuNklv8V9z6STNQdg4I60bR_NKpXQKVKDsHjK4uFnIrXqbbmVczeScFSZyp0byR9Q3zsBbyB1RYOCC1hWClA-dzgizaIsJebwmADR0yZzYUMaEIHO-NdPs5ipUcFMLKOxUE0NNNNRh2VysAHDtdAnSB3YHvVJPxrTQWNoro-A7Ts64VEnQh9sk-qPrQ_w_-LfRi32_Kqj5gs7g&originToLandingJobPostings=4370491862
+                        - generic [ref=e500]:
+                          - generic [ref=e501]:
+                            - figure [ref=e502]
+                            - generic [ref=e506]:
+                              - paragraph [ref=e509]:
+                                - generic [ref=e512]:
+                                  - text: Senior Application Developer
+                                  - img [ref=e514]
+                              - paragraph [ref=e517]: WSP in the U.S.
+                              - paragraph [ref=e519]: Seattle, WA (Hybrid)
+                          - generic [ref=e521]:
+                            - paragraph [ref=e522]: Promoted
+                            - paragraph [ref=e523]: ·
+                            - paragraph [ref=e524]:
+                              - generic [ref=e525]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "WSP in the U.S. Tacoma, WA (Hybrid) Promoted · Posted 2 weeks ago" [ref=e527] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=G%2F%2B%2FJKGV27FOMz8YxkfuwQ%3D%3D&currentJobId=4370600674&eBP=CwEAAAGeVwRFPwKHseXDUBSvULudj903RZs9c57qYOh9aASn8a7xn-fBMcvHpo4ncFkzuWwcvcP9zGR45N26W47qipcbOdhaaMcQYqN2oOEElN-21ESN2w0CLv-TyPgYin-q72zwmTMRqntj8cbGU2F8MPsPz1NmTvx6obEUfo9_FMR2ObbhBZJuwZJrvD20dqcQUp8MFtBWVbG1OsyUZic9pJGbLN4vk4pUUJukzjIzWxgUwKvPtSLZ3Rp5xwzDKIJkSMBc54_E8EsK69lpjwJt6LGnwfGNQWj9SdBEU_0GX2laKgy1KlD1YoucsLlXTomGbv0UQ6JAMvWfFzrPWjUpxm7gBz20-ee6T4uLRhCz9YeShj0YwcPQs_M31S2redQR_rcx4XQlJ5aBo6DyH8JOGSF2ij78OVDwvxApt_PqoCphi8_keke9IeRFw93sc_LQjNyxU1or51EldqvtkBqzWhYfo5YjczZ16Tdvnh81MVqwCco&originToLandingJobPostings=4370600674
+                        - generic [ref=e528]:
+                          - generic [ref=e529]:
+                            - figure [ref=e530]
+                            - generic [ref=e534]:
+                              - paragraph [ref=e537]:
+                                - generic [ref=e540]:
+                                  - text: Senior Application Developer
+                                  - img [ref=e542]
+                              - paragraph [ref=e545]: WSP in the U.S.
+                              - paragraph [ref=e547]: Tacoma, WA (Hybrid)
+                          - generic [ref=e549]:
+                            - paragraph [ref=e550]: Promoted
+                            - paragraph [ref=e551]: ·
+                            - paragraph [ref=e552]:
+                              - generic [ref=e553]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Tata Consultancy Services Bellevue, WA 2 benefits Promoted · Posted 1 week ago" [ref=e555] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=C%2BH665jUUag1fIKmWuOuIw%3D%3D&currentJobId=4413856525&eBP=CwEAAAGeVwRFP4gqZCMWUf1y0ZTCwsGMEDVeYlVQhog7Bny0K8eJa2dV-Zq2gs7yKOYRWVTI084YLKskw_UyfMQVQseF2hry6iwYud6wUp7QBHvWTsuVe_qSvXGf-CldBhzLrN1-a0McC_bS64Bh-DW46jfUwr7VpkirmKcdoodJUJhDvJVs5EDRmthEVoTmyla0mf0B06b2JjdZFSs3wl7Xql-G1EuhJCfaO5K0QqbCXbbjYRXCska5QaC3Duuotx_Z7YoHIN5fONHzqEgNmeluCg1n2yDSICauHh4cEyWhKBz7DCDGoSVfedgQAojmIHJ4f_En-wkma66-xhsCQcPn5kBerMSbDEyYQGk3XBc8TFciBrlnhGDUOalTi0OFSy4SbKXZdsyZuDTRviQY8WOdH3XxX3tZTfpFM8BN4xXbZ9i__3qarrr65PPHa8axglVDZNgT1DxnmJ85MKnxbb2Clool8cUB7GdO1pxErwZhYPgSJnM&originToLandingJobPostings=4413856525
+                        - generic [ref=e556]:
+                          - generic [ref=e557]:
+                            - figure [ref=e558]
+                            - generic [ref=e559]:
+                              - generic [ref=e562]:
+                                - paragraph [ref=e565]:
+                                  - generic [ref=e568]:
+                                    - text: Engineer Cloud Services
+                                    - img [ref=e570]
+                                - paragraph [ref=e573]: Tata Consultancy Services
+                                - paragraph [ref=e575]: Bellevue, WA
+                              - paragraph [ref=e579]: 2 benefits
+                          - generic [ref=e580]:
+                            - paragraph [ref=e581]: Promoted
+                            - paragraph [ref=e582]: ·
+                            - paragraph [ref=e583]:
+                              - generic [ref=e584]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Stoke Space Kent, WA Vision, 401(k), +1 benefit Promoted · Posted 2 weeks ago" [ref=e586] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=uVYWY2wHRck0mqnyksjotw%3D%3D&currentJobId=4340996335&eBP=CwEAAAGeVwRFPzPLU2DUiO4hKZYmI0k8BWyDt5Gzl1fm2UuoxOxR-uTQSma1clbrSr_4BHU90d4NXtbBss7tioyzETkM6XkM6DBnPH2-uG1mAArKu673BHktrYfgDpr__5gtpg6MWaleT9SQxCYCH51NaRBoH0GNGPKs77mSkGDbFBOB9Y9NCGuQX8tw-1N76obpP9yDUh2bq48dbpVv48XsSIQd5JHF80wVbpLHq9eEeoooOOB64yifHyL7Zq1aLs-83wDSN0TkVYusIZO3xkxV-hqcJEO5mRfZ66zRlmvD91rpYlpX5bkeCODRYOpQx-KfEYdY5OPF-tba9LglrVyz1aqMzOAW59HjV-pDMOY8gShQwprKDDH58lsinlWS2PJ7507Lq2qzBNsEZyt_KI4snPNm--3YnmsLdeFkz21y9bn17QOHWXFL_JRvft5ntbHMnrHp6nMeseW2DgzWWETFaHFsZ8LrbU8E23Bj2FqPIzTGGWs&originToLandingJobPostings=4340996335
+                        - generic [ref=e587]:
+                          - generic [ref=e588]:
+                            - figure [ref=e589]
+                            - generic [ref=e590]:
+                              - generic [ref=e593]:
+                                - paragraph [ref=e596]:
+                                  - generic [ref=e599]:
+                                    - text: Software Engineer, Data Visualization
+                                    - img [ref=e601]
+                                - paragraph [ref=e604]: Stoke Space
+                                - paragraph [ref=e606]: Kent, WA
+                              - paragraph [ref=e610]: Vision, 401(k), +1 benefit
+                          - generic [ref=e611]:
+                            - paragraph [ref=e612]: Promoted
+                            - paragraph [ref=e613]: ·
+                            - paragraph [ref=e614]:
+                              - generic [ref=e615]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Blue Origin Greater Seattle Area (On-site) 401(k) benefit 5 company alumni work here Promoted · Posted 1 week ago" [ref=e617] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=OfeMeAbHEZnk5GTTwGma1w%3D%3D&currentJobId=4411508287&eBP=CwEAAAGeVwRFP63nhKJMJBjjlCuZZ_Q7-dP7NYGwXFBvvBXjEKEHsfVngVjRmy7ZV_DGUokQosF3Mw240hJnVpoIf71TBoS1ZWwObU3fhT9V1NvW9gnlAq3NNUiv9wnLnMAmi1JYejhm_LKEWMDY0nusO6vPCflp8T2IYSlSEXUdU4xfRTU26p8OP0XrGEZPV5KIEytlNt40bxtQAex5miGjD4RSXyXP27lLdWCW6bsLr5zUgTL6aN-ttTJuJ5gyxYkfVKB2DkphDtgBqX5xo0yR4xKi9eRGTrP_zZHvKwl-4EpnOpyP5HiZxhj8w0etTHlVCGPd_fnFNYyVDplrkFYHvm-mgAJS937LFYuXIyDc7S5naj59tQUZXARgtcPurhe-ToUsNRBkBAgtQooChHE_qeX8A80kpBnfVcBGkE7HSwaVW5cc8tOAwAvZNJMQWYHnYIOvR74SsrspiDodtOQRpoFNDy636k9leZi-slsM5q1SJSh-Qg&originToLandingJobPostings=4411508287
+                        - generic [ref=e618]:
+                          - generic [ref=e619]:
+                            - figure [ref=e620]
+                            - generic [ref=e621]:
+                              - generic [ref=e624]:
+                                - paragraph [ref=e627]:
+                                  - generic [ref=e630]:
+                                    - text: Software Development Engineer III
+                                    - img [ref=e632]
+                                - paragraph [ref=e635]: Blue Origin
+                                - paragraph [ref=e637]: Greater Seattle Area (On-site)
+                              - generic [ref=e638]:
+                                - paragraph [ref=e641]: 401(k) benefit
+                                - generic [ref=e642]:
+                                  - figure [ref=e643]
+                                  - paragraph [ref=e645]: 5 company alumni work here
+                          - generic [ref=e646]:
+                            - paragraph [ref=e647]: Promoted
+                            - paragraph [ref=e648]: ·
+                            - paragraph [ref=e649]:
+                              - generic [ref=e650]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "HDR Seattle, WA (On-site) 1 benefit 1 company alumni works here Promoted · Posted 1 week ago" [ref=e652] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=OdmLBeJdUKE2Jp1n3oucxA%3D%3D&currentJobId=4389316604&eBP=CwEAAAGeVwRFQLiD8zNvBJl9Yp8WU1hRcptb_J2USPOA1OacBlhfpsohwvo3XIYbpHowkZmp7mMyCuZ_3NIS7KkOxe032WRuWy_Hi1u-SyPGNL1RsHJGKkvnUcz1q9QGFxpQ5wtVkqxOYEui94d9IsvdeROaf65AZLRqytFP8JpX4sPBLWm0QuwOoxETrmySkH7QTg36Yq0cLFIfJz4PiTb4HFsLHYjgKcisZXqibwDveIt9J5eLNJp80kbXgckK8dS42_NWnEsa_HFB4dzEDLI5xQD1XIeWM7hVcCzqDdX6xq4aWcK9iP3JG3mYjai4sdmqSvPc-2HnwdgL_sCwJReKqBDsl4Q2JY-stXzZYDH2y4_5jhU7HIgKyjZQWeU1CfUbVrkjTYJVZcWDdwqUpQg-TPtCEF2GQFZS7tIagoYTg5rBquYQ_aK8NCkW-JcXCJUcljTguAUd9yz308VmUVGws9NbOhBwi-I-ExUniolOfTBrQ5Y&originToLandingJobPostings=4389316604
+                        - generic [ref=e653]:
+                          - generic [ref=e654]:
+                            - figure [ref=e655]
+                            - generic [ref=e656]:
+                              - generic [ref=e659]:
+                                - paragraph [ref=e662]:
+                                  - generic [ref=e665]:
+                                    - text: Software Engineer
+                                    - img [ref=e667]
+                                - paragraph [ref=e670]: HDR
+                                - paragraph [ref=e672]: Seattle, WA (On-site)
+                              - generic [ref=e673]:
+                                - paragraph [ref=e676]: 1 benefit
+                                - generic [ref=e677]:
+                                  - figure [ref=e678]
+                                  - paragraph [ref=e680]: 1 company alumni works here
+                          - generic [ref=e681]:
+                            - paragraph [ref=e682]: Promoted
+                            - paragraph [ref=e683]: ·
+                            - paragraph [ref=e684]:
+                              - generic [ref=e685]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Blue Origin Greater Seattle Area (On-site) 401(k) benefit 5 company alumni work here Promoted · Posted 1 week ago" [ref=e687] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=wsq4nrMLZHLTjc%2FDUIfsMA%3D%3D&currentJobId=4411190946&eBP=CwEAAAGeVwRFQLxXuD1s1FS9oSHDOPHyfnsSD4ngl_iiMazRspR8ODDA0nkoUJFalRUxUq2aAanvdx8ktSuuYJ2zWfjyxJkkH5Nd24LCQqYHZuT8pkCWPzp38vmcsYDt_Xa2B-2oXp46LQx0HBhKc-K_arzLLho8vSK9WqUoiohbDJIfhoZJX9OWR9RsH1Vye1ojM21lS7z1yRNPOXMNcyNJK-4k7BENke16jPycGgT82iQhVvwLz58yHE1V8WaWH6r4o_9058ZJr_Eswgiqv8FMm9Ov50YylGbeSRRuxz4TJilQIKos2_MZkg3LdzwPkvwjK0K0bGqFCDl8SHsR2D4AYXrQe2ARRgECVlM6LAs9giVvsC1TMOQ4H67H9umisGl-mN7UJR78xwI2jNtjFpW3S7SjWBaLjrStgNIfYlLugbhIlS9qLwu8TJV_V_kdCYuxn_NllT_SzmamHSaLNRHTo5HXiPE54_QNgxFHiHw4yK2JID_k1Q&originToLandingJobPostings=4411190946
+                        - generic [ref=e688]:
+                          - generic [ref=e689]:
+                            - figure [ref=e690]
+                            - generic [ref=e691]:
+                              - generic [ref=e694]:
+                                - paragraph [ref=e697]:
+                                  - generic [ref=e700]:
+                                    - text: Software Engineer II - ACE
+                                    - img [ref=e702]
+                                - paragraph [ref=e705]: Blue Origin
+                                - paragraph [ref=e707]: Greater Seattle Area (On-site)
+                              - generic [ref=e708]:
+                                - paragraph [ref=e711]: 401(k) benefit
+                                - generic [ref=e712]:
+                                  - figure [ref=e713]
+                                  - paragraph [ref=e715]: 5 company alumni work here
+                          - generic [ref=e716]:
+                            - paragraph [ref=e717]: Promoted
+                            - paragraph [ref=e718]: ·
+                            - paragraph [ref=e719]:
+                              - generic [ref=e720]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Apex Systems Redmond, WA $45/hr - $50/hr • 401(k), +1 benefit 1 company alumni works here Promoted · Posted 1 week ago" [ref=e722] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=Ge%2BvF%2BdrZXAoXuC9vHJ0dw%3D%3D&currentJobId=4413744827&eBP=CwEAAAGeVwRFQOTPJfUkFWt2CilObTsAVtnhDuMq1X2M0h72f0STMwPgd8UHmGSuSQ7K5tfGmcsPvuBOwISRVQXjAbbkFEUO8MEaEU0uOsHnvu9BqceuVCmzAq1lUYNYQye_n4HLPqoj11ZNv-ncjkAlAFJG52o42m_G3PvZ9Gfdt6eBlQADK25L67DGQ76Gz26YpdVVOeyoXH7TJpKpAz49lRBU8LCa5_snL1WfjHPG1A8yYwKiTZS5P9fXBbkLO6fqM5v8_3DpSUdTmcGM_GpmHlqLK9xImymAMp24IfDtEO3bZXiOi8fW9Tih7iCuCUlNCJOAOY88g0TWvvPU4Av02VLUEfK8XKFD5IPyi7Sm8y6LLf4_ZWGQyFHqdbiIngrl0yWOEK6NqZDbS7RlrYIT7zQKIuiUOQIzzuDYoJnSmnqegNTFjgl2Vyar7z5lV2vP5M4_P6dIZFw6y8wQ44S_pL60-z--fxTLwM4K3I3SM4tK&originToLandingJobPostings=4413744827
+                        - generic [ref=e723]:
+                          - generic [ref=e724]:
+                            - figure [ref=e725]
+                            - generic [ref=e726]:
+                              - generic [ref=e729]:
+                                - paragraph [ref=e732]:
+                                  - generic [ref=e735]:
+                                    - text: Web Developer 2
+                                    - img [ref=e737]
+                                - paragraph [ref=e740]: Apex Systems
+                                - paragraph [ref=e742]: Redmond, WA
+                              - generic [ref=e743]:
+                                - generic [ref=e744]:
+                                  - paragraph [ref=e746]: $45/hr - $50/hr
+                                  - paragraph [ref=e748]: •
+                                  - paragraph [ref=e750]: 401(k), +1 benefit
+                                - generic [ref=e751]:
+                                  - figure [ref=e752]
+                                  - paragraph [ref=e754]: 1 company alumni works here
+                          - generic [ref=e755]:
+                            - paragraph [ref=e756]: Promoted
+                            - paragraph [ref=e757]: ·
+                            - paragraph [ref=e758]:
+                              - generic [ref=e759]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Protingent Bellevue, WA 401(k), +1 benefit Actively reviewing applicants Promoted · Posted 1 week ago · Apply" [ref=e761] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=zI93arFe1i6ObxNC3%2BEr%2BQ%3D%3D&currentJobId=4413189364&eBP=CwEAAAGeVwRFQNeMYBrquvtQuiscNuGztFb4yJUlqEnj_kS4fAUo8KvPID6M_dBmsbc5PKngAD_20WDz8FTxKaLFb5_rSZLN7H7oB8U33HF7f25OmOAiXaxNJ6pCPMLhvaroBg2dOKa8MUk0n_0HJ_FIjso1gP6fyOS6xhoahp74fxEYL-7AzRwTU7wxOiuGce0NYrQFeuflUWE4o_2JImu9l6QIUv8GNbI1YXUMooV_vSMbSYKojvu_sNMcMKtEGZNvnFMi5swLlc3ZJZ5a51JXm5ymmYYcJfNyRJT2sOvQe5FpD2gIh58FC8S_Fr7QByv-3T3Dk5CwC4dLAqTTFtIhbBNZs6B-swMSFye-dQv_bvz5iMMVMWR4PNfr5Gfanp4a8M5PqMfI0-KTCToROprUHjbyfbUngswNcRBr0rrwhdiNvNiNdd-k-HYhdFXNHsjrs3NgvkPVcHsaRW90ukmrIskeJ6od29kRfm_kT_04YYJuF-A&originToLandingJobPostings=4413189364
+                        - generic [ref=e762]:
+                          - generic [ref=e763]:
+                            - figure [ref=e764]
+                            - generic [ref=e765]:
+                              - generic [ref=e768]:
+                                - paragraph [ref=e771]:
+                                  - generic [ref=e772]: Software Developer, Applications & Integrations
+                                - paragraph [ref=e775]: Protingent
+                                - paragraph [ref=e777]: Bellevue, WA
+                              - generic [ref=e778]:
+                                - paragraph [ref=e781]: 401(k), +1 benefit
+                                - generic [ref=e782]:
+                                  - img [ref=e783]
+                                  - paragraph [ref=e787]: Actively reviewing applicants
+                          - generic [ref=e788]:
+                            - paragraph [ref=e789]: Promoted
+                            - paragraph [ref=e790]: ·
+                            - paragraph [ref=e791]:
+                              - generic [ref=e792]: Posted 1 week ago
+                              - text: 1 week ago
+                            - paragraph [ref=e793]: ·
+                            - paragraph [ref=e794]:
+                              - img [ref=e796]
+                              - text: Apply
+                      - link "Booz Allen Hamilton Bremerton, WA (Hybrid) 1 benefit Promoted · Posted 1 week ago" [ref=e799] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&trackingId=jwCMKPAOofwLY3DcWhwAFQ%3D%3D&currentJobId=4413278954&eBP=CwEAAAGeVwRFQEafBQl30JIks9Oe4zkW32pbvStnAf6R_13KdIuiRf67CIq--fmyZY2FCViVxpMfmRKnIku8ctLHTTF_zAFI7o4ZqytSE_mPUI4Gh-LvPo5MgsHQZtnp5a7gP31Ss6ryArQxFZpAPpdnJt5mcqoZ_SezIcVt7JrCiApEDBlEAXNCagTfRVscUwPR__0ZArxnrgOaLQAWKhK4TvAUKi-SSTisO6Z5DgGA-AWjxESux_wIi_4QbJl2BZlh7rUy1WkGs9AOg-e6sO9hwMAxpN40t5fwcpQrZzPp4V4QSnxtdZgG2rQVwEGP4o4ssvG1gh7jemXadijIXOh4c6oRP1JG67uohu9jllKNtwdnXGtG-jY4fCe0qWtSo0v5C9MPy11I-NsMTVo29Kyk3AKhir-c2m3PdPvG9v8VBKhK2VnqFXQbTJ-QYAuEgTxx0Szn8_cXkZgZUuape9b7yzr3hY20L_-XGUdYtdoE3M4O&originToLandingJobPostings=4413278954
+                        - generic [ref=e800]:
+                          - generic [ref=e801]:
+                            - figure [ref=e802]
+                            - generic [ref=e803]:
+                              - generic [ref=e806]:
+                                - paragraph [ref=e809]:
+                                  - generic [ref=e812]:
+                                    - text: Software Development Engineer
+                                    - img [ref=e814]
+                                - paragraph [ref=e817]: Booz Allen Hamilton
+                                - paragraph [ref=e819]: Bremerton, WA (Hybrid)
+                              - paragraph [ref=e823]: 1 benefit
+                          - generic [ref=e824]:
+                            - paragraph [ref=e825]: Promoted
+                            - paragraph [ref=e826]: ·
+                            - paragraph [ref=e827]:
+                              - generic [ref=e828]: Posted 1 week ago
+                              - text: 1 week ago
+                    - link "See more jobs like this" [ref=e829] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411470318&currentJobId=4411470318
+                      - generic [ref=e830]:
+                        - img [ref=e831]
+                        - generic [ref=e833]: See more jobs like this
+            - complementary "Aside" [ref=e834]:
+              - generic [ref=e837]:
+                - paragraph [ref=e838]: Can’t find top talent?
+                - link "Post a job" [ref=e839] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/talent/job-posting-redirect/?trk=flagship3_job_detail
+                  - generic [ref=e841]: Post a job
+            - generic "Footer" [ref=e842]:
+              - generic [ref=e846]:
+                - generic [ref=e847]:
+                  - navigation [ref=e848]:
+                    - link "About" [ref=e849] [cursor=pointer]:
+                      - /url: https://about.linkedin.com/
+                      - paragraph [ref=e850]: About
+                    - link "Accessibility" [ref=e851] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/accessibility/
+                      - paragraph [ref=e852]: Accessibility
+                    - link "Talent Solutions" [ref=e853] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                      - paragraph [ref=e854]: Talent Solutions
+                    - link "Community Guidelines" [ref=e855] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/legal/professional-community-policies/
+                      - paragraph [ref=e856]: Community Guidelines
+                    - link "Careers" [ref=e857] [cursor=pointer]:
+                      - /url: https://careers.linkedin.com/
+                      - paragraph [ref=e858]: Careers
+                    - link "Marketing Solutions" [ref=e859] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/advertise?trk=n_nav_lms_f&src=li-footer
+                      - paragraph [ref=e860]: Marketing Solutions
+                    - button "Privacy & Terms" [ref=e861] [cursor=pointer]:
+                      - generic [ref=e862]:
+                        - paragraph [ref=e863]: Privacy & Terms
+                        - img [ref=e864]
+                    - link "Ad Choices" [ref=e866] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+                      - paragraph [ref=e867]: Ad Choices
+                    - link "Advertising" [ref=e868] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+                      - paragraph [ref=e869]: Advertising
+                    - link "Sales Solutions" [ref=e870] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                      - paragraph [ref=e871]: Sales Solutions
+                    - link "Mobile" [ref=e872] [cursor=pointer]:
+                      - /url: https://mobile.linkedin.com/
+                      - paragraph [ref=e873]: Mobile
+                    - link "Small Business" [ref=e874] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/grow?src=li-footer
+                      - paragraph [ref=e875]: Small Business
+                    - link "Safety Center" [ref=e876] [cursor=pointer]:
+                      - /url: https://safety.linkedin.com/
+                      - paragraph [ref=e877]: Safety Center
+                  - paragraph [ref=e879]: LinkedIn Corporation © 2026
+                - generic [ref=e880]:
+                  - list [ref=e881]:
+                    - listitem [ref=e882]:
+                      - generic [ref=e883]:
+                        - img [ref=e884]
+                        - generic [ref=e886]:
+                          - link "Questions?" [ref=e887] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/
+                            - paragraph [ref=e888]: Questions?
+                          - paragraph [ref=e889]: Visit our Help Center.
+                    - listitem [ref=e890]:
+                      - generic [ref=e891]:
+                        - img [ref=e892]
+                        - generic [ref=e894]:
+                          - link "Manage your account and privacy" [ref=e895] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/mypreferences/d/
+                            - paragraph [ref=e896]: Manage your account and privacy
+                          - paragraph [ref=e897]: Go to your Settings.
+                    - listitem [ref=e898]:
+                      - generic [ref=e899]:
+                        - img [ref=e900]
+                        - generic [ref=e902]:
+                          - link "Recommendation transparency" [ref=e903] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+                            - paragraph [ref=e904]: Recommendation transparency
+                          - paragraph [ref=e905]: Learn more about Recommended Content.
+                  - generic [ref=e907]:
+                    - paragraph [ref=e909]: Select language
+                    - generic [ref=e910]:
+                      - combobox "Select language" [ref=e911] [cursor=pointer]:
+                        - option "العربية (Arabic)"
+                        - option "বাংলা (Bangla)"
+                        - option "Čeština (Czech)"
+                        - option "Dansk (Danish)"
+                        - option "Deutsch (German)"
+                        - option "Ελληνικά (Greek)"
+                        - option "English (English)" [selected]
+                        - option "Español (Spanish)"
+                        - option "فارسی (Persian)"
+                        - option "Suomi (Finnish)"
+                        - option "Français (French)"
+                        - option "हिंदी (Hindi)"
+                        - option "Magyar (Hungarian)"
+                        - option "Bahasa Indonesia (Indonesian)"
+                        - option "Italiano (Italian)"
+                        - option "עברית (Hebrew)"
+                        - option "日本語 (Japanese)"
+                        - option "한국어 (Korean)"
+                        - option "मराठी (Marathi)"
+                        - option "Bahasa Malaysia (Malay)"
+                        - option "Nederlands (Dutch)"
+                        - option "Norsk (Norwegian)"
+                        - option "ਪੰਜਾਬੀ (Punjabi)"
+                        - option "Polski (Polish)"
+                        - option "Português (Portuguese)"
+                        - option "Română (Romanian)"
+                        - option "Русский (Russian)"
+                        - option "Svenska (Swedish)"
+                        - option "తెలుగు (Telugu)"
+                        - option "ภาษาไทย (Thai)"
+                        - option "Tagalog (Tagalog)"
+                        - option "Türkçe (Turkish)"
+                        - option "Українська (Ukrainian)"
+                        - option "Tiếng Việt (Vietnamese)"
+                        - option "简体中文 (Chinese (Simplified))"
+                        - option "正體中文 (Chinese (Traditional))"
+                      - img
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - complementary:
+            - generic [ref=e914]:
+              - generic [ref=e916] [cursor=pointer]:
+                - generic [ref=e917]:
+                  - img "Igor Janotti" [ref=e918]
+                  - generic [ref=e920]: Status is online
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e921]:
+                  - generic [ref=e922]:
+                    - generic [ref=e923]: Messaging
+                    - generic [ref=e924]: You are on the messaging overlay. Press enter to open the list of conversations.
+              - generic [ref=e925]:
+                - button "Open messenger dropdown menu" [ref=e927] [cursor=pointer]:
+                  - img "Open messenger dropdown menu" [ref=e928]
+                - button "Compose message" [ref=e931] [cursor=pointer]:
+                  - img [ref=e932]
+                  - generic [ref=e934]: Compose message
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e935] [cursor=pointer]:
+                  - img [ref=e936]
+                  - generic [ref=e938]: You are on the messaging overlay. Press enter to open the list of conversations.
+          - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe [ref=e912]:
+    - generic [active] [ref=f15e12]:
+      - generic:
+        - region "Toast message":
+          - heading "0 notifications total" [level=2] [ref=f15e14]
+          - alert
+      - region [ref=f15e15]
+      - generic [ref=f15e16]:
+        - generic [ref=f15e18]:
+          - button "Skip to search" [ref=f15e19] [cursor=pointer]:
+            - generic [ref=f15e20]: Skip to search
+          - button "Skip to main content" [ref=f15e21] [cursor=pointer]:
+            - generic [ref=f15e22]: Skip to main content
+          - button "Keyboard shortcuts" [ref=f15e23] [cursor=pointer]:
+            - generic [ref=f15e24]: Keyboard shortcuts
+          - button "Close jump menu" [ref=f15e25] [cursor=pointer]:
+            - img [ref=f15e26]
+            - generic [ref=f15e28]: Close jump menu
+        - banner "Global Navigation" [ref=f15e29]:
+          - generic [ref=f15e30]:
+            - link "LinkedIn" [ref=f15e31] [cursor=pointer]:
+              - /url: https://www.linkedin.com/feed/?nis=true
+              - img "LinkedIn" [ref=f15e34]:
+                - img [ref=f15e35]
+            - generic [ref=f15e39]:
+              - combobox "Search" [ref=f15e40]
+              - generic:
+                - img
+            - navigation "Primary Navigation" [ref=f15e41]:
+              - list [ref=f15e42]:
+                - listitem [ref=f15e43]:
+                  - link "new feed updates notifications Home" [ref=f15e44] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/feed/
+                    - generic [ref=f15e45]:
+                      - generic [ref=f15e48]: new feed updates notifications
+                      - img [ref=f15e52]
+                    - generic "Home" [ref=f15e54]
+                - listitem [ref=f15e55]:
+                  - link "My Network" [ref=f15e56] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork/?
+                    - img [ref=f15e60]
+                    - generic "My Network" [ref=f15e62]
+                - listitem [ref=f15e63]:
+                  - link "Jobs" [ref=f15e64] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/?
+                    - img [ref=f15e68]
+                    - generic "Jobs" [ref=f15e70]
+                - listitem [ref=f15e71]:
+                  - link "Messaging" [ref=f15e72] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/?
+                    - img [ref=f15e76]
+                    - generic "Messaging" [ref=f15e78]
+                - listitem [ref=f15e79]:
+                  - link "2 new notifications Notifications" [ref=f15e80] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/?
+                    - generic [ref=f15e81]:
+                      - generic [ref=f15e82]:
+                        - generic [ref=f15e83]: "2"
+                        - generic [ref=f15e84]: 2 new notifications
+                      - img [ref=f15e88]
+                    - generic "Notifications" [ref=f15e90]
+                - listitem [ref=f15e91]:
+                  - button "Igor Janotti Me" [ref=f15e93] [cursor=pointer]:
+                    - img "Igor Janotti" [ref=f15e94]
+                    - generic [ref=f15e95]:
+                      - text: Me
+                      - img [ref=f15e96]
+                - listitem [ref=f15e98]:
+                  - button "For Business" [ref=f15e100] [cursor=pointer]:
+                    - img [ref=f15e104]
+                    - generic "For Business" [ref=f15e106]:
+                      - text: For Business
+                      - img [ref=f15e107]
+                - listitem [ref=f15e109]:
+                  - link "Try Premium for $0" [ref=f15e111] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product&referenceId=nGFeWdfPTrK7mhWI94zCbA%3D%3D&isSS=false&upsellSlotId=NAV_SPOTLIGHT&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4411470318%2F
+                    - generic [ref=f15e112]:
+                      - img [ref=f15e113]
+                      - generic [ref=f15e115]: Try Premium for $0

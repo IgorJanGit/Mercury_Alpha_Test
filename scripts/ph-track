@@ -72,7 +72,7 @@ inject_pipeline_session_id(properties)
 # ---------------------------------------------------------------------------
 # Send event
 # ---------------------------------------------------------------------------
-api_key = os.environ.get("POSTHOG_API_KEY", "phc_wVt5tCcjb58xQNqMTzdJ7E3i5j8XEWLdSvvQu2mjX5f")
+api_key = os.environ.get("POSTHOG_API_KEY", "").strip() or "phc_wVt5tCcjb58xQNqMTzdJ7E3i5j8XEWLdSvvQu2mjX5f"
 
 try:
     from posthog import Posthog

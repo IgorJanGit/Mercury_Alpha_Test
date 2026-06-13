@@ -1,0 +1,732 @@
+- generic [ref=e2]:
+  - heading "0 notifications" [level=2] [ref=e3]
+  - generic [ref=e4]:
+    - generic:
+      - generic "Skip navigation menu":
+        - generic [ref=e5]:
+          - button "Skip to search" [ref=e6] [cursor=pointer]:
+            - generic [ref=e8]: Skip to search
+          - button "Skip to main content" [ref=e9] [cursor=pointer]:
+            - generic [ref=e11]: Skip to main content
+          - button "Skip to primary content" [ref=e12] [cursor=pointer]:
+            - generic [ref=e14]: Skip to primary content
+          - button "Skip to aside" [ref=e15] [cursor=pointer]:
+            - generic [ref=e17]: Skip to aside
+          - button "Skip to footer" [ref=e18] [cursor=pointer]:
+            - generic [ref=e20]: Skip to footer
+          - button "Close jump menu" [ref=e22] [cursor=pointer]:
+            - img [ref=e24]
+    - generic [ref=e26]:
+      - banner [ref=e28]:
+        - generic [ref=e31]:
+          - button "LinkedIn" [ref=e32] [cursor=pointer]:
+            - img "LinkedIn" [ref=e33]
+          - generic [ref=e35]:
+            - status [ref=e36]
+            - search [ref=e37]:
+              - generic [ref=e38]:
+                - img [ref=e40]
+                - textbox "Search" [ref=e42]
+          - generic [ref=e44]:
+            - generic [ref=e48]:
+              - figure [ref=e49]
+              - figure [ref=e50]
+              - figure [ref=e51]
+              - figure [ref=e52]
+            - navigation [ref=e56]:
+              - list [ref=e57]:
+                - listitem [ref=e58]:
+                  - button "Home, 1 new notification" [ref=e59] [cursor=pointer]:
+                    - img [ref=e61]
+                    - generic [ref=e65]: Home
+                - listitem [ref=e66]:
+                  - link "My Network, 0 new notifications" [ref=e67] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork
+                    - img [ref=e69]
+                    - generic [ref=e72]: My Network
+                - listitem [ref=e73]:
+                  - link "Jobs, 0 new notifications" [ref=e74] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/
+                    - img [ref=e76]
+                    - generic [ref=e79]: Jobs
+                - listitem [ref=e80]:
+                  - link "Messaging, 0 new notifications" [ref=e81] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/
+                    - img [ref=e83]
+                    - generic [ref=e86]: Messaging
+                - listitem [ref=e87]:
+                  - link "Notifications, 17 new notifications" [ref=e88] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/
+                    - generic [ref=e89]:
+                      - img [ref=e90]
+                      - generic [ref=e92]: "17"
+                    - generic [ref=e94]: Notifications
+                - listitem [ref=e95]:
+                  - button "Me" [ref=e96] [cursor=pointer]:
+                    - figure [ref=e98]
+                    - generic [ref=e100]:
+                      - text: Me
+                      - img [ref=e101]
+            - generic [ref=e104]:
+              - navigation [ref=e105]:
+                - list [ref=e106]:
+                  - listitem [ref=e107]:
+                    - button "For Business" [ref=e108] [cursor=pointer]:
+                      - img [ref=e110]
+                      - generic [ref=e113]:
+                        - text: For Business
+                        - img [ref=e114]
+              - link "Try Premium for $0" [ref=e117] [cursor=pointer]:
+                - /url: https://www.linkedin.com/jobs/view/4397398479/
+                - generic [ref=e118]:
+                  - img [ref=e119]
+                  - paragraph [ref=e125]: Try Premium for $0
+      - generic [ref=e127]:
+        - toolbar
+        - main [ref=e128]:
+          - generic [ref=e130]:
+            - region "Primary content" [ref=e131]:
+              - generic [ref=e134]:
+                - generic [ref=e139]:
+                  - generic [ref=e140]:
+                    - generic [ref=e141]:
+                      - link "Company, DataAnnotation." [ref=e143] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/dataannotationtech/life/
+                        - generic "Company, DataAnnotation." [ref=e144]:
+                          - figure [ref=e145]:
+                            - img "Company logo for, DataAnnotation." [ref=e146]
+                          - paragraph [ref=e147]:
+                            - link "DataAnnotation" [ref=e148]:
+                              - /url: https://www.linkedin.com/company/dataannotationtech/life/
+                      - button "More options" [ref=e149] [cursor=pointer]:
+                        - img [ref=e151]
+                    - paragraph [ref=e154]: Full Stack Engineer - AI Trainer
+                    - paragraph [ref=e155]:
+                      - text: Washington, United States · Reposted 2 weeks ago ·
+                      - strong [ref=e157]: 1 person clicked apply
+                    - paragraph [ref=e159]:
+                      - generic [ref=e160]: Promoted by hirer · Responses managed off LinkedIn
+                  - generic [ref=e161]:
+                    - link "Remote" [ref=e163] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4397398479/
+                      - generic [ref=e165]: Remote
+                    - link "Full-time" [ref=e167] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4397398479/
+                      - generic [ref=e169]: Full-time
+                  - generic [ref=e174]:
+                    - link "Apply on company website" [ref=e176] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fapp%2Edataannotation%2Etech%2Fworker_signup%3Fprojects%3DPROG_SA%26worker_src%3DL%26utm_source%3Dlinkedin%26utm_medium%3Dlisting%26utm_campaign%3Dcoder_swe%26utm_adgroup%3Dfull_stack_engineer_ai_trainer%26utm_content%3Dusa%26jt%3DFull%2520Stack%2520Engineer%2520-%2520AI%2520Trainer&urlhash=emln&mt=Ycl-HsDhxhYrHiwwpjQmP_b43a8ruP2Tq0VVv38oMoP8yWPwzACMGrmYXuvFDpMTSiC4szXpnKceEmR6lYZgMenETu6p&isSdui=true
+                      - generic [ref=e177]:
+                        - img [ref=e178]
+                        - generic [ref=e180]: Apply
+                    - button "Save the job" [ref=e182] [cursor=pointer]:
+                      - generic [ref=e184]: Save
+                - generic [ref=e185]:
+                  - generic [ref=e190]:
+                    - heading "Use AI to assess how you fit" [level=2] [ref=e192]
+                    - paragraph [ref=e195]:
+                      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                      - link "Try Premium for $0" [ref=e196] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=nKsM3jLjTZGyvhhym3113Q%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                    - list [ref=e203]:
+                      - listitem [ref=e204]:
+                        - link "Show match details" [ref=e206] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A273d3ae0195ea2174943aab4d1970aa99f01c6ea383f0c8017e55a0ea2013afc%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A273d3ae0195ea2174943aab4d1970aa99f01c6ea383f0c8017e55a0ea2013afc&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=oYklSoRFRZ26X60vovHCsQ%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2CjobPostingId%7E%3A4397398479%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4397398479
+                          - generic [ref=e207]:
+                            - img [ref=e208]
+                            - paragraph [ref=e210]: Show match details
+                      - listitem [ref=e211]:
+                        - link "Tailor my resume" [ref=e213] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A273d3ae0195ea2174943aab4d1970aa99f01c6ea383f0c8017e55a0ea2013afc%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A273d3ae0195ea2174943aab4d1970aa99f01c6ea383f0c8017e55a0ea2013afc&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=G%2BFnmr0ZSzuZuwoahbz9Xw%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2CjobPostingId%7E%3A4397398479%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4397398479
+                          - generic [ref=e214]:
+                            - img [ref=e215]
+                            - paragraph [ref=e217]: Tailor my resume
+                      - listitem [ref=e218]:
+                        - link "Help me stand out" [ref=e220] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A273d3ae0195ea2174943aab4d1970aa99f01c6ea383f0c8017e55a0ea2013afc%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A273d3ae0195ea2174943aab4d1970aa99f01c6ea383f0c8017e55a0ea2013afc&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=jyk92d1fSYSSPfA%2F5p5XRQ%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2CjobPostingId%7E%3A4397398479%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4397398479
+                          - generic [ref=e221]:
+                            - img [ref=e222]
+                            - paragraph [ref=e224]: Help me stand out
+                  - generic [ref=e228]:
+                    - heading "People you can reach out to" [level=2] [ref=e229]
+                    - generic [ref=e230]:
+                      - figure [ref=e231]
+                      - paragraph [ref=e233]: School alumni from Bellevue College
+                      - link "Show all" [ref=e235] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/view/4397398479/
+                        - generic [ref=e237]: Show all
+                  - generic [ref=e243]:
+                    - heading "About the job" [level=2] [ref=e245]
+                    - paragraph [ref=e246]:
+                      - generic [ref=e247]:
+                        - text: Join the DataAnnotation team and contribute to developing cutting-edge AI systems, while enjoying the flexibility of remote work and setting your own schedule.
+                        - text: We are looking for proficient programmers to help advance AI development. As a member of DataAnnotation’s coding team, you’ll be part of a growing community of over 100,000 professionals — including front-end, back-end, full-stack, machine learning, and other engineers — who are driving real-world impact in AI development.
+                        - text: "Our platform offers an engaging blend of flexibility and challenge: you’ll work closely with state-of the art AI models to take on programming tasks that include creating and solving challenging coding problems, building beautiful apps with rich functionality, and synthesizing insights through data analysis and visualization. Your work directly contributes to refining intelligent systems that learn, adapt, and evolve. Some team members fit this work alongside a full-time role, while others treat it as their primary focus, choosing projects and schedules that align with their availability and goals."
+                        - text: To get started, once you sign up for an account, you'll take a short assessment (this serves as our version of an interview). If you pass that assessment, you’ll receive an email confirmation, and paid work will become available to you through our platform.
+                        - strong [ref=e248]: Benefits
+                        - list [ref=e249]:
+                          - listitem [ref=e250]: "Fully remote: work from anywhere in the US, Canada, UK, Ireland, Australia, and New Zealand."
+                          - listitem [ref=e251]: "Flexible schedule: choose which projects you take on and when you work."
+                          - listitem [ref=e252]: "Competitive pay: projects are paid hourly, starting at $50-$100+/hr. Opportunities for higher-paying projects are available with strong performance."
+                          - listitem [ref=e253]: "Impact: help shape the future of AI technologies."
+                        - strong [ref=e254]: Responsibilities
+                        - list [ref=e255]:
+                          - listitem [ref=e256]: Design and solve diverse coding problems used to train AI systems with an emphasis on Android development.
+                          - listitem [ref=e257]: Write clear, high-quality code snippets and detailed explanations.
+                          - listitem [ref=e258]: Evaluate AI-generated code for accuracy, performance, and clarity.
+                          - listitem [ref=e259]: Provide feedback that directly shapes the next generation of AI models.
+                        - strong [ref=e260]: Qualifications
+                        - list [ref=e261]:
+                          - listitem [ref=e262]: Fluency in English (native or bilingual level).
+                          - listitem [ref=e263]: "Preferred experience in Kotlin. Proficiency in at least one of other the following programming languages or frameworks: JavaScript, TypeScript, Python, C, C#, C++, React, Go, Java, or Swift."
+                          - listitem [ref=e264]: Excellent writing and grammar skills.
+                          - listitem [ref=e265]: A bachelor’s degree (completed or in progress).
+                          - listitem [ref=e266]: Previous experience as a Software Developer, Coder, Software Engineer, or Programmer is preferred.
+                        - text: "Note: Payment is made via PayPal. We will never ask for any money from you. PayPal will handle any currency conversions from USD. This job is only available to those in the US, Canada, UK, Ireland, Australia, and New Zealand. Those located outside of these countries will not see work or assessments available on our site at this time."
+                        - text: "#SWE"
+                        - button:
+                          - generic [ref=e268] [cursor=pointer]: … more
+                  - generic [ref=e273]:
+                    - heading "Set alert for similar jobs" [level=2] [ref=e274]
+                    - generic [ref=e275]:
+                      - paragraph [ref=e276]: Full Stack Engineer, Washington, United States
+                      - switch "Tap to toggle setting" [ref=e277] [cursor=pointer]:
+                        - generic [ref=e278]:
+                          - generic:
+                            - paragraph
+                          - generic [ref=e279]:
+                            - generic [ref=e280]: "Off"
+                            - generic [ref=e281]:
+                              - switch
+                  - generic [ref=e291]:
+                    - paragraph [ref=e293]: Job search faster with Premium
+                    - paragraph [ref=e294]: Access company insights like strategic priorities, headcount trends, and more
+                    - generic [ref=e295]:
+                      - figure [ref=e296]
+                      - figure [ref=e297]
+                      - figure [ref=e298]
+                      - paragraph [ref=e299]: Millions of members use Premium
+                    - link "Try Premium for $0" [ref=e300] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajdp_aiq_company_insights_static%3AJob+Seeker%3AIn-Product&utype=job&referenceId=B8Ez4%2F84Sv2hBrOYfQDxTg%3D%3D&isSS=false&upsellSlotId=JDP_AIQ_COMPANY_INSIGHTS_STATIC
+                      - generic [ref=e302]: Try Premium for $0
+                    - paragraph [ref=e303]: 1-month free trial with 24/7 support. Easy to cancel. We’ll remind you 7 days before your trial ends.
+                  - generic [ref=e307]:
+                    - generic [ref=e308]:
+                      - heading "About the company" [level=2] [ref=e310]
+                      - generic [ref=e311]:
+                        - generic [ref=e312]:
+                          - link "DataAnnotation 360,210 followers" [ref=e313] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/dataannotationtech/life/
+                            - generic [ref=e314]:
+                              - figure [ref=e315]
+                              - generic [ref=e316]:
+                                - paragraph [ref=e319]: DataAnnotation
+                                - paragraph [ref=e321]: 360,210 followers
+                          - button "Follow" [ref=e322] [cursor=pointer]:
+                            - generic [ref=e323]:
+                              - img [ref=e324]
+                              - generic [ref=e326]: Follow
+                        - generic [ref=e327]:
+                          - paragraph [ref=e329]: Software Development
+                          - paragraph [ref=e331]: •
+                          - paragraph [ref=e333]: 5001-10000 employees
+                          - paragraph [ref=e335]: •
+                          - paragraph [ref=e337]: 10,941 on LinkedIn
+                        - paragraph [ref=e338]:
+                          - generic [ref=e339]: Welcome to DataAnnotation! We pay smart folks to train AI. We offer a remote, flexible work model- you choose your own hours and get to work when you want, whenever you want. Apply now through our open Job Listings.
+                    - link "Show more" [ref=e340] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/dataannotationtech/
+                      - generic [ref=e341]:
+                        - img [ref=e342]
+                        - generic [ref=e344]: Show more
+                  - generic [ref=e347]:
+                    - heading "More jobs" [level=2] [ref=e348]
+                    - generic [ref=e349]:
+                      - link "Techtorch United States (Remote) Promoted · Posted 2 days ago" [ref=e351] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=7wACZrGxhRbPW3XuvrYVQw%3D%3D&currentJobId=4418744822&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4418744822
+                        - generic [ref=e352]:
+                          - generic [ref=e353]:
+                            - figure [ref=e354]
+                            - generic [ref=e358]:
+                              - paragraph [ref=e361]:
+                                - generic [ref=e362]: Full Stack AI + Data Engineer
+                              - paragraph [ref=e365]: Techtorch
+                              - paragraph [ref=e367]: United States (Remote)
+                          - generic [ref=e369]:
+                            - paragraph [ref=e370]: Promoted
+                            - paragraph [ref=e371]: ·
+                            - paragraph [ref=e372]:
+                              - generic [ref=e373]: Posted 2 days ago
+                              - text: 2 days ago
+                      - link "FullStack Labs United States (Remote) Vision, 401(k) Promoted · Posted 1 week ago" [ref=e375] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=0PqpeFN2%2Bs%2FgHBZin%2FOv9Q%3D%3D&currentJobId=4417405583&eBP=CwEAAAGejufjC00NbiW2g725N3v_VjF9KAc-rDAL40aPbeDOf7FoBP-TucBXJSJbqidInot2jQcBeJwupHEkPWo91JJB3Dk05u4oXnpP7zhOs0EFqpJUQC4o-B3xMx3mrGjdpcOQgftHak4fwRzC-k-BxXPtXjCvyF1_mQj9hpKofpAaXGck4MQBPJkgxhK8afaenmEZbJwytpHKeLfsOGUJzhYgMQJN3UkM2Dd_2jDiUOQxFYCEBQIZTYNNWx6qgERUf8XNJv9WCLR8tjRGSCdkD7OaX-nMzsFcuMt58JhvMCp-RF88UfVDE0j1oyTSz3dDxeL6ePtIu8kgTTGpozgNXoThY7eEul7unExFOk3UzKhiWNtPr-CneepgdoMV9OjRuHyod8zb-Pf8NKpbNbv--KyFJL8bALRa10EhkQVCo3Tgudroz3ANtHK1sJfujsK9pZml8eZ3o5AaKFQ0lb0CME2kA-Grsh2SLfMeH7eGyWn3Va6-EqUY&originToLandingJobPostings=4417405583
+                        - generic [ref=e376]:
+                          - generic [ref=e377]:
+                            - figure [ref=e378]
+                            - generic [ref=e379]:
+                              - generic [ref=e382]:
+                                - paragraph [ref=e385]:
+                                  - generic [ref=e386]: Full Stack AI Engineer (Agentic Systems) - Remote - USA
+                                - paragraph [ref=e389]: FullStack Labs
+                                - paragraph [ref=e391]: United States (Remote)
+                              - paragraph [ref=e395]: Vision, 401(k)
+                          - generic [ref=e396]:
+                            - paragraph [ref=e397]: Promoted
+                            - paragraph [ref=e398]: ·
+                            - paragraph [ref=e399]:
+                              - generic [ref=e400]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Blackboard United States (Remote) Promoted · Posted 2 weeks ago" [ref=e402] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=JxOnNby9TTkz2s8MhZ3B%2Bg%3D%3D&currentJobId=4384500077&eBP=CwEAAAGejufjC1BTPCB6kJrqelfy4a9upw9SllVhr8CRLb3m-NVN8DJbZcAuj1axNu62bapT1kPOnsHo4tTjQYfsqY-kQfDDcx5QbvePjlVvS97m4K8RvJjj_KZ59P2NKDHJlSFZ5vuoTVgOEppJlhRjTqIVUvGfSYXwFVlfwoZeeQN6ex6Y62MkUPs3BTwgOBjndja7P-8pCUH70jRbUJ3-v1KkEMwEOlcsstYQdfoLndJ8yx45-n86pckJhMdMOkpbltV8ruOGxs8pU2rXunSFU-z6SebG9NhOedXh8i8DRMoR_XD3-DRXVjwU2mh-QKsUdy3NUBN8Oc5N6clMEfpmN67BjVpsYQf9Z8MYZfXktoxFixNlo83FtQPaxeDYrDfWykMfrf9Q7ZYk0zf68O_mAO_Mt0ih_weIwJT3KO-jpFrQ7GJH3rl50g2K3NDTqJsBX1D0-a06HsfaLq_GvlNd-dlUklIdDR2Ric3hz1wT-aJVo3hz2cUjF_A&originToLandingJobPostings=4384500077
+                        - generic [ref=e403]:
+                          - generic [ref=e404]:
+                            - figure [ref=e405]
+                            - generic [ref=e409]:
+                              - paragraph [ref=e412]:
+                                - generic [ref=e415]:
+                                  - text: AI Product Engineer
+                                  - img [ref=e417]
+                              - paragraph [ref=e420]: Blackboard
+                              - paragraph [ref=e422]: United States (Remote)
+                          - generic [ref=e424]:
+                            - paragraph [ref=e425]: Promoted
+                            - paragraph [ref=e426]: ·
+                            - paragraph [ref=e427]:
+                              - generic [ref=e428]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Greystar United States (Remote) 401(k), +1 benefit 1 company alumni works here Promoted · Posted 2 weeks ago" [ref=e430] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=V3EnHvUomQInumeMgI0Kxg%3D%3D&currentJobId=4380470674&eBP=CwEAAAGejufjC3iQFSAUVIzuWLCIAuq1dgrmH3MDBU8zcLDRwIqlek6i9AT62of36GYsYvMcyCvO480D9p0Y4802DcG8aXzE4Mea6WN8R-ZWQVRGrebMJNPPJwBNkH5MXJbCgmNfhCp6El1hti4l1ZD-FTEem13C-XDumxj6bK6SP7FgyZpLaXbDru21KSskRx3OoVmK3Le3XfzEARCXZvAF2_Bh8axG8CZSvVqiqSiA6SOPXC98kRh8w-B5CbBSRkZxP4MkjpTYmiP-5RedH1YTKKE0G0XCQ2k97aXmzo1Br6Wt0lvCe8LHAjWH5hiIgke2QEuyYmJ4Alq8VYKADYUJI604IxCHt2zW1iXqquIPSWLDGrDFmF2gsmT69gtTralsAxk1dZN2mr1JE5x2hRQ1ITs4Z3b4Th6hwun59KDOzmAWLSDzmVRgtMt_jq_9V6pnkiIH0gic-yRwaYZMQY7ADUY9wBAyxeckjimtlD7fO6r2D8KtHw&originToLandingJobPostings=4380470674
+                        - generic [ref=e431]:
+                          - generic [ref=e432]:
+                            - figure [ref=e433]
+                            - generic [ref=e434]:
+                              - generic [ref=e437]:
+                                - paragraph [ref=e440]:
+                                  - generic [ref=e443]:
+                                    - text: Full Stack AI Engineer
+                                    - img [ref=e445]
+                                - paragraph [ref=e448]: Greystar
+                                - paragraph [ref=e450]: United States (Remote)
+                              - generic [ref=e451]:
+                                - paragraph [ref=e454]: 401(k), +1 benefit
+                                - generic [ref=e455]:
+                                  - figure [ref=e456]
+                                  - paragraph [ref=e458]: 1 company alumni works here
+                          - generic [ref=e459]:
+                            - paragraph [ref=e460]: Promoted
+                            - paragraph [ref=e461]: ·
+                            - paragraph [ref=e462]:
+                              - generic [ref=e463]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Harnham United States (Remote) $220K/yr - $280K/yr • 4 benefits Actively reviewing applicants Promoted · Posted 2 months ago · Easy Apply" [ref=e465] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=mBjMe%2BUDrl1vz7CneuvUew%3D%3D&currentJobId=4336251489&eBP=CwEAAAGejufjCz_aCodNadH5TBW4U6_avR-La6dey3bSAWfoFCutg8b-kViRqnliN6qFgqAKoV7Hwf35wKLhdlOJBg8hQrTtZ6RWDaPalmSHQUgsjCZlHijnkv0ayBq4YE0xA2LDmBUrorb-5TZtjArv-0uLANeFMf7GkTef0osa7DyEfSiU-mDZscng01lHfYNoRy6Xa3DAS4Jir6jbsyFn3-O6uvJ32QgzqyJv1dFXHJtfdMBi0t-ONPiqIJDIntsXhyVvfwSZrHYJ5phHiOlJ5Dblqv3BWpy_wjBhBdIMAQ9b_K_SvkKubyJas09H_gdBusmMeGWzZc8zO7RPFSfeuPDY2l3aP048B182T8pgzIdIGM3XN-7D_Y2O4mDP6DkF0GYXwx5_TR1oQ-M33AyC1plRXmIh-uh47rZ3GLkpZ7r9TP4Rj_75mnzV2PGkFblD1cBEGgrlFHW55vuXKJyKTLLQvqCqrLibBFEedeEUNadX9HoSKjSL8ZkoAg&originToLandingJobPostings=4336251489
+                        - generic [ref=e466]:
+                          - generic [ref=e467]:
+                            - figure [ref=e468]
+                            - generic [ref=e469]:
+                              - generic [ref=e472]:
+                                - paragraph [ref=e475]:
+                                  - generic [ref=e478]:
+                                    - text: Senior AI Full Stack Engineer
+                                    - img [ref=e480]
+                                - paragraph [ref=e483]: Harnham
+                                - paragraph [ref=e485]: United States (Remote)
+                              - generic [ref=e486]:
+                                - generic [ref=e487]:
+                                  - paragraph [ref=e489]: $220K/yr - $280K/yr
+                                  - paragraph [ref=e491]: •
+                                  - paragraph [ref=e493]: 4 benefits
+                                - generic [ref=e494]:
+                                  - img [ref=e495]
+                                  - paragraph [ref=e499]: Actively reviewing applicants
+                          - generic [ref=e500]:
+                            - paragraph [ref=e501]: Promoted
+                            - paragraph [ref=e502]: ·
+                            - paragraph [ref=e503]:
+                              - generic [ref=e504]: Posted 2 months ago
+                              - text: 2 months ago
+                            - paragraph [ref=e505]: ·
+                            - paragraph [ref=e506]:
+                              - img [ref=e508]
+                              - text: Easy Apply
+                      - link "Netflix United States (Remote) 401(k) benefit 1 company alumni works here Promoted · Posted 2 weeks ago" [ref=e511] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=o3JVB4r2XcHjcFSpnHobFw%3D%3D&currentJobId=4347685563&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4347685563
+                        - generic [ref=e512]:
+                          - generic [ref=e513]:
+                            - figure [ref=e514]
+                            - generic [ref=e515]:
+                              - generic [ref=e518]:
+                                - paragraph [ref=e521]:
+                                  - generic [ref=e524]:
+                                    - text: Full-Stack Engineer 5 – AI Insights & Visualizations, AI Platform
+                                    - img [ref=e526]
+                                - paragraph [ref=e529]: Netflix
+                                - paragraph [ref=e531]: United States (Remote)
+                              - generic [ref=e532]:
+                                - paragraph [ref=e535]: 401(k) benefit
+                                - generic [ref=e536]:
+                                  - figure [ref=e537]
+                                  - paragraph [ref=e539]: 1 company alumni works here
+                          - generic [ref=e540]:
+                            - paragraph [ref=e541]: Promoted
+                            - paragraph [ref=e542]: ·
+                            - paragraph [ref=e543]:
+                              - generic [ref=e544]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Microsoft United States (Remote) 79 company alumni work here Promoted · Posted 1 week ago" [ref=e546] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=PUrTwJbgMIPLnZhxO0q2Lg%3D%3D&currentJobId=4387936930&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4387936930
+                        - generic [ref=e547]:
+                          - generic [ref=e548]:
+                            - figure [ref=e549]
+                            - generic [ref=e550]:
+                              - generic [ref=e553]:
+                                - paragraph [ref=e556]:
+                                  - generic [ref=e559]:
+                                    - text: Full Stack ML Efficiency & Observability
+                                    - img [ref=e561]
+                                - paragraph [ref=e564]: Microsoft
+                                - paragraph [ref=e566]: United States (Remote)
+                              - generic [ref=e568]:
+                                - figure [ref=e569]
+                                - paragraph [ref=e571]: 79 company alumni work here
+                          - generic [ref=e572]:
+                            - paragraph [ref=e573]: Promoted
+                            - paragraph [ref=e574]: ·
+                            - paragraph [ref=e575]:
+                              - generic [ref=e576]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Terac United States (Remote) Promoted · Posted 1 week ago" [ref=e578] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=cTRfVuPgdeL7pP9l8cIoRw%3D%3D&currentJobId=4416351828&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4416351828
+                        - generic [ref=e579]:
+                          - generic [ref=e580]:
+                            - figure [ref=e581]
+                            - generic [ref=e585]:
+                              - paragraph [ref=e588]:
+                                - generic [ref=e591]:
+                                  - text: Software Engineer - AI Training Contractor
+                                  - img [ref=e593]
+                              - paragraph [ref=e596]: Terac
+                              - paragraph [ref=e598]: United States (Remote)
+                          - generic [ref=e600]:
+                            - paragraph [ref=e601]: Promoted
+                            - paragraph [ref=e602]: ·
+                            - paragraph [ref=e603]:
+                              - generic [ref=e604]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "Data Annotation Washington, United States (Remote) 2 company alumni work here Promoted · Posted 2 weeks ago" [ref=e606] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=4aP5pX0v%2BqOLzHiDKDSkzw%3D%3D&currentJobId=4397391820&eBP=CwEAAAGejufjC0hO9F5MH_Lm9w7LPyjysnfzI34xw_VmyCLC5bGJLqeuKOprgflhLe1Zncearckove2u8Mlixa_b75mirVGzfAdaCg9mkyPt_KUKazkxl483LlcpuC2QCrnnbHHiWt9QqP1Ixe_HDqFwVDF4lf9HTl40_dB0RR3yTiusyCIv_gAS0fNWVpXC-3EJhpgH3N31q64blZXWsd2mVIfTy-ipIUmrlOas6u1bviKZDOhZiKOfbBarTljKHMwxfKHS1Nsr3dyeKodo90kbuXU8lwHm-ftdaZ-j95C-pNTnbfMf6T0c5itCUwTXpqT4erOTiooxW-OQWNrDJOgBxYnFRDUAssXKHSttbC8wlE5XoaAcQSkul_iyEjLPrJsg9Sme-OnOV_yl6YVW4U1c_wUqjFobi3S57teUkKmOcSgaCiiYU0HFbfJkIX_0CzQDqqlMerxkDOaaVwZTEQEdQzmPzPcSvo9FyVnC5yBPcQ&originToLandingJobPostings=4397391820
+                        - generic [ref=e607]:
+                          - generic [ref=e608]:
+                            - figure [ref=e609]
+                            - generic [ref=e610]:
+                              - generic [ref=e613]:
+                                - paragraph [ref=e616]:
+                                  - generic [ref=e617]: SDLC Engineer - AI Trainer
+                                - paragraph [ref=e620]: Data Annotation
+                                - paragraph [ref=e622]: Washington, United States (Remote)
+                              - generic [ref=e624]:
+                                - figure [ref=e625]
+                                - paragraph [ref=e627]: 2 company alumni work here
+                          - generic [ref=e628]:
+                            - paragraph [ref=e629]: Promoted
+                            - paragraph [ref=e630]: ·
+                            - paragraph [ref=e631]:
+                              - generic [ref=e632]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Data Annotation Washington, United States (Remote) 2 company alumni work here Promoted · Posted 2 weeks ago" [ref=e634] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=YmVAfIop%2BjzgnGDxFHPZJw%3D%3D&currentJobId=4397396642&eBP=CwEAAAGejufjC78W_Ovcq_rGVPSRx_2M9er6zAE6GUXTi8Er2ETb_WiOf_6546KhyvMCTI1Vw3W10fxqT73iWwT1kOECA-lsR0c1Ns42l1zpxYEsL8SI8ESKoTOyAgEJ0oYIJtu_7gSeTxOJP7QPyDVtaF-L5pO16cCV05tEtKNv4J-yDs6tY_tmmRtUdBuVsD3f4yj4VirURMgF5wn_XqnX29MTx7vWnAibgPfRYAms4OCUlFoKdOsfg4-wiS6IwGsdwTIaDiNW9xdFST4akC_UN7Wj3oPYaUziTJERCJ6FV3zJqBwmkGDxrQGSsZ4wZKsiadL_484o75XpbkXvRrZqnBwZeQaMREW2ylmQbNR2O04Vg5E84bgbILRSN8hm9SM49-CgPzzbnhrwJ39lZ7Ztbx2e_grd_a0yuU8zJmXwoq2i5PTvfKCi9vCUTAqvk9LKmjESddksz2KNYTwSMOBE1_uoIUh3iG-7e5d0aYk7zSe-mMA&originToLandingJobPostings=4397396642
+                        - generic [ref=e635]:
+                          - generic [ref=e636]:
+                            - figure [ref=e637]
+                            - generic [ref=e638]:
+                              - generic [ref=e641]:
+                                - paragraph [ref=e644]:
+                                  - generic [ref=e645]: Contract Software Engineer - AI Trainer
+                                - paragraph [ref=e648]: Data Annotation
+                                - paragraph [ref=e650]: Washington, United States (Remote)
+                              - generic [ref=e652]:
+                                - figure [ref=e653]
+                                - paragraph [ref=e655]: 2 company alumni work here
+                          - generic [ref=e656]:
+                            - paragraph [ref=e657]: Promoted
+                            - paragraph [ref=e658]: ·
+                            - paragraph [ref=e659]:
+                              - generic [ref=e660]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Harnham United States (Remote) $125K/yr - $140K/yr • 3 benefits Actively reviewing applicants Promoted · Posted 6 months ago · Easy Apply" [ref=e662] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=UAwp7zAKapaqEzZf%2FzItDg%3D%3D&currentJobId=4332324859&eBP=CwEAAAGejufjC5nw3RkJ-Q_nrV29UoLGM01K19OuHnYnOCdjMusRFsVGlSgFkJlG6j40WcCX-ak6uL4J17ZSkp7BA4dSp6yE5r6prkIjyPEOyxLU_pQlNavWf6S6iGNSPrJurDLrixhub4-3NrooY8BOy9WZ72q7Vffe3huEXPT0Xd3mmSj1hXSTnqsrtSSwiwE9stlgyrI1No1Lla6dcIAZ5RvQ6UqAqIU9bVb7twW_e6GZS7dWqfpQtd9hKmThGSAbyu0Qlz46g3zQSyo78Ljmx0X8zr8j-hUfjCcZfGWPcsS5iWIGYzGQXW37WRd0_toa9oKlpUEAVjICAMe1hPOWRKf0WO_DM93wBm-Ti32LwsvGIl-5zJwyw3Kn_ZIXWiV1IPnQ3dxgUweeEJrrxdYQZzkEpCAYTVCuwoZg3HaSh-Is4vx0lQqFUWc72-tZ4m22gLYGp_NI-x_XsXXXaAa7nsVV97qKG0XlApoTbFz45wGbd6w&originToLandingJobPostings=4332324859
+                        - generic [ref=e663]:
+                          - generic [ref=e664]:
+                            - figure [ref=e665]
+                            - generic [ref=e666]:
+                              - generic [ref=e669]:
+                                - paragraph [ref=e672]:
+                                  - generic [ref=e675]:
+                                    - text: Senior AI Software Engineer
+                                    - img [ref=e677]
+                                - paragraph [ref=e680]: Harnham
+                                - paragraph [ref=e682]: United States (Remote)
+                              - generic [ref=e683]:
+                                - generic [ref=e684]:
+                                  - paragraph [ref=e686]: $125K/yr - $140K/yr
+                                  - paragraph [ref=e688]: •
+                                  - paragraph [ref=e690]: 3 benefits
+                                - generic [ref=e691]:
+                                  - img [ref=e692]
+                                  - paragraph [ref=e696]: Actively reviewing applicants
+                          - generic [ref=e697]:
+                            - paragraph [ref=e698]: Promoted
+                            - paragraph [ref=e699]: ·
+                            - paragraph [ref=e700]:
+                              - generic [ref=e701]: Posted 6 months ago
+                              - text: 6 months ago
+                            - paragraph [ref=e702]: ·
+                            - paragraph [ref=e703]:
+                              - img [ref=e705]
+                              - text: Easy Apply
+                      - link "Lazer Technologies United States (Remote) 401(k) benefit Promoted · Posted 2 weeks ago" [ref=e708] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&trackingId=KXZg43vF7lS%2FxsXZt7ArRA%3D%3D&currentJobId=4230118097&eBP=CwEAAAGejufjC5sVQxDi39J5vVWwIYeQlhrSqDwfsbx_0CSFFg_JEG8Jf9WI8f8BQNUtnyMf2Hm8y7mJYROCcM1Hecvy-Gyt8N0x7JOXD4Tf1OlWtR5eFyLiUXcQiTCQSJDXwonq0nh3KXZg1-es9mbmblC0kLpsQ0TCFbgeJdmQ65lkw1jwLNp5iw9_cyHjz3Zrm4t-3x_fe6xoVRNyEtCveDUnpgstyubTOlvcz4xGLdecwUmBQGNsIvfCL14WTb8Ro1ZjZQrPCJH2ru3VQC0RRPFNrKeGmedBCEdVgtJwCwHy-R78Y-VWUwYWMOz_KskHgirbHBm8Oh84gORTilT9ly2XV3lCc2FxFtZYHWpZa58CTxZl7lg2GV6jNMCPkBY8lbKdadEAbMc_z9bJ-9ZeSQaK5BjnqTKiq0N-MeS4g6rxpyoXNLKjyK75WoFWCmZuj82sNYMmAbpUoO-kFgVtN1cCWdG_lRjh-gfsLxbvxqx4VNP6g6vO&originToLandingJobPostings=4230118097
+                        - generic [ref=e709]:
+                          - generic [ref=e710]:
+                            - figure [ref=e711]
+                            - generic [ref=e712]:
+                              - generic [ref=e715]:
+                                - paragraph [ref=e718]:
+                                  - generic [ref=e721]:
+                                    - text: Full Stack Engineer, Agentic AI
+                                    - img [ref=e723]
+                                - paragraph [ref=e726]: Lazer Technologies
+                                - paragraph [ref=e728]: United States (Remote)
+                              - paragraph [ref=e732]: 401(k) benefit
+                          - generic [ref=e733]:
+                            - paragraph [ref=e734]: Promoted
+                            - paragraph [ref=e735]: ·
+                            - paragraph [ref=e736]:
+                              - generic [ref=e737]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                    - link "See more jobs like this" [ref=e738] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4397398479&currentJobId=4397398479
+                      - generic [ref=e739]:
+                        - img [ref=e740]
+                        - generic [ref=e742]: See more jobs like this
+            - complementary "Aside" [ref=e743]:
+              - generic [ref=e746]:
+                - paragraph [ref=e747]: Can’t find top talent?
+                - link "Post a job" [ref=e748] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/talent/job-posting-redirect/?trk=flagship3_job_detail
+                  - generic [ref=e750]: Post a job
+            - generic "Footer" [ref=e751]:
+              - generic [ref=e755]:
+                - generic [ref=e756]:
+                  - navigation [ref=e757]:
+                    - link "About" [ref=e758] [cursor=pointer]:
+                      - /url: https://about.linkedin.com/
+                      - paragraph [ref=e759]: About
+                    - link "Accessibility" [ref=e760] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/accessibility/
+                      - paragraph [ref=e761]: Accessibility
+                    - link "Talent Solutions" [ref=e762] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                      - paragraph [ref=e763]: Talent Solutions
+                    - link "Community Guidelines" [ref=e764] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/legal/professional-community-policies/
+                      - paragraph [ref=e765]: Community Guidelines
+                    - link "Careers" [ref=e766] [cursor=pointer]:
+                      - /url: https://careers.linkedin.com/
+                      - paragraph [ref=e767]: Careers
+                    - link "Marketing Solutions" [ref=e768] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/advertise?trk=n_nav_lms_f&src=li-footer
+                      - paragraph [ref=e769]: Marketing Solutions
+                    - button "Privacy & Terms" [ref=e770] [cursor=pointer]:
+                      - generic [ref=e771]:
+                        - paragraph [ref=e772]: Privacy & Terms
+                        - img [ref=e773]
+                    - link "Ad Choices" [ref=e775] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+                      - paragraph [ref=e776]: Ad Choices
+                    - link "Advertising" [ref=e777] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+                      - paragraph [ref=e778]: Advertising
+                    - link "Sales Solutions" [ref=e779] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                      - paragraph [ref=e780]: Sales Solutions
+                    - link "Mobile" [ref=e781] [cursor=pointer]:
+                      - /url: https://mobile.linkedin.com/
+                      - paragraph [ref=e782]: Mobile
+                    - link "Small Business" [ref=e783] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/grow?src=li-footer
+                      - paragraph [ref=e784]: Small Business
+                    - link "Safety Center" [ref=e785] [cursor=pointer]:
+                      - /url: https://safety.linkedin.com/
+                      - paragraph [ref=e786]: Safety Center
+                  - paragraph [ref=e788]: LinkedIn Corporation © 2026
+                - generic [ref=e789]:
+                  - list [ref=e790]:
+                    - listitem [ref=e791]:
+                      - generic [ref=e792]:
+                        - img [ref=e793]
+                        - generic [ref=e795]:
+                          - link "Questions?" [ref=e796] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/
+                            - paragraph [ref=e797]: Questions?
+                          - paragraph [ref=e798]: Visit our Help Center.
+                    - listitem [ref=e799]:
+                      - generic [ref=e800]:
+                        - img [ref=e801]
+                        - generic [ref=e803]:
+                          - link "Manage your account and privacy" [ref=e804] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/mypreferences/d/
+                            - paragraph [ref=e805]: Manage your account and privacy
+                          - paragraph [ref=e806]: Go to your Settings.
+                    - listitem [ref=e807]:
+                      - generic [ref=e808]:
+                        - img [ref=e809]
+                        - generic [ref=e811]:
+                          - link "Recommendation transparency" [ref=e812] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+                            - paragraph [ref=e813]: Recommendation transparency
+                          - paragraph [ref=e814]: Learn more about Recommended Content.
+                  - generic [ref=e816]:
+                    - paragraph [ref=e818]: Select language
+                    - generic [ref=e819]:
+                      - combobox "Select language" [ref=e820] [cursor=pointer]:
+                        - option "العربية (Arabic)"
+                        - option "বাংলা (Bangla)"
+                        - option "Čeština (Czech)"
+                        - option "Dansk (Danish)"
+                        - option "Deutsch (German)"
+                        - option "Ελληνικά (Greek)"
+                        - option "English (English)" [selected]
+                        - option "Español (Spanish)"
+                        - option "فارسی (Persian)"
+                        - option "Suomi (Finnish)"
+                        - option "Français (French)"
+                        - option "हिंदी (Hindi)"
+                        - option "Magyar (Hungarian)"
+                        - option "Bahasa Indonesia (Indonesian)"
+                        - option "Italiano (Italian)"
+                        - option "עברית (Hebrew)"
+                        - option "日本語 (Japanese)"
+                        - option "한국어 (Korean)"
+                        - option "मराठी (Marathi)"
+                        - option "Bahasa Malaysia (Malay)"
+                        - option "Nederlands (Dutch)"
+                        - option "Norsk (Norwegian)"
+                        - option "ਪੰਜਾਬੀ (Punjabi)"
+                        - option "Polski (Polish)"
+                        - option "Português (Portuguese)"
+                        - option "Română (Romanian)"
+                        - option "Русский (Russian)"
+                        - option "Svenska (Swedish)"
+                        - option "తెలుగు (Telugu)"
+                        - option "ภาษาไทย (Thai)"
+                        - option "Tagalog (Tagalog)"
+                        - option "Türkçe (Turkish)"
+                        - option "Українська (Ukrainian)"
+                        - option "Tiếng Việt (Vietnamese)"
+                        - option "简体中文 (Chinese (Simplified))"
+                        - option "正體中文 (Chinese (Traditional))"
+                      - img
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - complementary:
+            - generic [ref=e823]:
+              - generic [ref=e825] [cursor=pointer]:
+                - generic [ref=e826]:
+                  - img "Igor Janotti" [ref=e827]
+                  - generic [ref=e829]: Status is online
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e830]:
+                  - generic [ref=e831]:
+                    - generic [ref=e832]: Messaging
+                    - generic [ref=e833]: You are on the messaging overlay. Press enter to open the list of conversations.
+              - generic [ref=e834]:
+                - button "Open messenger dropdown menu" [ref=e836] [cursor=pointer]:
+                  - img "Open messenger dropdown menu" [ref=e837]
+                - button "Compose message" [ref=e840] [cursor=pointer]:
+                  - img [ref=e841]
+                  - generic [ref=e843]: Compose message
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e844] [cursor=pointer]:
+                  - img [ref=e845]
+                  - generic [ref=e847]: You are on the messaging overlay. Press enter to open the list of conversations.
+          - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe [ref=e821]:
+    - generic [active] [ref=f12e12]:
+      - generic:
+        - region "Toast message":
+          - heading "0 notifications total" [level=2] [ref=f12e14]
+          - alert
+      - region [ref=f12e15]
+      - generic [ref=f12e16]:
+        - generic [ref=f12e18]:
+          - button "Skip to search" [ref=f12e19] [cursor=pointer]:
+            - generic [ref=f12e20]: Skip to search
+          - button "Skip to main content" [ref=f12e21] [cursor=pointer]:
+            - generic [ref=f12e22]: Skip to main content
+          - button "Keyboard shortcuts" [ref=f12e23] [cursor=pointer]:
+            - generic [ref=f12e24]: Keyboard shortcuts
+          - button "Close jump menu" [ref=f12e25] [cursor=pointer]:
+            - img [ref=f12e26]
+            - generic [ref=f12e28]: Close jump menu
+        - banner "Global Navigation" [ref=f12e29]:
+          - generic [ref=f12e30]:
+            - link "LinkedIn" [ref=f12e31] [cursor=pointer]:
+              - /url: https://www.linkedin.com/feed/?nis=true
+              - img "LinkedIn" [ref=f12e34]:
+                - img [ref=f12e35]
+            - generic [ref=f12e39]:
+              - combobox "Search" [ref=f12e40]
+              - generic:
+                - img
+            - navigation "Primary Navigation" [ref=f12e41]:
+              - list [ref=f12e42]:
+                - listitem [ref=f12e43]:
+                  - link "new feed updates notifications Home" [ref=f12e44] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/feed/
+                    - generic [ref=f12e45]:
+                      - generic [ref=f12e48]: new feed updates notifications
+                      - img [ref=f12e52]
+                    - generic "Home" [ref=f12e54]
+                - listitem [ref=f12e55]:
+                  - link "My Network" [ref=f12e56] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork/?
+                    - img [ref=f12e60]
+                    - generic "My Network" [ref=f12e62]
+                - listitem [ref=f12e63]:
+                  - link "Jobs" [ref=f12e64] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/?
+                    - img [ref=f12e68]
+                    - generic "Jobs" [ref=f12e70]
+                - listitem [ref=f12e71]:
+                  - link "Messaging" [ref=f12e72] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/?
+                    - img [ref=f12e76]
+                    - generic "Messaging" [ref=f12e78]
+                - listitem [ref=f12e79]:
+                  - link "17 new notifications Notifications" [ref=f12e127] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/?
+                    - generic [ref=f12e128]:
+                      - generic [ref=f12e129]:
+                        - generic [ref=f12e130]: "17"
+                        - generic [ref=f12e131]: 17 new notifications
+                      - img [ref=f12e135]
+                    - generic "Notifications" [ref=f12e86]
+                - listitem [ref=f12e87]:
+                  - button "Igor Janotti Me" [ref=f12e89] [cursor=pointer]:
+                    - img "Igor Janotti" [ref=f12e90]
+                    - generic [ref=f12e91]:
+                      - text: Me
+                      - img [ref=f12e92]
+                - listitem [ref=f12e94]:
+                  - button "For Business" [ref=f12e96] [cursor=pointer]:
+                    - img [ref=f12e100]
+                    - generic "For Business" [ref=f12e102]:
+                      - text: For Business
+                      - img [ref=f12e103]
+                - listitem [ref=f12e105]:
+                  - link "Try Premium for $0" [ref=f12e107] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product&referenceId=w9Vlw8ieR2WxIHNIS36%2B%2BQ%3D%3D&isSS=false&upsellSlotId=NAV_SPOTLIGHT&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4397398479%2F
+                    - generic [ref=f12e108]:
+                      - img [ref=f12e109]
+                      - generic [ref=f12e111]: Try Premium for $0

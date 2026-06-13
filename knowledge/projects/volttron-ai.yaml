@@ -1,0 +1,54 @@
+name: "VOLTTRON AI: Conversational Smart-Grid Control Interface"
+dates: "TODO: add project dates"
+link: "https://github.com/VOLTTRON it not public yet, but will be added if/when it is"
+type: "professional"  # personal, professional, open-source
+experience: "knowledge/experience/pnnl-swe-intern.yaml"  # done during this role
+summary: >-
+  A model-agnostic conversational interface for the VOLTTRON smart-grid platform that enables
+  natural language control of energy systems via an AI tool-calling layer built with Pydantic AI.
+
+tech_stack:
+  languages: ["Python"]
+  frameworks: ["Pydantic AI", "LLMs"]
+  infrastructure: []
+
+contributions:
+  - "Designed the AI tool-calling architecture mapping natural language user requests to VOLTTRON platform operations including agent management, driver control, and configuration"
+  - "Optimized prompt schemas and tool definitions to support both large cloud models and lightweight local models interchangeably"
+  - "Implemented lazy loading, singleton environment management, and cached path resolution for improved reliability and startup performance"
+  - "Built modular tool system covering platform control, configuration management, error analysis, and streaming response handling"
+
+bullets:
+  - "Built a model-agnostic conversational interface for VOLTTRON enabling natural language control of smart-grid systems"
+  - "Designed AI tool-calling system using Pydantic AI to map user requests to platform operations (agents, drivers, configuration)"
+  - "Optimized prompts and tool schemas to support both large cloud models and lightweight local models"
+  - "Implemented lazy loading, singleton environment management, and cached path resolution to improve reliability and performance"
+  - "Developed modular tool system supporting platform control, configuration management, error analysis, and streaming responses"
+
+bullet_variants:
+  technical:
+    - "Built model-agnostic LLM interface for VOLTTRON using Pydantic AI, designing a structured tool-calling layer that maps natural language inputs to typed platform API calls"
+    - "Engineered prompt and tool schema optimization to maintain behavioral consistency across models with vastly different context window and instruction-following capabilities"
+    - "Implemented lazy initialization, singleton environment management, and path caching in Python to reduce startup overhead and improve cross-session reliability"
+    - "Developed modular tool system in Python with separate modules for agent control, configuration management, error analysis, and streaming response handling"
+  impact:
+    - "Enabled natural language control of VOLTTRON smart-grid infrastructure, reducing the expertise barrier for interacting with a complex distributed energy platform"
+    - "Made the interface compatible with both large cloud models and lightweight local models, broadening deployment options without code changes"
+    - "Improved system reliability and responsiveness by implementing lazy loading and caching strategies that reduced redundant environment initialization"
+    - "Expanded platform control surface through a modular tool system covering configuration, diagnostics, and real-time streaming — enabling end-to-end workflows via chat"
+  leadership:
+    - "Sole engineer on VOLTTRON AI project — designed architecture, selected the Pydantic AI framework, and built the full tool-calling system end to end"
+    - "Owned prompt engineering strategy for cross-model compatibility, defining schema constraints and system prompt guidelines supporting both cloud and local LLMs"
+    - "Designed and enforced a modular tool architecture pattern ensuring each capability (control, config, error analysis, streaming) is independently testable and extensible"
+    - "Made independent decisions on performance patterns (lazy loading, singletons, caching) to address real reliability issues encountered during development"
+
+keywords:
+  - "Python"
+  - "Pydantic AI"
+  - "LLMs"
+  - "VOLTTRON"
+  - "Smart Grid"
+  - "AI tool use"
+  - "backend engineer"
+  - "systems programmer"
+  - "AI/ML engineer"

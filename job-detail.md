@@ -1,0 +1,781 @@
+- generic [ref=e2]:
+  - heading "0 notifications" [level=2] [ref=e164]
+  - generic [ref=e165]:
+    - generic:
+      - generic "Skip navigation menu":
+        - generic:
+          - button "Skip to main content" [ref=e166] [cursor=pointer]:
+            - generic [ref=e168]: Skip to main content
+          - button "Close jump menu" [ref=e169] [cursor=pointer]:
+            - img [ref=e1040]
+    - generic [ref=e172]:
+      - banner [ref=e174]:
+        - generic [ref=e177]:
+          - button "LinkedIn" [ref=e1042] [cursor=pointer]:
+            - img "LinkedIn" [ref=e1043]
+          - generic [ref=e180]:
+            - status [ref=e181]
+            - search [ref=e182]:
+              - generic [ref=e183]:
+                - img [ref=e1045]
+                - textbox "Search" [ref=e186]
+          - generic [ref=e188]:
+            - generic [ref=e1050]:
+              - figure [ref=e1051]
+              - figure [ref=e1052]
+              - figure [ref=e1053]
+              - figure [ref=e1054]
+            - navigation [ref=e192]:
+              - list [ref=e193]:
+                - listitem [ref=e194]:
+                  - button "Home, 1 new notification" [ref=e195] [cursor=pointer]:
+                    - img [ref=e197]
+                    - generic [ref=e201]: Home
+                - listitem [ref=e202]:
+                  - link "My Network, 0 new notifications" [ref=e203] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork
+                    - img [ref=e205]
+                    - generic [ref=e208]: My Network
+                - listitem [ref=e209]:
+                  - link "Jobs, 0 new notifications" [ref=e210] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/
+                    - img [ref=e212]
+                    - generic [ref=e215]: Jobs
+                - listitem [ref=e216]:
+                  - link "Messaging, 0 new notifications" [ref=e217] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/
+                    - img [ref=e219]
+                    - generic [ref=e222]: Messaging
+                - listitem [ref=e223]:
+                  - link "Notifications, 8 new notifications" [ref=e224] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/
+                    - generic [ref=e225]:
+                      - img [ref=e226]
+                      - generic [ref=e228]: "8"
+                    - generic [ref=e230]: Notifications
+                - listitem [ref=e231]:
+                  - button "Me" [ref=e232] [cursor=pointer]:
+                    - figure [ref=e234]
+                    - generic [ref=e236]:
+                      - text: Me
+                      - img [ref=e1055]
+            - generic [ref=e239]:
+              - navigation [ref=e240]:
+                - list [ref=e241]:
+                  - listitem [ref=e242]:
+                    - button "For Business" [ref=e243] [cursor=pointer]:
+                      - img [ref=e245]
+                      - generic [ref=e248]:
+                        - text: For Business
+                        - img [ref=e1057]
+              - link "Try Premium for $0" [ref=e251] [cursor=pointer]:
+                - /url: https://www.linkedin.com/jobs/view/4411431750/
+                - generic [ref=e252]:
+                  - img [ref=e1059]
+                  - paragraph [ref=e257]: Try Premium for $0
+      - generic [ref=e259]:
+        - toolbar
+        - main [ref=e260]:
+          - generic [ref=e262]:
+            - region "Primary content" [ref=e263]:
+              - generic [ref=e266]:
+                - generic [ref=e271]:
+                  - generic [ref=e272]:
+                    - generic [ref=e273]:
+                      - link "Company, Accylerate." [ref=e275] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/accylerate/life/
+                        - generic "Company, Accylerate." [ref=e276]:
+                          - figure [ref=e277]:
+                            - img "Company logo for, Accylerate." [ref=e278]
+                          - paragraph [ref=e279]:
+                            - link "Accylerate" [ref=e280]:
+                              - /url: https://www.linkedin.com/company/accylerate/life/
+                      - button "More options" [ref=e281] [cursor=pointer]:
+                        - img [ref=e1062]
+                    - paragraph [ref=e285]: Full Stack Engineer, Data Analytics
+                    - paragraph [ref=e286]: United States · 3 weeks ago · Over 100 people clicked apply
+                    - paragraph [ref=e288]:
+                      - generic [ref=e289]: Responses managed off LinkedIn
+                  - generic [ref=e290]:
+                    - link "Remote" [ref=e292] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4411431750/
+                      - generic [ref=e294]: Remote
+                    - link "Contract" [ref=e296] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/view/4411431750/
+                      - generic [ref=e298]: Contract
+                  - generic [ref=e303]:
+                    - link "Apply on company website" [ref=e305] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww1%2Ejobdiva%2Ecom%2Fportal%2F%3Fa%3D2njdnw1ndyjsjmrvc9usmx7fr77v2709fc5dbcii8unxbe738i63b8os909t7k8s%26SearchString%3D%26StatesString%3D%26source%3Dlinkedin%2Ecom%26id%3D32268038%26compid%3D-1&urlhash=Dr1H&mt=CZMH7GIKKDHqSbMhmNGVXjs7svbafv-yUcog8DN2zjkdCQENxgjyPoaIPq8lkfh2MeBQuTC1vZfcMLcjWpEEMvdTplNh&isSdui=true
+                      - generic [ref=e306]:
+                        - img [ref=e1064]
+                        - generic [ref=e308]: Apply
+                    - button "Save the job" [ref=e310] [cursor=pointer]:
+                      - generic [ref=e312]: Save
+                - generic [ref=e313]:
+                  - generic [ref=e318]:
+                    - heading "Use AI to assess how you fit" [level=2] [ref=e320]
+                    - paragraph [ref=e323]:
+                      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+                      - link "Try Premium for $0" [ref=e324] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=FtvPud87TQ6AmBKsxFY6Yw%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+                    - list [ref=e331]:
+                      - listitem [ref=e332]:
+                        - link "Show match details" [ref=e334] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A0c8f7859edba551aab450e4330a7dc1a16b48b7ae1462a0a3dddd72069f3df77%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A0c8f7859edba551aab450e4330a7dc1a16b48b7ae1462a0a3dddd72069f3df77&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=D5%2BnvafNTs%2BipZ6jFtuDWg%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2CjobPostingId%7E%3A4411431750%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4411431750
+                          - generic [ref=e335]:
+                            - img [ref=e336]
+                            - paragraph [ref=e338]: Show match details
+                      - listitem [ref=e339]:
+                        - link "Tailor my resume" [ref=e341] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A0c8f7859edba551aab450e4330a7dc1a16b48b7ae1462a0a3dddd72069f3df77%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A0c8f7859edba551aab450e4330a7dc1a16b48b7ae1462a0a3dddd72069f3df77&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=1Mx58%2F9iTmqbwXyK%2FkbELw%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2CjobPostingId%7E%3A4411431750%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4411431750
+                          - generic [ref=e342]:
+                            - img [ref=e343]
+                            - paragraph [ref=e345]: Tailor my resume
+                      - listitem [ref=e346]:
+                        - link "Help me stand out" [ref=e348] [cursor=pointer]:
+                          - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A0c8f7859edba551aab450e4330a7dc1a16b48b7ae1462a0a3dddd72069f3df77%7Eurn%3Ali%3AguideJobs%3AACoAAGjDAZIBLj74XeEmCJWLKnK0scmarhxTl9Y&contextUrns=urn%3Ali%3Aguide%3A0c8f7859edba551aab450e4330a7dc1a16b48b7ae1462a0a3dddd72069f3df77&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=VW8kJH9zRMWuTyN0XFvEpQ%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2CjobPostingId%7E%3A4411431750%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4411431750
+                          - generic [ref=e349]:
+                            - img [ref=e350]
+                            - paragraph [ref=e352]: Help me stand out
+                  - generic [ref=e1070]:
+                    - heading "About the job" [level=2] [ref=e1072]
+                    - paragraph [ref=e1073]:
+                      - generic [ref=e1074]:
+                        - strong [ref=e1075]: "Ideal Candidate Profile:"
+                        - text: Seeking a Full Stack Engineer, Data Analytics who will contribute to the design, development, and reliability of enterprise analytics platforms that support mission-critical exam operations. Candidate will help build scalable data architectures, real-time telemetry pipelines, and high-performance reporting systems that operate reliably during peak exam delivery. Candidate bring strong cloud full-stack engineering experience, with hands-on skills across backend services, data platforms, APIs, and front-end analytics applications. Seeking a skilled engineer with experience in AWS event-driven serverless cloud environment; scripting using Python, JavaScript, and solid communication skills and naturally curious about technology and comfortable working on cloud-native solutions end to end—from data ingestion and transformation to secure service layers and intuitive dashboard experiences.
+                        - strong [ref=e1076]: Job Duties & Responsibilities
+                        - strong [ref=e1077]: Software Solutioning & Design (10%)
+                        - text: Develop a strong understanding of customer business processes and exam operations
+                        - text: Collaborate with Lead Engineers and Solution Architects to evaluate feature requests, provide effort estimates, and support sprint planning
+                        - text: Participate in peer code and design reviews to ensure quality and consistency
+                        - strong [ref=e1078]: Design & Implementation (65%)
+                        - text: Contribute to the development and scalability of enterprise analytics platforms supporting mission-critical exam operations
+                        - text: Write code to implement, and maintain cloud-native data architectures, telemetry pipelines, APIs, and reporting systems
+                        - text: Build secure, scalable full-stack solutions across backend services, data platforms, and front-end analytics applications
+                        - text: Implement end-to-end solutions—from data ingestion and transformation to service layers and dashboards
+                        - text: Apply established architectural patterns, automation practices, and observability standards
+                        - text: Ensure systems meet requirements for scalability, data integrity, availability, and reliability
+                        - text: Integrate monitoring, telemetry, and operational readiness into system components
+                        - text: Develop and maintain automated end-to-end and UI testing frameworks using Playwright to ensure application quality and reliability.
+                        - text: Embed monitoring, telemetry, and operational readiness into all platform components
+                        - strong [ref=e1079]: Technical Contribution & Engineering Excellence (15%)
+                        - text: Contribute to solving complex technical problems and improving system design
+                        - text: Support and collaborate with team members to promote best practices in development, testing, and system design
+                        - text: Continuously improve skills across cloud, data, full-stack technologies, and test automation frameworks
+                        - text: Communicate technical approaches, tradeoffs, and solutions clearly to team members and stakeholders
+                        - text: Promote best practices in secure system design, automation, performance optimization, and resilient engineering
+                        - strong [ref=e1080]: Team Operations & Cross-Functional Collaboration (10%)
+                        - text: Partner with product, operations, and security teams to deliver aligned solutions
+                        - text: Support exam readiness through participation in testing, monitoring, and reliability efforts
+                        - text: Contribute to documentation, knowledge sharing, and continuous improvement initiatives
+                        - text: Collaborate with QA and engineering teams to integrate automated into CI/CD pipelines
+                        - text: Foster a culture of ownership, documentation, accountability, and continuous improvement
+                        - strong [ref=e1081]: Required Skills & Experience
+                        - text: 3+ years of experience designing, building, and supporting scalable, cloud-native applications, data pipelines, analytics platforms
+                        - text: 1+ years of experience developing modern front-end applications using TypeScript and React.
+                        - text: Coding/scripting experience with Python, JavaScript, React.js, Node.js
+                        - text: Technical knowledge of Cloud Computing, DevOps, and Microservices
+                        - text: Strong knowledge and experience with distributed cloud infrastructure within AWS
+                        - text: Experience with Backstage, LaunchDarkly, GitHub Actions is a plus
+                        - text: Exceptional analytical, conceptual, and problem-solving abilities
+                        - text: Experience working with AWS resources such as Lambda, SNS, SQS, S3,
+                        - text: Step Functions, EC2, ECS, VPC, IAM, CloudWatch, DynamoDB
+                        - text: Excellent communication and collaboration skills with an ability to present ideas in business-friendly and user-friendly language
+                        - text: Ability to prioritize and execute tasks in a high-pressure environment
+                        - text: Strong hands-on experience with backend technologies such as Node.js (preferably TypeScript) and Python, building APIs and data processing systems
+                        - text: Experience working with data ingestion, transformation, and orchestration pipelines for analytical and operational workloads
+                        - text: Experience in building responsive, secure, and high-performance user interfaces using TypeScript, JavaScript, HTML, and CSS
+                        - text: Familiarity with asynchronous programming and event-driven architectures
+                        - text: Understanding of data modeling and transformation using AWS services such as Glue, Lambda, Redshift, Athena, and S3
+                        - text: Familiarity with ML lifecycle concepts and tools
+                        - text: Experience using Infrastructure as Code tools such as AWS CDK, CloudFormation, Terraform, or AWS CLI
+                        - text: Experience with real-time stream processing and Complex Event Processing (CEP) using Apache Flink or similar technologies is a plus
+                        - text: Experience with automated testing frameworks, specifically Playwright for end-to-end and UI testing
+                        - text: Strong focus on scalability, data integrity, reliability, and quality engineering practices
+                        - text: Good problem-solving, analytical thinking, and communication skills
+                        - strong [ref=e1082]: Preferred Skills
+                        - text: Experience with monitoring and analytics tools such as Grafana, InfluxDB, or similar
+                        - text: Experience with cloud data stores and query engines such as Amazon Redshift, Athena, DynamoDB, Apache Iceberg and S3-based data lakes a plus
+                        - text: Understanding of data modeling and transformation using AWS services such as Glue, Lambda, Redshift, Athena, and S3
+                        - text: Understanding of data isolation, performance segmentation, and secure access in distributed systems
+                        - text: Familiarity with observability and operational strategies in distributed architectures
+                        - text: Experience integrating automated testing frameworks like Playwright into CI/CD pipelines
+                        - button:
+                          - generic [ref=e1084] [cursor=pointer]: … more
+                  - generic [ref=e372]:
+                    - heading "Set alert for similar jobs" [level=2] [ref=e373]
+                    - generic [ref=e374]:
+                      - paragraph [ref=e375]: Full Stack Engineer, United States
+                      - switch "Tap to toggle setting" [ref=e376] [cursor=pointer]:
+                        - generic [ref=e377]:
+                          - generic:
+                            - paragraph
+                          - generic [ref=e378]:
+                            - generic [ref=e379]: "Off"
+                            - generic [ref=e380]:
+                              - switch
+                  - generic [ref=e390]:
+                    - paragraph [ref=e392]: Job search faster with Premium
+                    - paragraph [ref=e393]: Access company insights like strategic priorities, headcount trends, and more
+                    - generic [ref=e394]:
+                      - figure [ref=e395]
+                      - figure [ref=e396]
+                      - figure [ref=e397]
+                      - paragraph [ref=e398]: Millions of members use Premium
+                    - link "Try Premium for $0" [ref=e399] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Ajdp_aiq_company_insights_static%3AJob+Seeker%3AIn-Product&utype=job&referenceId=qF5V9gBRTSOIp9qv1886Sw%3D%3D&isSS=false&upsellSlotId=JDP_AIQ_COMPANY_INSIGHTS_STATIC
+                      - generic [ref=e401]: Try Premium for $0
+                    - paragraph [ref=e402]: 1-month free trial with 24/7 support. Easy to cancel. We’ll remind you 7 days before your trial ends.
+                  - generic [ref=e406]:
+                    - generic [ref=e407]:
+                      - heading "About the company" [level=2] [ref=e409]
+                      - generic [ref=e410]:
+                        - generic [ref=e411]:
+                          - link "Accylerate 6,407 followers" [ref=e412] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/accylerate/life/
+                            - generic [ref=e413]:
+                              - figure [ref=e414]
+                              - generic [ref=e421]:
+                                - paragraph [ref=e424]: Accylerate
+                                - paragraph [ref=e426]: 6,407 followers
+                          - button "Follow" [ref=e427] [cursor=pointer]:
+                            - generic [ref=e428]:
+                              - img [ref=e429]
+                              - generic [ref=e431]: Follow
+                        - generic [ref=e432]:
+                          - paragraph [ref=e434]: IT Services and IT Consulting
+                          - paragraph [ref=e436]: •
+                          - paragraph [ref=e438]: 11-50 employees
+                          - paragraph [ref=e440]: •
+                          - paragraph [ref=e442]: 15 on LinkedIn
+                        - paragraph [ref=e443]:
+                          - generic [ref=e444]:
+                            - text: "Accylerate, LLC. is an agile woman-owned small business navigating a unique niche at the intersection of Government / Non-Profit, technology, and talent. We’re honored to have debuted in the Top 1/3rd of the 2024 Inc. 5000 list of America’s Fastest-Growing Companies, and we are proud to be one of the firms setting the pace for innovation & agility in the GovCon space. Our mission is simple: to help Government Agencies and Non-Profits succeed by pairing emerging technologies with the specialized professionals who bring them to life. We deliver both cutting-edge technology solutions and the specialized talent required to bring them to life. Our expertise spans Digital Modernization, AI, Cloud Architecture, Enterprise & Systems Engineering, Cybersecurity, and Application Development (O&M). Every solution we provide is built to support the unique needs of Govt. Agencies and Non-Profits. Whether it’s modernizing systems, securing data, or scaling operations, we tailor our approach to advance our clients’ mission, not just deploy tools. Our engagements span federal, state & local agencies and Non-Profit organizations. Headquartered in the Washington, D.C. metro area with a nationwide footprint, Accylerate is built on relationships, trust, and impact. We believe that people drive missions forward. Our network of professionals is more than a workforce — it’s a community of innovators, engineers, architects, analysts, and problem-solvers who share a passion for public service and mission impact. By investing in strong relationships and fostering teamwork, we deliver solutions that are secure, scalable, and future-ready. Our goal is to be the most trusted partner at the crossroads of technology and talent — empowering Govt. Agencies, and Non-Profits to modernize, secure, and innovate for the future. We envision a future where every agency has the tools, expertise, and confidence to deliver on its promises to the communities it serves."
+                            - button:
+                              - generic [ref=e446] [cursor=pointer]: … more
+                        - generic [ref=e447]:
+                          - generic [ref=e448]:
+                            - heading "Commitments" [level=3] [ref=e449]
+                            - button "Help" [ref=e450] [cursor=pointer]:
+                              - img [ref=e452]
+                          - generic [ref=e455]:
+                            - paragraph [ref=e456]: Career growth and learning
+                            - paragraph [ref=e457]:
+                              - generic [ref=e458]:
+                                - text: "Our People, Our Promise: We don’t just fill roles — we invest in careers. At Accylerate, you’ll grow alongside a company that has been recognized in the Inc. 5000 list of America’s Fastest-Growing Private Companies (2024, Top Third), with opportunities to shape the future of technology and public service. Your Future Starts Here: If you’re passionate about using technology and talent to drive mission success, we’d love to hear from you!!"
+                                - button:
+                                  - generic [ref=e460] [cursor=pointer]: … more
+                          - link "Learn more" [ref=e461] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/company/accylerate/about/
+                            - generic [ref=e463]: Learn more
+                    - link "Show more" [ref=e464] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/accylerate/
+                      - generic [ref=e465]:
+                        - img [ref=e466]
+                        - generic [ref=e468]: Show more
+                  - generic [ref=e471]:
+                    - heading "More jobs" [level=2] [ref=e472]
+                    - generic [ref=e473]:
+                      - link "Terralytiq United States (Remote) Promoted · Posted 1 month ago" [ref=e475] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=W%2BcfyqcmXrDanCU3yNSuiA%3D%3D&currentJobId=4399229719&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4399229719
+                        - generic [ref=e476]:
+                          - generic [ref=e477]:
+                            - figure [ref=e478]
+                            - generic [ref=e488]:
+                              - paragraph [ref=e491]:
+                                - generic [ref=e492]: Full Stack Software Engineer
+                              - paragraph [ref=e495]: Terralytiq
+                              - paragraph [ref=e497]: United States (Remote)
+                          - generic [ref=e499]:
+                            - paragraph [ref=e500]: Promoted
+                            - paragraph [ref=e501]: ·
+                            - paragraph [ref=e502]:
+                              - generic [ref=e503]: Posted 1 month ago
+                              - text: 1 month ago
+                      - link "Pipsy United States (Remote) Actively reviewing applicants Promoted · Posted 2 days ago · Easy Apply" [ref=e505] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=SEQNgjCRcUMVmPoH%2BSoHag%3D%3D&currentJobId=4418277828&eBP=BUDGET_EXHAUSTED_JOB&originToLandingJobPostings=4418277828
+                        - generic [ref=e506]:
+                          - generic [ref=e507]:
+                            - figure [ref=e508]
+                            - generic [ref=e515]:
+                              - generic [ref=e518]:
+                                - paragraph [ref=e521]:
+                                  - generic [ref=e522]: Full Stack Engineer
+                                - paragraph [ref=e525]: Pipsy
+                                - paragraph [ref=e527]: United States (Remote)
+                              - generic [ref=e529]:
+                                - img [ref=e530]
+                                - paragraph [ref=e534]: Actively reviewing applicants
+                          - generic [ref=e535]:
+                            - paragraph [ref=e536]: Promoted
+                            - paragraph [ref=e537]: ·
+                            - paragraph [ref=e538]:
+                              - generic [ref=e539]: Posted 2 days ago
+                              - text: 2 days ago
+                            - paragraph [ref=e540]: ·
+                            - paragraph [ref=e541]:
+                              - img [ref=e543]
+                              - text: Easy Apply
+                      - link "FrontrowMD United States (Remote) Promoted · Posted 2 weeks ago · Easy Apply" [ref=e546] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=esdONzXfgMeSiqbKB%2Fj2ww%3D%3D&currentJobId=4414701380&eBP=CwEAAAGedM9oucpfmEy28Pelr-WNols7hfY5cCzjku8sRFmEbjIVnxU2cK2GVxB7RQKH-j2GEpr0dtbm9xLVCXbjdq_3ULlPeS3cXgx0Nvj4qCFSo5S5APJcthhvVIqqaAQ5Ih35ZxrFRR-TAKy5779CiL97wLWH1Lb0v9jeFQkBMdScxpT9DA-I48oQOZnxjVa9edNBEHgYVD7T7vEed9Iany77nXDTzSXJAs88nIEx6LLTHw-XT3CsdrP_6_RE4zqDll-zdrurIzgp9gJpIHJXfOnDkHteBRoPGteZpDcKApOT4Iw6cmEBOle0d1m-9p2CZyTz1Vu-1PJfIW7D1cvbkNS_BPYEccq8bUVZF3lY-2cU0VtSFziW6pxzBDyFTp-V-w6epYVq0AEPN-wkQw5WB3dWtTblkt7bnOnwcKbK0VHhPUdhtQiY0FHWoirnWoVgYwpgbqmuB31xJ1JV5PSOJ0UZauA7WhFQHj2kSjrkhXgtEATDPhQ4ApUc7A&originToLandingJobPostings=4414701380
+                        - generic [ref=e547]:
+                          - generic [ref=e548]:
+                            - figure [ref=e549]
+                            - generic [ref=e559]:
+                              - paragraph [ref=e562]:
+                                - generic [ref=e563]: Full Stack Engineer
+                              - paragraph [ref=e566]: FrontrowMD
+                              - paragraph [ref=e568]: United States (Remote)
+                          - generic [ref=e570]:
+                            - paragraph [ref=e571]: Promoted
+                            - paragraph [ref=e572]: ·
+                            - paragraph [ref=e573]:
+                              - generic [ref=e574]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                            - paragraph [ref=e575]: ·
+                            - paragraph [ref=e576]:
+                              - img [ref=e578]
+                              - text: Easy Apply
+                      - link "Commence Washington, DC Promoted · Posted 2 weeks ago" [ref=e581] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=Tnsl5qfVA8EBLBk79j%2BlmQ%3D%3D&currentJobId=4404241480&eBP=CwEAAAGedM9ouf7Hlh98PgnypoyiuzKEJWvYBmFsk69Uqi7eUavEnUpo0lmCdqxWRQDYQk4zRFs1jy_knJh8QkqtLuppTAlHQIEqa05sP5b_4-FnYN8cpKYP4Jqh_UyDY9rtcGzbAMPHSGzLJWhmOp5bTW2332ZXNliwgg967ifsPku6KJtKKmFhUAt9xZvKFDwDNHcP2zC1OlymoXx1gS3iq2EeKsCTv7bxU8MvXQMXsjyNW2BjYfJPoW63R2PyA2iqD6MvJMxdhKSk-KJ9oDHnbpFme6rTDKfLTGJKjoAzLwcDb6UvYXsNt2o4cjCZCTlnx7Ll1BjHv3ckSgjZXhy0Ck99ZgGiWIuwLVuZ_zFgNZYDwjTw2koWDhZ901XlcVdQp5qES0yl4ttWsSa1_DOt3MqblcF5Hb23y8r5t2mxDJsEe8FLklatgcxESqGa53FyPxhomBLuxLwKqAX5ESa86c0QTNuapwH8EmwKvE-EabVptxqEkVUv&originToLandingJobPostings=4404241480
+                        - generic [ref=e582]:
+                          - generic [ref=e583]:
+                            - figure [ref=e584]
+                            - generic [ref=e594]:
+                              - paragraph [ref=e597]:
+                                - generic [ref=e598]: Full Stack Software Engineer
+                              - paragraph [ref=e601]: Commence
+                              - paragraph [ref=e603]: Washington, DC
+                          - generic [ref=e605]:
+                            - paragraph [ref=e606]: Promoted
+                            - paragraph [ref=e607]: ·
+                            - paragraph [ref=e608]:
+                              - generic [ref=e609]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "TALENT Software Services United States (Remote) $101.50/hr - $108.75/hr Actively reviewing applicants Promoted · Posted 3 weeks ago · Easy Apply" [ref=e611] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=Uv6LERXn8ZKpC2NCgcqP3A%3D%3D&currentJobId=3857240101&eBP=CwEAAAGedM9ouc4C5K62ZtGoxSMXPNKe_m7OAg0MK0x8o3coOQJLeOEef59Uk__ZBeVNEpzZj35W7zNKjP2ii0A4Mr2U9p2YeYWS1eMKs_opWpGPiDWitnMjTk3wvsTTmPFriXdTpXz5MRbbnqVSJSlOfFDE52kkWh-EmznPJk_fGpthCEOx_3MRVjDqlHKaFbS07EBSzdcje_iLTvvyB0xgv14U53CywTvR6E4Ioc3lJQ9k6DlYTIEvLxq-xZY5QUE4E8_gAK1mLoNk5O6iTRkqsEdg6Lxrn_nQrd8jT_-PnrT5iz7xdN_ErP-miQtqRUzWHqaJckS1OXlLci6FpjqWULKvyrn9k917RD2QZtz6Z1tsK2hxHd64bgtTPX_sMziXt55ZaSALqJ-dRZNA0GveFGen8wmvQNJOITfuaerQICXJrJSuyUpZzEfuhr6apvkLbNOClVWIVFD8Fi1dvv-cqMJM4s9hQu_kN_3lchFlIJDR7j2cK05E&originToLandingJobPostings=3857240101
+                        - generic [ref=e612]:
+                          - generic [ref=e613]:
+                            - figure [ref=e614]
+                            - generic [ref=e621]:
+                              - generic [ref=e624]:
+                                - paragraph [ref=e627]:
+                                  - generic [ref=e630]:
+                                    - text: Full Stack Engineer, External Data Analytics
+                                    - img [ref=e632]
+                                - paragraph [ref=e635]: TALENT Software Services
+                                - paragraph [ref=e637]: United States (Remote)
+                              - generic [ref=e638]:
+                                - paragraph [ref=e641]: $101.50/hr - $108.75/hr
+                                - generic [ref=e642]:
+                                  - img [ref=e643]
+                                  - paragraph [ref=e647]: Actively reviewing applicants
+                          - generic [ref=e648]:
+                            - paragraph [ref=e649]: Promoted
+                            - paragraph [ref=e650]: ·
+                            - paragraph [ref=e651]:
+                              - generic [ref=e652]: Posted 3 weeks ago
+                              - text: 3 weeks ago
+                            - paragraph [ref=e653]: ·
+                            - paragraph [ref=e654]:
+                              - img [ref=e656]
+                              - text: Easy Apply
+                      - link "Aledade Washington, DC (Remote) Vision, 401(k) Promoted · Posted 1 week ago" [ref=e659] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=eqJFsWgEu5n4nAD6C3UeSQ%3D%3D&currentJobId=4408032678&eBP=CwEAAAGedM9ouciL_1k1fnfkI55DIeJnetBmN_cMtpNjOm_Fa6th1fjRyTX8XQdIxe2wvrvZV0ufwxfsN-h1Vuit8aSlYOTHIZw-UWSfkSd-CndkNhozAWYa4nLuKnB47o8p8iTO5Pvl3VDS9kF30-D2e6yY31avlO-LvvINNwOEfN8-Y_iR7m602w_I8loWcI-vavZnkusaAHmBESKokoJEQVnTowcDVL3Ag5cGgOWnhBK3IjcUk7rNHi2vpWdQio4M3ZymUvrsU9UX32LoAtuThZQuPLY71M-wUqlcb24skXV7jCKaM_zLkMAjsVKikvT4efNvhrHubieY8PtxkfjhC8LUxbnEWzMLodnGhrvhJh5eijZ4O-FLUJoNR3B6CQw5GqoaUq67XCYl_QkU4U-gu6s0aLVEXCfLsqPpgO5pP4e6XJoX6U8yxG2JPF6S5RSY9pXaf7zODEaYEKtqs4HFqqtBfZdsNe-x2rsOAU_8vb-ePqH1g4A3&originToLandingJobPostings=4408032678
+                        - generic [ref=e660]:
+                          - generic [ref=e661]:
+                            - figure [ref=e662]
+                            - generic [ref=e669]:
+                              - generic [ref=e672]:
+                                - paragraph [ref=e675]:
+                                  - generic [ref=e678]:
+                                    - text: Full-Stack Analytics Engineer II
+                                    - img [ref=e680]
+                                - paragraph [ref=e683]: Aledade
+                                - paragraph [ref=e685]: Washington, DC (Remote)
+                              - paragraph [ref=e689]: Vision, 401(k)
+                          - generic [ref=e690]:
+                            - paragraph [ref=e691]: Promoted
+                            - paragraph [ref=e692]: ·
+                            - paragraph [ref=e693]:
+                              - generic [ref=e694]: Posted 1 week ago
+                              - text: 1 week ago
+                      - link "CyberCoders Portland, OR (Remote) $130K/yr - $200K/yr Promoted · Posted 2 days ago · Easy Apply" [ref=e696] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=0IKvylsVEecPuO9wUh%2BKQg%3D%3D&currentJobId=4404132178&eBP=CwEAAAGedM9ouftTiGBib3PhoFbtTKuGea_dHdeq3K8-jagxceFSrv-Qk3jNgDuecWoOk1_EIibzkK0zSARuX14mzfazWcH-CuCThGpqhsVMb5hdbfPyQGdrjhTfIHz1pzMTNeEetiUIOohg7-EyKi62TZVZUghB6PYJxQXVkfKGQLcFYkHJAsoqFSV89XldLZ4YY2x-IR-OtJqsdDDIG8tq7qRv2FqBGwUouZHZEOCD0MrtgfJh6maEA88oSzvlJjM6BSLDJgtjDqWgMpDq81H-TnxBeQwIChCkx-5WGtAf0zLramFkprpXOtOHMZ_ISYXZ9_2HE1ED1hqHNaHSYnL071RgvBTPUBVP65Kg0reHYTeis774BIE1yGpyxx1qsyGV5UanTHF4qhHZcvsZBef5CqJp0KctscXAqIQ7zl65-KRgApVLIzwrScEg0cuZ3cSHbMe7p_R8J7nX23QL_NZcUtWaAO-z6V3XelxktQ6zF5VYHhL-Zg&originToLandingJobPostings=4404132178
+                        - generic [ref=e697]:
+                          - generic [ref=e698]:
+                            - figure [ref=e699]
+                            - generic [ref=e706]:
+                              - generic [ref=e709]:
+                                - paragraph [ref=e712]:
+                                  - generic [ref=e715]:
+                                    - text: Full-Stack Engineer
+                                    - img [ref=e717]
+                                - paragraph [ref=e720]: CyberCoders
+                                - paragraph [ref=e722]: Portland, OR (Remote)
+                              - paragraph [ref=e726]: $130K/yr - $200K/yr
+                          - generic [ref=e727]:
+                            - paragraph [ref=e728]: Promoted
+                            - paragraph [ref=e729]: ·
+                            - paragraph [ref=e730]:
+                              - generic [ref=e731]: Posted 2 days ago
+                              - text: 2 days ago
+                            - paragraph [ref=e732]: ·
+                            - paragraph [ref=e733]:
+                              - img [ref=e735]
+                              - text: Easy Apply
+                      - link "Signify Technology United States (Remote) Promoted · Posted 2 weeks ago" [ref=e738] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=rpoORu131aifUvnYF4OwTw%3D%3D&currentJobId=4414737770&eBP=CwEAAAGedM9ouTYkkySIwWytSAPXnN3hcN-6C8izOUs1MEFrVV1N04XM3fWJGcsVvQ0NK86iIQNAL0QJTQTUBTbpMDuuMAfw_cSlAVaILT4kJiBR7nH_JgzJYOJJ6WjixbhL3n4J5gpVcXciF25qBNOqN4VDRXuI4rHskG1MwUuhhJuNDRdxovRZEqIiMZMgQJBj_NXEtRE0i9pmi_AOSBU7m8EKy2m2uWAexC9-aT9qVLKIsj-dOoCyKkw58oppnFwkLFwptP67uguELtYZihNLcDmg9GGDE1xo3smsB14UYjMczAAi-JU9wtQt5sZr5yEcTBpIipyLsvsZX1T7yvGonpq0dow7xHIUJa3a-GOyuB3vuCARQ_afykhx3XcZzYmEmu2RtsqVIbKTihmk3dLN1AB3CW_pPXytjnAvMS5tSPqhv_wn8Tljh8e67TR2oHJC-P-IBn1Vs1chjWvP652o05fz55S_ThFaFVM_YWa05FIriiUDmtjH0_4&originToLandingJobPostings=4414737770
+                        - generic [ref=e739]:
+                          - generic [ref=e740]:
+                            - figure [ref=e741]
+                            - generic [ref=e751]:
+                              - paragraph [ref=e754]:
+                                - generic [ref=e757]:
+                                  - text: Full Stack Engineer
+                                  - img [ref=e759]
+                              - paragraph [ref=e762]: Signify Technology
+                              - paragraph [ref=e764]: United States (Remote)
+                          - generic [ref=e766]:
+                            - paragraph [ref=e767]: Promoted
+                            - paragraph [ref=e768]: ·
+                            - paragraph [ref=e769]:
+                              - generic [ref=e770]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                      - link "Zumper United States (Remote) $120K/yr - $150K/yr • Medical, Vision, Dental, 401(k), +1 benefit Actively reviewing applicants Promoted · Posted 1 week ago · Easy Apply" [ref=e772] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=J1uLeX6IosaqwWfhZujSPA%3D%3D&currentJobId=4416711521&eBP=CwEAAAGedM9oueVlRL5j83lAEmfV0GsHQI5_s0YvBF5E7lO1Y2YwVZ8WwOsxkqP5-LxT5j6avfT8oHIAFwTicJY2b_Yee9HmSj2iB6WO90uXslt3sdM7S_iUTaZH-bHA9t2BrHD2kfEx8FYmCgbKWs40HpOyLfwdWNxe2I62eAzBgPFSgBsMnkcD4ZjQtU4PaBk6j7_zdr7lfPY25dA0BGU386X_9RaihfnG1Wp9dMivcRxb_tDzVpHCHiAiQCVuUuStY2VtNWAAo9GO7tOAVrVWuvfjMqTwYkOZ6Z6_-tOV6X0zjdbtXyCaLQqtpkSrA_PX4zMFRQgWWGmN3Ii09gvEU7PZtMIFSqvI4-QTkgsUHihAoSaCwrjAf-gGeqdFYajyRdFV4H3OCPzUmR0D1QgVNZrADleWHA6DsEk8B53ckyVEhTENTsFVo_TB82Y5v--HNtQ96gqzdtKDnxAmef0HvRNg5hqRkJKtCevimuQI2sRzRGrBhkcb2YE&originToLandingJobPostings=4416711521
+                        - generic [ref=e773]:
+                          - generic [ref=e774]:
+                            - figure [ref=e775]
+                            - generic [ref=e782]:
+                              - generic [ref=e785]:
+                                - paragraph [ref=e788]:
+                                  - generic [ref=e791]:
+                                    - text: Full Stack Engineer
+                                    - img [ref=e793]
+                                - paragraph [ref=e796]: Zumper
+                                - paragraph [ref=e798]: United States (Remote)
+                              - generic [ref=e799]:
+                                - generic [ref=e800]:
+                                  - paragraph [ref=e802]: $120K/yr - $150K/yr
+                                  - paragraph [ref=e804]: •
+                                  - paragraph [ref=e806]: Medical, Vision, Dental, 401(k), +1 benefit
+                                - generic [ref=e807]:
+                                  - img [ref=e808]
+                                  - paragraph [ref=e812]: Actively reviewing applicants
+                          - generic [ref=e813]:
+                            - paragraph [ref=e814]: Promoted
+                            - paragraph [ref=e815]: ·
+                            - paragraph [ref=e816]:
+                              - generic [ref=e817]: Posted 1 week ago
+                              - text: 1 week ago
+                            - paragraph [ref=e818]: ·
+                            - paragraph [ref=e819]:
+                              - img [ref=e821]
+                              - text: Easy Apply
+                      - link "simplePractice United States (Remote) 401(k), +1 benefit Actively reviewing applicants Promoted · Posted 4 days ago · Easy Apply" [ref=e824] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=KwVP3ki7%2B7gccLGVfXqE6A%3D%3D&currentJobId=4410063217&eBP=CwEAAAGedM9ouR_o93DNX2xzbPLo0gX7sMUePxU__8j_8-ww0S5Ezlnh32IK8VKRZDE9CQu9pvFjr_JEmaOrikfOgVvIsl1BjYIiA-GCfL8JLENoFLdP4Ja9YDJzwZGRxxRUcB85uXrOcpfedK050mwC8goGJUz9xQtL8PLMaWxgCc4gOiAkCXnL1gwigcdwnhWhrEsrEQiRK768gRnisqMu-HDm4CYhZlLkfAwmYFP0AkZE_BHtmBezxvSQMpgCVkAKWaMKhn4JJM2h15KJFxyUZE5kJQ9LMrPyVX0Owa_Alf189VvHSaNvI4Hr4GweFZc6Vh90wMwvodN5MaKCo2HZsjSq6a6kUYXtfywhDPYJdKeUEzsJdlJ5fy0dEmcSE09JRyKJekRRVFaAR6AU_tJflwLfUTv9jUsJ4Fje2Cqj17kAlxZ3URQKB6L11-DJIlQ0FJXDdeGZKQzRTbm5xJudDQ2k4ZqaWQPijqigsQjk5RyK6FJIPoLtTIM&originToLandingJobPostings=4410063217
+                        - generic [ref=e825]:
+                          - generic [ref=e826]:
+                            - figure [ref=e827]
+                            - generic [ref=e834]:
+                              - generic [ref=e837]:
+                                - paragraph [ref=e840]:
+                                  - generic [ref=e843]:
+                                    - text: Full Stack Engineer
+                                    - img [ref=e845]
+                                - paragraph [ref=e848]: simplePractice
+                                - paragraph [ref=e850]: United States (Remote)
+                              - generic [ref=e851]:
+                                - paragraph [ref=e854]: 401(k), +1 benefit
+                                - generic [ref=e855]:
+                                  - img [ref=e856]
+                                  - paragraph [ref=e860]: Actively reviewing applicants
+                          - generic [ref=e861]:
+                            - paragraph [ref=e862]: Promoted
+                            - paragraph [ref=e863]: ·
+                            - paragraph [ref=e864]:
+                              - generic [ref=e865]: Posted 4 days ago
+                              - text: 4 days ago
+                            - paragraph [ref=e866]: ·
+                            - paragraph [ref=e867]:
+                              - img [ref=e869]
+                              - text: Easy Apply
+                      - link "GSD Search, LLC United States (Remote) $150K/yr - $170K/yr + Bonus • Vision, 401(k) Actively reviewing applicants Promoted · Posted 1 day ago · Easy Apply" [ref=e872] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=Gc3kWUKcsZB8uiqFATW1Hw%3D%3D&currentJobId=4417245538&eBP=CwEAAAGedM9ouWgcd9P5OAltcJais6S2_fWx0ReibqSibuUK99fQ4l3ciiClcz6N4jtORzfthHKtKTpX-T595knZ04hQ_R_pkcxTA5-O5tv55tJZz3XO-JPj5xWoAtPLW_m14Wl71IQ3iQj9k_48pnX4CScbQc1SMZuBanCV-3oepRUo7Sw4R16HpXWBjzJQfqX579RZALkkjMAJf3JZiLleFc1fI_3-nnN5xeNtsmDttSW8JUN5SZ2cXD0PAqZRDa3WOcfZl1SzeGTfZuaMJx7gDSwHGELPCnzYLbn3p68cK5qQuz-PYkwaHYakJSo-ldzwJSGcI3Unl9_ZO4LCgp3Ws4C8EPHmdOD1rsP7W-HlFKYxgmUbhAiCuVTEoOies71lboNNO0ZGxqrwc3Rr1epFpuUxdQsisLKQCYLoXyiKoKr20by-x53J22pTfQhtzNzOE9okueSYur0VVY8o3vI0be-po9AoprxEohoguXwo_q_DmG-6nw&originToLandingJobPostings=4417245538
+                        - generic [ref=e873]:
+                          - generic [ref=e874]:
+                            - figure [ref=e875]
+                            - generic [ref=e882]:
+                              - generic [ref=e885]:
+                                - paragraph [ref=e888]:
+                                  - generic [ref=e889]: Full Stack Engineer
+                                - paragraph [ref=e892]: GSD Search, LLC
+                                - paragraph [ref=e894]: United States (Remote)
+                              - generic [ref=e895]:
+                                - generic [ref=e896]:
+                                  - paragraph [ref=e898]: $150K/yr - $170K/yr + Bonus
+                                  - paragraph [ref=e900]: •
+                                  - paragraph [ref=e902]: Vision, 401(k)
+                                - generic [ref=e903]:
+                                  - img [ref=e904]
+                                  - paragraph [ref=e908]: Actively reviewing applicants
+                          - generic [ref=e909]:
+                            - paragraph [ref=e910]: Promoted
+                            - paragraph [ref=e911]: ·
+                            - paragraph [ref=e912]:
+                              - generic [ref=e913]: Posted 1 day ago
+                              - text: 1 day ago
+                            - paragraph [ref=e914]: ·
+                            - paragraph [ref=e915]:
+                              - img [ref=e917]
+                              - text: Easy Apply
+                      - link "GEHA Health United States (Remote) $115K/yr - $119K/yr • Medical, Vision, Dental, 401(k), +4 benefits Promoted · Posted 2 weeks ago" [ref=e920] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&trackingId=ZyaiwrbLRtMd%2FGim1Gplgw%3D%3D&currentJobId=4413149455&eBP=CwEAAAGedM9ouSn6wZmUzBjJhx89xtfwgKBynrYgA1Em2dn_2mysJI_uVAjCvCJ04mlL7U74rnfaHo5NgQVB_FfLkjOWMO3dGueTMKWj_3Gtxsc-hocEYzW54POcJuPdl0aA8yWTuPunvtJKcNrGQP3_OECSwhzgDBw6FQM9hWhxJ8eDeSeqivHW6OLqcraTGkRLzxGw6ivvGH4VVv7Gwv92iR9ecmBf-9ds3ccOsHHcPJGhVKzibPTc2RQnyWrHbymTeMkTLsg7pz7vRn0hrFjbxX9vg2N1Ix5Et6wOmncrKjjUHk5BTHcNDdMHzqAvcm1KI9udwL6BRtD4K9HhyeuNCHyzziJqU2HHm7GP0ygNRqL6Td6ohTdLre8xMhoNy6AP7oUJyEi5hr3Ps-AXHL-m61T4ch7WKQPhDq8SrdvA6P7e103hJq6Bux9PH9havDPYNb7yI2uu0Kx8nYO7_O5hT0IhxEbGafnjy-Js9dgjsFll041RhLFRQZM&originToLandingJobPostings=4413149455
+                        - generic [ref=e921]:
+                          - generic [ref=e922]:
+                            - figure [ref=e923]
+                            - generic [ref=e930]:
+                              - generic [ref=e933]:
+                                - paragraph [ref=e936]:
+                                  - generic [ref=e939]:
+                                    - text: Full Stack Developer
+                                    - img [ref=e941]
+                                - paragraph [ref=e944]: GEHA Health
+                                - paragraph [ref=e946]: United States (Remote)
+                              - generic [ref=e948]:
+                                - paragraph [ref=e950]: $115K/yr - $119K/yr
+                                - paragraph [ref=e952]: •
+                                - paragraph [ref=e954]: Medical, Vision, Dental, 401(k), +4 benefits
+                          - generic [ref=e955]:
+                            - paragraph [ref=e956]: Promoted
+                            - paragraph [ref=e957]: ·
+                            - paragraph [ref=e958]:
+                              - generic [ref=e959]: Posted 2 weeks ago
+                              - text: 2 weeks ago
+                    - link "See more jobs like this" [ref=e960] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/jobs/collections/similar-jobs/?referenceJobId=4411431750&currentJobId=4411431750
+                      - generic [ref=e961]:
+                        - img [ref=e962]
+                        - generic [ref=e964]: See more jobs like this
+            - complementary "Aside" [ref=e965]:
+              - generic [ref=e968]:
+                - paragraph [ref=e969]: Can’t find top talent?
+                - link "Post a job" [ref=e970] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/talent/job-posting-redirect/?trk=flagship3_job_detail
+                  - generic [ref=e972]: Post a job
+            - generic "Footer" [ref=e973]:
+              - generic [ref=e977]:
+                - generic [ref=e978]:
+                  - navigation [ref=e979]:
+                    - link "About" [ref=e980] [cursor=pointer]:
+                      - /url: https://about.linkedin.com/
+                      - paragraph [ref=e981]: About
+                    - link "Accessibility" [ref=e982] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/accessibility/
+                      - paragraph [ref=e983]: Accessibility
+                    - link "Talent Solutions" [ref=e984] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/talent-solutions?trk=flagship_nav&veh=li-footer-lts-control&src=li-footer
+                      - paragraph [ref=e985]: Talent Solutions
+                    - link "Community Guidelines" [ref=e986] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/legal/professional-community-policies/
+                      - paragraph [ref=e987]: Community Guidelines
+                    - link "Careers" [ref=e988] [cursor=pointer]:
+                      - /url: https://careers.linkedin.com/
+                      - paragraph [ref=e989]: Careers
+                    - link "Marketing Solutions" [ref=e990] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/advertise?trk=n_nav_lms_f&src=li-footer
+                      - paragraph [ref=e991]: Marketing Solutions
+                    - button "Privacy & Terms" [ref=e992] [cursor=pointer]:
+                      - generic [ref=e993]:
+                        - paragraph [ref=e994]: Privacy & Terms
+                        - img [ref=e1085]
+                    - link "Ad Choices" [ref=e996] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+                      - paragraph [ref=e997]: Ad Choices
+                    - link "Advertising" [ref=e998] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+                      - paragraph [ref=e999]: Advertising
+                    - link "Sales Solutions" [ref=e1000] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/sales-solutions?trk=flagship_nav&veh=li-footer-lss-control&src=li-footer
+                      - paragraph [ref=e1001]: Sales Solutions
+                    - link "Mobile" [ref=e1002] [cursor=pointer]:
+                      - /url: https://mobile.linkedin.com/
+                      - paragraph [ref=e1003]: Mobile
+                    - link "Small Business" [ref=e1004] [cursor=pointer]:
+                      - /url: https://business.linkedin.com/grow?src=li-footer
+                      - paragraph [ref=e1005]: Small Business
+                    - link "Safety Center" [ref=e1006] [cursor=pointer]:
+                      - /url: https://safety.linkedin.com/
+                      - paragraph [ref=e1007]: Safety Center
+                  - paragraph [ref=e1009]: LinkedIn Corporation © 2026
+                - generic [ref=e1010]:
+                  - list [ref=e1011]:
+                    - listitem [ref=e1012]:
+                      - generic [ref=e1013]:
+                        - img [ref=e1087]
+                        - generic [ref=e1015]:
+                          - link "Questions?" [ref=e1016] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/
+                            - paragraph [ref=e1017]: Questions?
+                          - paragraph [ref=e1018]: Visit our Help Center.
+                    - listitem [ref=e1019]:
+                      - generic [ref=e1020]:
+                        - img [ref=e1089]
+                        - generic [ref=e1022]:
+                          - link "Manage your account and privacy" [ref=e1023] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/mypreferences/d/
+                            - paragraph [ref=e1024]: Manage your account and privacy
+                          - paragraph [ref=e1025]: Go to your Settings.
+                    - listitem [ref=e1026]:
+                      - generic [ref=e1027]:
+                        - img [ref=e1091]
+                        - generic [ref=e1029]:
+                          - link "Recommendation transparency" [ref=e1030] [cursor=pointer]:
+                            - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+                            - paragraph [ref=e1031]: Recommendation transparency
+                          - paragraph [ref=e1032]: Learn more about Recommended Content.
+                  - generic [ref=e1034]:
+                    - paragraph [ref=e1036]: Select language
+                    - generic [ref=e1037]:
+                      - combobox "Select language" [ref=e1038] [cursor=pointer]:
+                        - option "العربية (Arabic)"
+                        - option "বাংলা (Bangla)"
+                        - option "Čeština (Czech)"
+                        - option "Dansk (Danish)"
+                        - option "Deutsch (German)"
+                        - option "Ελληνικά (Greek)"
+                        - option "English (English)" [selected]
+                        - option "Español (Spanish)"
+                        - option "فارسی (Persian)"
+                        - option "Suomi (Finnish)"
+                        - option "Français (French)"
+                        - option "हिंदी (Hindi)"
+                        - option "Magyar (Hungarian)"
+                        - option "Bahasa Indonesia (Indonesian)"
+                        - option "Italiano (Italian)"
+                        - option "עברית (Hebrew)"
+                        - option "日本語 (Japanese)"
+                        - option "한국어 (Korean)"
+                        - option "मराठी (Marathi)"
+                        - option "Bahasa Malaysia (Malay)"
+                        - option "Nederlands (Dutch)"
+                        - option "Norsk (Norwegian)"
+                        - option "ਪੰਜਾਬੀ (Punjabi)"
+                        - option "Polski (Polish)"
+                        - option "Português (Portuguese)"
+                        - option "Română (Romanian)"
+                        - option "Русский (Russian)"
+                        - option "Svenska (Swedish)"
+                        - option "తెలుగు (Telugu)"
+                        - option "ภาษาไทย (Thai)"
+                        - option "Tagalog (Tagalog)"
+                        - option "Türkçe (Turkish)"
+                        - option "Українська (Ukrainian)"
+                        - option "Tiếng Việt (Vietnamese)"
+                        - option "简体中文 (Chinese (Simplified))"
+                        - option "正體中文 (Chinese (Traditional))"
+                      - img
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - complementary:
+            - generic [ref=e1094]:
+              - generic [ref=e1096] [cursor=pointer]:
+                - generic [ref=e1097]:
+                  - img "Igor Janotti" [ref=e1098]
+                  - generic [ref=e1100]: Status is online
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e1101]:
+                  - generic [ref=e1102]:
+                    - generic [ref=e1103]: Messaging
+                    - generic [ref=e1104]: You are on the messaging overlay. Press enter to open the list of conversations.
+              - generic [ref=e1105]:
+                - button "Open messenger dropdown menu" [ref=e1107] [cursor=pointer]:
+                  - img "Open messenger dropdown menu" [ref=e1108]
+                - button "Compose message" [ref=e1111] [cursor=pointer]:
+                  - img [ref=e1112]
+                  - generic [ref=e1114]: Compose message
+                - button "You are on the messaging overlay. Press enter to open the list of conversations." [ref=e1115] [cursor=pointer]:
+                  - img [ref=e1116]
+                  - generic [ref=e1118]: You are on the messaging overlay. Press enter to open the list of conversations.
+          - complementary "AI-powered assistant to get help with your career, jobs etc"
+  - iframe [ref=e1039]:
+    - generic [active] [ref=f13e12]:
+      - generic:
+        - region "Toast message":
+          - heading "0 notifications total" [level=2] [ref=f13e14]
+          - alert
+      - generic [ref=f13e15]:
+        - generic [ref=f13e17]:
+          - button "Skip to search" [ref=f13e18] [cursor=pointer]:
+            - generic [ref=f13e19]: Skip to search
+          - button "Skip to main content" [ref=f13e20] [cursor=pointer]:
+            - generic [ref=f13e21]: Skip to main content
+          - button "Keyboard shortcuts" [ref=f13e22] [cursor=pointer]:
+            - generic [ref=f13e23]: Keyboard shortcuts
+          - button "Close jump menu" [ref=f13e24] [cursor=pointer]:
+            - img [ref=f13e25]
+            - generic [ref=f13e27]: Close jump menu
+        - banner "Global Navigation" [ref=f13e28]:
+          - generic [ref=f13e29]:
+            - link "LinkedIn" [ref=f13e30] [cursor=pointer]:
+              - /url: https://www.linkedin.com/feed/?nis=true
+              - img "LinkedIn" [ref=f13e33]:
+                - img [ref=f13e34]
+            - generic [ref=f13e38]:
+              - combobox "Search" [ref=f13e39]
+              - generic:
+                - img
+            - navigation "Primary Navigation" [ref=f13e40]:
+              - list [ref=f13e41]:
+                - listitem [ref=f13e42]:
+                  - link "new feed updates notifications Home" [ref=f13e43] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/feed/
+                    - generic [ref=f13e44]:
+                      - generic [ref=f13e47]: new feed updates notifications
+                      - img [ref=f13e51]
+                    - generic "Home" [ref=f13e53]
+                - listitem [ref=f13e54]:
+                  - link "My Network" [ref=f13e55] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/mynetwork/?
+                    - img [ref=f13e59]
+                    - generic "My Network" [ref=f13e61]
+                - listitem [ref=f13e62]:
+                  - link "Jobs" [ref=f13e63] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/jobs/?
+                    - img [ref=f13e67]
+                    - generic "Jobs" [ref=f13e69]
+                - listitem [ref=f13e70]:
+                  - link "Messaging" [ref=f13e71] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/messaging/?
+                    - img [ref=f13e75]
+                    - generic "Messaging" [ref=f13e77]
+                - listitem [ref=f13e78]:
+                  - link "8 new notifications Notifications" [ref=f13e79] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/notifications/?
+                    - generic [ref=f13e80]:
+                      - generic [ref=f13e81]:
+                        - generic [ref=f13e82]: "8"
+                        - generic [ref=f13e83]: 8 new notifications
+                      - img [ref=f13e87]
+                    - generic "Notifications" [ref=f13e89]
+                - listitem [ref=f13e90]:
+                  - button "Igor Janotti Me" [ref=f13e92] [cursor=pointer]:
+                    - img "Igor Janotti" [ref=f13e93]
+                    - generic [ref=f13e94]:
+                      - text: Me
+                      - img [ref=f13e95]
+                - listitem [ref=f13e97]:
+                  - button "For Business" [ref=f13e99] [cursor=pointer]:
+                    - img [ref=f13e103]
+                    - generic "For Business" [ref=f13e105]:
+                      - text: For Business
+                      - img [ref=f13e106]
+                - listitem [ref=f13e108]:
+                  - link "Try Premium for $0" [ref=f13e110] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product&referenceId=tCfA%2B6OLQBC0ixTqnxHwuQ%3D%3D&isSS=false&upsellSlotId=NAV_SPOTLIGHT&destRedirectURL=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2F4411431750%2F
+                    - generic [ref=f13e111]:
+                      - img [ref=f13e112]
+                      - generic [ref=f13e114]: Try Premium for $0
+      - region [ref=f13e130]

@@ -1,0 +1,301 @@
+- generic [active] [ref=e393]:
+  - img "Banner" [ref=e395]
+  - main [ref=e396]:
+    - generic [ref=e397]:
+      - img "Reddit Logo" [ref=e399]
+      - generic [ref=e400]:
+        - link "Back to jobs" [ref=e401] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/reddit?gh_src=8a8a4d8a1us
+          - img [ref=e402]
+          - text: Back to jobs
+        - generic [ref=e406]: New
+        - generic [ref=e407]:
+          - generic [ref=e408]:
+            - heading "Frontend Engineer, Ads Growth" [level=1] [ref=e409]
+            - generic [ref=e410]:
+              - img [ref=e411]
+              - generic [ref=e413]: Remote - United States
+          - button "Apply" [ref=e414] [cursor=pointer]
+        - generic [ref=e415]:
+          - generic [ref=e422]:
+            - text: Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 126 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit
+            - link "www.redditinc.com" [ref=e423] [cursor=pointer]:
+              - /url: http://www.redditinc.com/
+            - text: .
+          - generic [ref=e424]:
+            - paragraph [ref=e425]:
+              - strong [ref=e426]: Team Description
+            - paragraph [ref=e427]: The Advertiser Growth Activation team’s mission is to onboard SMBs successfully onto the Reddit Ads platform and activate their spend. We focus on activating SMBs within high-intent funnels that support a seamless graduation into our broader ecosystem. Whether an advertiser onboards and activates from a channel like Shopify or from Reddit’s native mobile applications, we want their experience to be seamless and intuitive, setting them up for long term success on the platform.
+            - paragraph [ref=e428]:
+              - strong [ref=e429]: Role Description
+            - paragraph [ref=e430]: The Ads Growth Activation team is seeking a front-end Engineer with a strong product mindset and a high bar for execution to join our fast-paced engineering group.
+            - paragraph [ref=e431]: Reporting to the Advertiser Growth Activation Engineering Manager, you will build user-facing products, workflows, and experimentation surfaces that help new and existing advertisers successfully adopt and unlock value from our platform.
+            - paragraph [ref=e432]: As a mid-level Frontend Engineer, you will take ownership of problems and deliver high-quality work with consistent velocity. You are comfortable working in a fast-moving environment where priorities evolve, experiments move quickly, and strong communication is critical.
+            - paragraph [ref=e433]: You will work closely with your team's Tech Lead, Product Manager, Designer, and partner engineers to break down ambiguous problems into shippable milestones, surface risks and blockers early, and deliver features that improve advertiser activation and long-term success on the platform
+            - paragraph [ref=e434]
+            - paragraph [ref=e435]:
+              - strong [ref=e436]: Responsibilities
+            - list [ref=e437]:
+              - listitem [ref=e438]: Build performant, mobile-optimized ad growth experiences on ads.reddit.com and on partner platforms such as Shopify and WooCommerce
+              - listitem [ref=e439]: Work closely with product, design, and engineering partners to turn business goals and product requirements into clear technical plans and high-quality user experiences
+              - listitem [ref=e440]: Break down ambiguous problems into iterative, shippable milestones and make steady progress across multiple priorities
+              - listitem [ref=e441]: Communicate status, tradeoffs, risks, and blockers clearly and early, and ask for help when needed to keep work moving
+              - listitem [ref=e442]: "Engage in the full development cycle: design, develop, test, experiment, analyze, and deploy"
+              - listitem [ref=e443]: Contribute to a strong team culture through thoughtful code reviews, feedback, and day-to-day collaboration
+              - listitem [ref=e444]: Ramp quickly on the team’s domain, systems, and development workflows so you can make meaningful contributions early
+            - paragraph [ref=e445]:
+              - strong [ref=e446]: Required Qualifications
+            - list [ref=e447]:
+              - listitem [ref=e448]: 3+ years of experience in frontend engineering
+              - listitem [ref=e449]: Strong proficiency in Typescript and Javascript
+              - listitem [ref=e450]: Strong software engineering fundamentals, including building reliable, maintainable, and well-structured systems
+              - listitem [ref=e451]: Experience building responsive, data-intensive web applications with strong performance and usability
+              - listitem [ref=e452]: Demonstrated ability to ramp quickly in a new codebase, product area, or business domain
+              - listitem [ref=e453]: Track record of delivering consistent output and following through on commitments in a fast-paced environment
+              - listitem [ref=e454]: Strong communication skills, including the ability to surface blockers early, share progress clearly, and collaborate effectively with cross-functional partners
+              - listitem [ref=e455]: Good judgment about when to act independently and when to escalate or seek support
+              - listitem [ref=e456]: Comfort working in a distributed team environment with cross-functional stakeholders
+              - listitem [ref=e457]: Openness to feedback and a willingness to learn, adapt, and improve quickly
+            - paragraph [ref=e458]:
+              - strong [ref=e459]: Preferred Qualifications
+            - list [ref=e460]:
+              - listitem [ref=e461]: Experience working on ad tech
+              - listitem [ref=e462]: Experience working on premier consumer facing sites (high production value at scale)
+              - listitem [ref=e463]: Experience with experimentation infrastructure (A/B testing frameworks) and data-driven product development
+            - paragraph [ref=e464]:
+              - strong [ref=e465]: Technologies used on the team include
+            - list [ref=e466]:
+              - listitem [ref=e467]: "Languages: Typescript, Go"
+              - listitem [ref=e468]: "Frameworks: React, Thrift, gRPC"
+              - listitem [ref=e469]: "Datastores: Postgres, DynamoDB, BigQuery"
+              - listitem [ref=e470]: "Tools: Kubernetes, Argo, Docker"
+            - paragraph [ref=e471]: "Benefits:"
+            - list [ref=e472]:
+              - listitem [ref=e473]: Comprehensive Healthcare Benefits and Income Replacement Programs
+              - listitem [ref=e474]: 401k Match
+              - listitem [ref=e475]: Family Planning Support
+              - listitem [ref=e476]: Gender-Affirming Care
+              - listitem [ref=e477]: Mental Health & Coaching Benefits
+              - listitem [ref=e478]: Flexible Vacation & Reddit Global Days Off
+              - listitem [ref=e479]: Generous paid Parental Leave
+              - listitem [ref=e480]: Paid Volunteer time off
+            - paragraph [ref=e481]: "#li-remote"
+          - generic [ref=e483]:
+            - generic [ref=e486]:
+              - paragraph [ref=e487]:
+                - strong [ref=e488]: "Pay Transparency:"
+              - paragraph [ref=e489]: This job posting may span more than one career level.
+              - paragraph [ref=e490]:
+                - text: In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit
+                - link "https://www.redditinc.com/careers/" [ref=e491] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/careers/
+                - text: .
+              - paragraph [ref=e492]: To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
+            - paragraph [ref=e493]: "The base salary range for this position is:"
+            - paragraph [ref=e494]: $164,200 - $229,900 USD
+          - generic [ref=e495]:
+            - paragraph [ref=e496]: In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
+            - paragraph [ref=e497]:
+              - generic [ref=e498]:
+                - text: "During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our"
+                - link "Candidate Privacy Policy for Potential Employees and Contractors" [ref=e499] [cursor=pointer]:
+                  - /url: https://redditinc.com/policies/candidate-privacy-policy
+                - text: .
+            - paragraph [ref=e500]:
+              - emphasis [ref=e501]: Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
+      - separator [ref=e502]
+      - generic [ref=e503]:
+        - generic [ref=e505]:
+          - heading "Apply for this job" [level=2] [ref=e507]
+          - generic [ref=e508]:
+            - paragraph [ref=e510]: "*"
+            - paragraph [ref=e511]: indicates a required field
+        - generic [ref=e512]:
+          - generic [ref=e513]:
+            - generic [ref=e516]:
+              - generic [ref=e517]: First Name*
+              - textbox "First Name" [ref=e518]
+            - generic [ref=e521]:
+              - generic [ref=e522]: Last Name*
+              - textbox "Last Name" [ref=e523]
+            - generic [ref=e526]:
+              - generic [ref=e527]: Email*
+              - textbox "Email" [ref=e528]
+            - group "Phone" [ref=e530]:
+              - generic [ref=e531]: Phone
+              - generic [ref=e534]:
+                - generic [ref=e535]: Country*
+                - generic [ref=e536]:
+                  - log [ref=e538]
+                  - generic [ref=e540]:
+                    - combobox "Country" [ref=e543]
+                    - button "Toggle flyout" [ref=e545] [cursor=pointer]:
+                      - img [ref=e546]
+                  - textbox
+              - generic [ref=e550]:
+                - generic [ref=e551]: Phone*
+                - textbox "Phone" [ref=e553]
+            - generic [ref=e554]:
+              - generic [ref=e556]:
+                - generic [ref=e557]: Location (City)*
+                - generic [ref=e558]:
+                  - log [ref=e560]
+                  - combobox "Location (City)" [ref=e565]
+                  - textbox
+              - button "Locate me" [ref=e566] [cursor=pointer]
+            - group "Resume/CV*" [ref=e568]:
+              - generic [ref=e569]: Resume/CV*
+              - generic [ref=e571]:
+                - generic [ref=e573]:
+                  - button "Attach" [ref=e574] [cursor=pointer]
+                  - generic [ref=e575]: Attach
+                  - button "Attach" [ref=e576]
+                - button "Dropbox" [ref=e578] [cursor=pointer]
+                - button "Google Drive" [ref=e580] [cursor=pointer]
+                - generic [ref=e582]:
+                  - button "Enter manually" [ref=e583] [cursor=pointer]
+                  - generic [ref=e584]: Enter manually
+                - paragraph [ref=e585]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e586]:
+            - separator [ref=e587]
+            - generic [ref=e590]:
+              - generic [ref=e591]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e592]
+            - generic [ref=e595]:
+              - generic [ref=e596]: How did you hear about this job?*
+              - textbox "How did you hear about this job?" [ref=e597]
+            - generic [ref=e598]:
+              - generic [ref=e600]:
+                - generic [ref=e601]: Please provide the name of your current (or most recent) company*
+                - textbox "Please provide the name of your current (or most recent) company" [ref=e602]
+              - paragraph [ref=e605]: "Note: if you're currently employed at Reddit, please submit your application via our Internal Job Board"
+            - generic [ref=e608]:
+              - generic [ref=e609]: Are you currently authorized to work in the U.S.?*
+              - generic [ref=e610]:
+                - log [ref=e612]
+                - generic [ref=e614]:
+                  - generic [ref=e615]:
+                    - generic [ref=e616]: Select...
+                    - combobox "Are you currently authorized to work in the U.S.?" [ref=e618]
+                  - button "Toggle flyout" [ref=e620] [cursor=pointer]:
+                    - img [ref=e621]
+                - textbox
+            - generic [ref=e625]:
+              - generic [ref=e626]: Do you now, or will you in the future, require immigration sponsorship to work at Reddit?*
+              - generic [ref=e627]:
+                - log [ref=e629]
+                - generic [ref=e631]:
+                  - generic [ref=e632]:
+                    - generic [ref=e633]: Select...
+                    - combobox "Do you now, or will you in the future, require immigration sponsorship to work at Reddit?" [ref=e635]
+                  - button "Toggle flyout" [ref=e637] [cursor=pointer]:
+                    - img [ref=e638]
+                - textbox
+            - generic [ref=e640]:
+              - generic [ref=e642]:
+                - generic [ref=e643]: By selecting "I agree," I understand that the information I have provided as part of this job application will be processed in accordance with Reddit's Candidate Privacy Policy. *
+                - generic [ref=e644]:
+                  - log [ref=e646]
+                  - generic [ref=e648]:
+                    - generic [ref=e649]:
+                      - generic [ref=e650]: Select...
+                      - combobox "By selecting \"I agree,\" I understand that the information I have provided as part of this job application will be processed in accordance with Reddit's Candidate Privacy Policy." [ref=e652]
+                    - button "Toggle flyout" [ref=e654] [cursor=pointer]:
+                      - img [ref=e655]
+                  - textbox
+              - paragraph [ref=e659]:
+                - link "Reddit's Candidate Privacy Policy" [ref=e660] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/candidate-privacy-policy
+          - separator [ref=e661]
+          - generic [ref=e662]:
+            - heading "Reddit U.S. Equal Employment Information" [level=3] [ref=e663]
+            - generic [ref=e665]:
+              - paragraph [ref=e666]: Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. To bring community and belonging to everyone in the world, Reddit’s employees must represent communities and redditors on our platform.
+              - paragraph [ref=e667]: Our vision at Reddit is to have a workforce representative of people with different perspectives and experiences, including but not limited to, gender, race and ethnicity, sexual orientation, age, national origin, religion, and political views.
+              - paragraph [ref=e668]: We invite you to self-identify across the identities below so we can better understand our talent pools and assess our effectiveness in attracting and recruiting people to Reddit from all backgrounds.
+              - paragraph [ref=e669]:
+                - text: Answering these questions will not impact your application, nor will this information be shared with anyone making a hiring decision. For more information, please refer to our statement
+                - link "here" [ref=e670] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/assets/documents/eeoc-statement.pdf
+                - text: .
+            - generic [ref=e672]:
+              - generic [ref=e673]: What gender identity do you most closely identify with? *
+              - generic [ref=e674]:
+                - log [ref=e676]
+                - generic [ref=e678]:
+                  - generic [ref=e679]:
+                    - generic [ref=e680]: Select...
+                    - combobox "What gender identity do you most closely identify with?" [ref=e682]
+                  - button "Toggle flyout" [ref=e684] [cursor=pointer]:
+                    - img [ref=e685]
+                - textbox
+            - generic [ref=e688]:
+              - generic [ref=e689]: Are you a person of transgender experience? *
+              - generic [ref=e690]:
+                - log [ref=e692]
+                - generic [ref=e694]:
+                  - generic [ref=e695]:
+                    - generic [ref=e696]: Select...
+                    - combobox "Are you a person of transgender experience?" [ref=e698]
+                  - button "Toggle flyout" [ref=e700] [cursor=pointer]:
+                    - img [ref=e701]
+                - textbox
+            - generic [ref=e704]:
+              - generic [ref=e705]: What sexual orientation do you most closely identify with? *
+              - generic [ref=e706]:
+                - log [ref=e708]
+                - generic [ref=e710]:
+                  - generic [ref=e711]:
+                    - generic [ref=e712]: Select...
+                    - combobox "What sexual orientation do you most closely identify with?" [ref=e714]
+                  - button "Toggle flyout" [ref=e716] [cursor=pointer]:
+                    - img [ref=e717]
+                - textbox
+            - generic [ref=e720]:
+              - generic [ref=e721]: Do you live with a disability (as outlined by the ADA)?*
+              - generic [ref=e722]:
+                - log [ref=e724]
+                - generic [ref=e726]:
+                  - generic [ref=e727]:
+                    - generic [ref=e728]: Select...
+                    - combobox "Do you live with a disability (as outlined by the ADA)?" [ref=e730]
+                  - button "Toggle flyout" [ref=e732] [cursor=pointer]:
+                    - img [ref=e733]
+                - textbox
+            - generic [ref=e736]:
+              - generic [ref=e737]: Are you a veteran/have you served in the military? *
+              - generic [ref=e738]:
+                - log [ref=e740]
+                - generic [ref=e742]:
+                  - generic [ref=e743]:
+                    - generic [ref=e744]: Select...
+                    - combobox "Are you a veteran/have you served in the military?" [ref=e746]
+                  - button "Toggle flyout" [ref=e748] [cursor=pointer]:
+                    - img [ref=e749]
+                - textbox
+            - generic [ref=e752]:
+              - generic [ref=e753]: Please select up to 2 ethnicities that you most closely identify with.*
+              - generic [ref=e754]:
+                - log [ref=e756]
+                - generic [ref=e758]:
+                  - generic [ref=e759]:
+                    - generic [ref=e760]: Select...
+                    - combobox "Please select up to 2 ethnicities that you most closely identify with." [ref=e762]
+                  - button "Toggle flyout" [ref=e764] [cursor=pointer]:
+                    - img [ref=e765]
+                - textbox
+          - separator [ref=e767]
+          - generic [ref=e769]:
+            - checkbox "By checking this box, I consent to Reddit collecting, storing, and processing my responses to the demographic data surveys above.*" [ref=e771]
+            - generic [ref=e772]: By checking this box, I consent to Reddit collecting, storing, and processing my responses to the demographic data surveys above.*
+          - button "Submit application" [ref=e774] [cursor=pointer]
+  - contentinfo [ref=e775]:
+    - generic [ref=e776]:
+      - paragraph [ref=e777]: Powered by
+      - link "Greenhouse logo" [ref=e778] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e779]
+  - iframe [ref=e793]:
+    - generic [ref=f19e6]:
+      - text: protected by
+      - strong [ref=f19e7]: reCAPTCHA
