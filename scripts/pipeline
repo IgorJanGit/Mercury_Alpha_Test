@@ -10,6 +10,7 @@ Usage from SSH:
     pipeline retry         Retry all blocked applications
     pipeline status        Show job counts & running state
     pipeline watch         Live dashboard (refreshes every 5s)
+    pipeline sheet         Export a spreadsheet view of jobs
     pipeline follow        Stream log output in real-time
     pipeline log           Last 50 lines of log
     pipeline attach        Attach to running tmux session
@@ -29,6 +30,8 @@ import subprocess
 import time
 import shutil
 import uuid
+import csv
+import html
 from pathlib import Path
 from datetime import datetime
 from dataclasses import dataclass, field
@@ -179,6 +182,205 @@ def count_jobs() -> dict[str, int]:
         if status in counts:
             counts[status] += 1
     return counts
+
+
+def _latest_status_entry(data: dict) -> dict:
+    history = data.get("status_history", []) or []
+    if history:
+        return history[-1] or {}
+    return {}
+
+
+def _job_tracker_rows() -> list[dict[str, str]]:
+    rows: list[dict[str, str]] = []
+    if not CFG.jobs_dir.exists():
+        return rows
+
+    for job_yaml in sorted(CFG.jobs_dir.glob("*/job.yaml")):
+        try:
+            data = yaml.safe_load(job_yaml.read_text()) or {}
+        except Exception:
+            continue
+
+        latest = _latest_status_entry(data)
+        status = data.get("status", read_job_status(job_yaml) or "unknown")
+        rows.append({
+            "slug": job_yaml.parent.name,
+            "company": str(data.get("company", "?")),
+            "position": str(data.get("position", "?")),
+            "location": str(data.get("location", "")),
+            "remote": str(data.get("remote", "")),
+            "salary_range": str(data.get("salary_range", "")),
+            "source": str(data.get("source", "")),
+            "status": str(status),
+            "search_priority": str(data.get("search_priority", "")),
+            "date_posted": str(data.get("date_posted", "")),
+            "date_scouted": str(data.get("date_scouted", "")),
+            "apply_url": str(data.get("apply_url", data.get("url", ""))),
+            "last_status_date": str(latest.get("date", "")),
+            "last_status_note": str(latest.get("note", "")),
+        })
+
+    status_rank = {"submitted": 0, "built": 1, "scouted": 2, "blocked": 3, "unknown": 4}
+    rows.sort(key=lambda row: (status_rank.get(row["status"], 4), row["company"].lower(), row["position"].lower()))
+    return rows
+
+
+def _status_counts(rows: list[dict[str, str]]) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for row in rows:
+        counts[row["status"]] = counts.get(row["status"], 0) + 1
+    return counts
+
+
+def _write_job_tracker_html(rows: list[dict[str, str]], output_path: Path) -> None:
+    counts = _status_counts(rows)
+    total = len(rows)
+    generated = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+    headers = [
+        "Company", "Position", "Status", "Location", "Remote", "Salary", "Source",
+        "Priority", "Posted", "Scouted", "Last note", "Apply URL",
+    ]
+
+    def cell(value: str) -> str:
+        return html.escape(value or "")
+
+    status_badge = {
+        "submitted": "submitted",
+        "built": "built",
+        "scouted": "scouted",
+        "blocked": "blocked",
+    }
+
+    body_rows = []
+    for row in rows:
+        badge = status_badge.get(row["status"], "other")
+        apply_url = row["apply_url"]
+        apply_cell = f'<a href="{cell(apply_url)}" target="_blank" rel="noreferrer">open</a>' if apply_url else ""
+        body_rows.append(
+            "<tr>"
+            f"<td>{cell(row['company'])}</td>"
+            f"<td>{cell(row['position'])}</td>"
+            f"<td><span class='badge {badge}'>{cell(row['status'])}</span></td>"
+            f"<td>{cell(row['location'])}</td>"
+            f"<td>{cell(row['remote'])}</td>"
+            f"<td>{cell(row['salary_range'])}</td>"
+            f"<td>{cell(row['source'])}</td>"
+            f"<td>{cell(row['search_priority'])}</td>"
+            f"<td>{cell(row['date_posted'])}</td>"
+            f"<td>{cell(row['date_scouted'])}</td>"
+            f"<td>{cell(row['last_status_note'])}</td>"
+            f"<td>{apply_cell}</td>"
+            "</tr>"
+        )
+
+    summary_html = "".join(
+        f"<div class='stat'><span>{cell(name)}</span><strong>{count}</strong></div>"
+        for name, count in [("total", total), *sorted(counts.items())]
+    )
+
+    html_doc = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mercury Job Tracker</title>
+  <style>
+    :root {{
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --panel: #ffffff;
+      --ink: #1f2937;
+      --muted: #667085;
+      --line: #d6d3cc;
+      --accent: #0f766e;
+      --submitted: #166534;
+      --built: #1d4ed8;
+      --scouted: #92400e;
+      --blocked: #b91c1c;
+    }}
+    body {{
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(15, 118, 110, 0.14), transparent 30%),
+        radial-gradient(circle at top right, rgba(29, 78, 216, 0.10), transparent 25%),
+        var(--bg);
+    }}
+    .wrap {{ max-width: 1440px; margin: 0 auto; padding: 32px; }}
+    h1 {{ margin: 0 0 8px; font-size: 32px; letter-spacing: -0.03em; }}
+    .sub {{ color: var(--muted); margin-bottom: 20px; }}
+    .stats {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 12px; margin-bottom: 20px; }}
+    .stat {{ background: rgba(255,255,255,0.82); backdrop-filter: blur(8px); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05); }}
+    .stat span {{ display:block; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }}
+    .stat strong {{ display:block; margin-top: 6px; font-size: 22px; }}
+    .sheet {{ background: rgba(255,255,255,0.9); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08); }}
+    .table-wrap {{ overflow: auto; max-height: calc(100vh - 240px); }}
+    table {{ width: 100%; border-collapse: collapse; min-width: 1400px; }}
+    thead th {{ position: sticky; top: 0; z-index: 1; background: #f8fafc; border-bottom: 1px solid var(--line); text-align: left; padding: 12px 14px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }}
+    tbody td {{ border-bottom: 1px solid #ece8df; padding: 12px 14px; vertical-align: top; }}
+    tbody tr:nth-child(even) {{ background: #fcfbf7; }}
+    tbody tr:hover {{ background: #f5faf9; }}
+    .badge {{ display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }}
+    .badge.submitted {{ background: rgba(22, 101, 52, 0.12); color: var(--submitted); }}
+    .badge.built {{ background: rgba(29, 78, 216, 0.12); color: var(--built); }}
+    .badge.scouted {{ background: rgba(146, 64, 14, 0.12); color: var(--scouted); }}
+    .badge.blocked {{ background: rgba(185, 28, 28, 0.12); color: var(--blocked); }}
+    .badge.other {{ background: rgba(100, 116, 139, 0.12); color: #475569; }}
+    a {{ color: var(--accent); text-decoration: none; }}
+    a:hover {{ text-decoration: underline; }}
+    .meta {{ display:flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--muted); font-size: 14px; margin-bottom: 10px; }}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Mercury Job Tracker</h1>
+    <div class="sub">Spreadsheet view generated from data/jobs/*. Each row is one tracked job position.</div>
+    <div class="meta"><div>Generated {cell(generated)}</div><div>Rows: {total}</div></div>
+    <div class="stats">{summary_html}</div>
+    <div class="sheet">
+      <div class="table-wrap">
+        <table>
+          <thead><tr>{''.join(f'<th>{h}</th>' for h in headers)}</tr></thead>
+          <tbody>{''.join(body_rows)}</tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+"""
+
+    output_path.write_text(html_doc)
+
+
+def cmd_sheet():
+    """Export a spreadsheet-friendly job tracker to CSV and HTML."""
+    rows = _job_tracker_rows()
+    output_dir = CFG.explorer / "data"
+    csv_path = output_dir / "job_tracker.csv"
+    html_path = output_dir / "job_tracker.html"
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    columns = [
+        "slug", "company", "position", "status", "location", "remote", "salary_range",
+        "source", "search_priority", "date_posted", "date_scouted", "apply_url",
+        "last_status_date", "last_status_note",
+    ]
+
+    with csv_path.open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
+
+    _write_job_tracker_html(rows, html_path)
+
+    print(f"Wrote {len(rows)} job rows")
+    print(f"  CSV:  {csv_path}")
+    print(f"  HTML: {html_path}")
 
 
 def jobs_with_status(status: str) -> list[Path]:

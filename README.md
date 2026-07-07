@@ -58,6 +58,8 @@ All other dependencies (Chrome, Node.js, Python, tectonic, Xvfb) are installed b
    python scripts/pipeline submit      # Submit all built applications
    python scripts/pipeline status      # Check progress
    python scripts/pipeline watch       # Live dashboard
+   python scripts/pipeline sheet       # Export CSV/HTML tracker view
+   .venv/bin/uvicorn job_tracker_app:app --app-dir scripts --reload  # FastAPI tracker UI
    ```
 
    Or open Claude Code in the project directory and use it conversationally.

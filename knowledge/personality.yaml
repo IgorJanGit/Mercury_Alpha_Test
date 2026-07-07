@@ -1,0 +1,13 @@
+# Personality & History — 35 Q&A
+# Used by AI agents to write more authentic cover letters and form responses.
+# Format: list of question/answer pairs.
+# Paste your answers below and click Save on the Profile page.
+
+questions:
+  - q: "Question 1 — replace with your actual question"
+    a: "Your answer here"
+
+  - q: "Question 2 — replace with your actual question"
+    a: "Your answer here"
+
+  # ... add all 35 below
