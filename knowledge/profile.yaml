@@ -32,7 +32,9 @@ education:
     start_date: "TODO: YYYY-MM"
     end_date: "2025-05"
     gpa: 3.54
-    activities: []
+    activities:
+      - "Event Planning Officer, Computer Science Club"
+      - "Capstone team won 'Most Promising Innovation' at Computer Vision Expo 2024 for YOLO-based object tracking project"
     location: "Bellevue, WA"
 
 work_authorization:

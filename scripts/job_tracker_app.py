@@ -106,6 +106,12 @@ class ManualAssistRequest(BaseModel):
     context: str | None = Field(default="", max_length=8000)
 
 
+class PipelineRunRequest(BaseModel):
+    stage: str = Field(min_length=1, max_length=20)   # "scout" | "build" | "submit"
+    keywords: str | None = Field(default="", max_length=300)
+    location: str | None = Field(default="", max_length=200)
+
+
 class ProfileSectionSave(BaseModel):
     section: str = Field(min_length=1, max_length=100)   # "profile", "skills", "experience/<slug>", "projects/<slug>"
     yaml_content: str = Field(min_length=0, max_length=100_000)
@@ -399,6 +405,71 @@ def launch_auto_apply_job(job_slug: str) -> str:
 
   threading.Thread(target=_runner, daemon=True).start()
   return str(log_path.relative_to(ROOT_DIR))
+
+
+def build_pipeline_prompt(stage: str, keywords: str, location: str) -> str:
+    if stage == "scout":
+        kw = keywords or "Software Engineer"
+        loc = location or "Seattle, WA"
+        return (
+            f"You are the pipeline orchestrator. Run Stage 1 (Scouting) only.\n"
+            f"Spawn a Job-Scouter agent to search for '{kw}' jobs in '{loc}'.\n"
+            "Check data/jobs/scout-state.yaml to resume from where the last scout left off.\n"
+            "Report how many new jobs were saved when done."
+        )
+    elif stage == "build":
+        return (
+            "You are the pipeline orchestrator. Run Stage 3 (Build) only.\n"
+            "Find all jobs with status: scouted in data/jobs/.\n"
+            "For each scouted job, spawn a Job-Application-Builder agent.\n"
+            "Multiple builds can run in parallel.\n"
+            "Report how many succeeded and failed when done."
+        )
+    elif stage == "submit":
+        return (
+            "You are the pipeline orchestrator. Run Stage 5 (Submit) only.\n"
+            "Find all jobs with status: built in data/jobs/.\n"
+            "For each built job, spawn a Job-Submiter agent.\n"
+            "Report results when done."
+        )
+    else:
+        raise ValueError(f"Unknown pipeline stage: {stage}")
+
+
+def launch_pipeline_stage(stage: str, keywords: str = "", location: str = "") -> str:
+    LOGS_DIR.mkdir(parents=True, exist_ok=True)
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    log_path = LOGS_DIR / f"pipeline_{stage}_{timestamp}.log"
+    prompt = build_pipeline_prompt(stage, keywords, location)
+
+    command = [
+        "claude",
+        "-p",
+        prompt,
+        "--dangerously-skip-permissions",
+        "--max-turns",
+        "180",
+    ]
+
+    def _runner() -> None:
+        with log_path.open("a", encoding="utf-8") as log_file:
+            log_file.write(f"[{now_timestamp()}] Starting pipeline stage: {stage}\n")
+            log_file.flush()
+            try:
+                process = subprocess.Popen(
+                    command,
+                    cwd=ROOT_DIR,
+                    stdout=log_file,
+                    stderr=subprocess.STDOUT,
+                    text=True,
+                )
+                process.wait()
+                log_file.write(f"\n[{now_timestamp()}] Pipeline stage '{stage}' exited with code {process.returncode}\n")
+            except Exception as exc:
+                log_file.write(f"\n[{now_timestamp()}] Pipeline stage '{stage}' failed to start: {exc}\n")
+
+    threading.Thread(target=_runner, daemon=True).start()
+    return str(log_path.relative_to(ROOT_DIR))
 
 
 def _job_exists_by_url(url: str) -> bool:
@@ -1475,7 +1546,67 @@ def render_job_actions_page() -> str:
     button:hover {{ filter: brightness(1.05); }}
     .note {{ color: var(--muted); font-size: 13px; padding: 0 18px 16px; }}
     .status {{ padding: 0 18px 18px; color: var(--muted); font-size: 14px; }}
+    .pipeline-stages {{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 0;
+    }}
+    .stage-card {{
+      padding: 20px 22px;
+      border-right: 1px solid var(--line);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }}
+    .stage-card:last-child {{ border-right: 0; }}
+    .stage-num {{
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0f766e, #115e59);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }}
+    .stage-body {{ flex: 1; min-width: 0; }}
+    .stage-body h3 {{ margin: 0 0 4px; font-size: 16px; }}
+    .stage-body p {{ margin: 0 0 12px; color: var(--muted); font-size: 13px; line-height: 1.45; }}
+    .stage-inputs {{ display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }}
+    .stage-inputs input {{
+      border: 1px solid #d8d5cf;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font: inherit;
+      background: #fff;
+    }}
+    .stage-btn {{
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 18px;
+      background: linear-gradient(135deg, #0f766e, #115e59);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 8px 18px rgba(15, 118, 110, 0.22);
+    }}
+    .stage-btn:hover {{ filter: brightness(1.06); }}
+    .stage-btn:disabled {{ opacity: 0.55; cursor: not-allowed; filter: none; }}
+    .stage-status {{
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      word-break: break-word;
+    }}
     @media (max-width: 960px) {{
+      .pipeline-stages {{ grid-template-columns: 1fr; }}
+      .stage-card {{ border-right: 0; border-bottom: 1px solid var(--line); }}
+      .stage-card:last-child {{ border-bottom: 0; }}
       .field, .field.wide {{ grid-column: 1 / -1; }}
     }}
   </style>
@@ -1488,6 +1619,50 @@ def render_job_actions_page() -> str:
       <div>Generated {escape(generated)}</div>
       <div><a href='/'>Job Tracker</a> • <a href='/application-notes'>Application Notes</a> • <a href='/manual-assist'>Manual Assist</a> • <a href='/profile'>Profile</a></div>
     </div>
+
+    <section class='panel'>
+      <div class='panel-header'>
+        <h2>Pipeline Stages</h2>
+        <p>Run Scout, Build, or Submit stages for all eligible jobs. Each stage launches in the background — check scripts/logs/ for output.</p>
+      </div>
+      <div class='pipeline-stages'>
+
+        <div class='stage-card'>
+          <div class='stage-num'>1</div>
+          <div class='stage-body'>
+            <h3>Scout</h3>
+            <p>Search job boards for new openings and save them to data/jobs/.</p>
+            <div class='stage-inputs'>
+              <input id='scout-keywords' placeholder='Keywords (e.g. Software Engineer)'>
+              <input id='scout-location' placeholder='Location (e.g. Seattle, WA)'>
+            </div>
+            <button type='button' class='stage-btn' id='scout-btn'>Run Scout</button>
+            <div class='stage-status' id='scout-status'></div>
+          </div>
+        </div>
+
+        <div class='stage-card'>
+          <div class='stage-num'>2</div>
+          <div class='stage-body'>
+            <h3>Build</h3>
+            <p>Generate tailored resume + cover letter for all <strong>scouted</strong> jobs.</p>
+            <button type='button' class='stage-btn' id='build-btn'>Run Build</button>
+            <div class='stage-status' id='build-status'></div>
+          </div>
+        </div>
+
+        <div class='stage-card'>
+          <div class='stage-num'>3</div>
+          <div class='stage-body'>
+            <h3>Submit</h3>
+            <p>Fill and submit application forms for all <strong>built</strong> jobs.</p>
+            <button type='button' class='stage-btn' id='submit-btn'>Run Submit</button>
+            <div class='stage-status' id='submit-status'></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
 
     <section class='panel'>
       <div class='panel-header'>
@@ -1669,6 +1844,51 @@ def render_job_actions_page() -> str:
       }} catch (error) {{
         autoApplyStatus.textContent = `Error: ${{error.message}}`;
       }}
+    }});
+
+    const runPipelineStage = async (stage, statusEl, btn) => {{
+      const keywords = stage === 'scout' ? (document.getElementById('scout-keywords')?.value.trim() || '') : '';
+      const location = stage === 'scout' ? (document.getElementById('scout-location')?.value.trim() || '') : '';
+
+      btn.disabled = true;
+      statusEl.textContent = `Starting ${{stage}}…`;
+
+      try {{
+        const response = await fetch('/api/pipeline-run', {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{ stage, keywords, location }}),
+        }});
+
+        const body = await response.json();
+        if (!response.ok) {{
+          throw new Error(body.detail || `Failed to start ${{stage}}`);
+        }}
+
+        statusEl.textContent = `Running — log: ${{body.log_path}}`;
+      }} catch (error) {{
+        statusEl.textContent = `Error: ${{error.message}}`;
+      }} finally {{
+        btn.disabled = false;
+      }}
+    }};
+
+    document.getElementById('scout-btn')?.addEventListener('click', () => {{
+      const el = document.getElementById('scout-status');
+      const btn = document.getElementById('scout-btn');
+      runPipelineStage('scout', el, btn);
+    }});
+
+    document.getElementById('build-btn')?.addEventListener('click', () => {{
+      const el = document.getElementById('build-status');
+      const btn = document.getElementById('build-btn');
+      runPipelineStage('build', el, btn);
+    }});
+
+    document.getElementById('submit-btn')?.addEventListener('click', () => {{
+      const el = document.getElementById('submit-status');
+      const btn = document.getElementById('submit-btn');
+      runPipelineStage('submit', el, btn);
     }});
   </script>
 </body>
@@ -1901,6 +2121,19 @@ def api_record_application_stage(payload: ApplicationStageRecord) -> dict[str, s
 @app.post("/api/auto-apply-link")
 def api_auto_apply_link(payload: AutoApplyLinkRequest) -> dict[str, str]:
     return queue_auto_apply_from_link(payload)
+
+
+@app.post("/api/pipeline-run")
+def api_pipeline_run(payload: PipelineRunRequest) -> dict[str, str]:
+    stage = payload.stage.strip().lower()
+    if stage not in {"scout", "build", "submit"}:
+        raise HTTPException(status_code=400, detail="stage must be 'scout', 'build', or 'submit'")
+    log_path = launch_pipeline_stage(
+        stage,
+        keywords=(payload.keywords or "").strip(),
+        location=(payload.location or "").strip(),
+    )
+    return {"stage": stage, "status": "queued", "log_path": log_path}
 
 
 @app.post("/api/manual-assist-answer")
