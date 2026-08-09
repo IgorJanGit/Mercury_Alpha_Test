@@ -11,6 +11,8 @@ from __future__ import annotations
 import csv
 import html
 import io
+import json
+import os
 import re
 import sqlite3
 import subprocess
@@ -20,6 +22,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 import yaml
 from fastapi import FastAPI, HTTPException
@@ -663,30 +667,98 @@ def queue_auto_apply_from_link(payload: AutoApplyLinkRequest) -> dict[str, str]:
     }
 
 
-    def generate_manual_assist_answer(payload: ManualAssistRequest) -> dict[str, str]:
-      question = payload.question.strip()
-      context = (payload.context or "").strip()
-      job_ref = (payload.job_ref or "").strip()
+def _generate_with_ollama(prompt: str, timeout_seconds: int = 120) -> str:
+    endpoint = os.getenv("OLLAMA_API_URL", "http://172.18.176.1:11434/api/generate")
+    model = os.getenv("OLLAMA_MODEL", "llama3.2:3b")
+    payload = {
+        "model": model,
+        "prompt": prompt,
+        "stream": False,
+    }
+    request = Request(
+        endpoint,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
 
-      if not question:
+    try:
+        with urlopen(request, timeout=timeout_seconds) as response:
+            body = response.read().decode("utf-8")
+    except HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace") if hasattr(exc, "read") else str(exc)
+        raise HTTPException(status_code=502, detail=f"Ollama API error: {detail}") from exc
+    except URLError as exc:
+        raise HTTPException(
+            status_code=503,
+            detail="Could not reach Ollama. Make sure it is running on localhost:11434.",
+        ) from exc
+
+    try:
+        data = json.loads(body)
+    except json.JSONDecodeError as exc:
+        raise HTTPException(status_code=502, detail="Invalid JSON response from Ollama") from exc
+
+    answer = str(data.get("response") or "").strip()
+    if not answer:
+        raise HTTPException(status_code=502, detail="Ollama returned an empty response")
+    return answer
+
+
+def _generate_with_claude(prompt: str, timeout_seconds: int = 120) -> str:
+    try:
+        result = subprocess.run(
+            [
+                "claude",
+                "-p",
+                prompt,
+                "--dangerously-skip-permissions",
+                "--max-turns",
+                "80",
+            ],
+            cwd=ROOT_DIR,
+            capture_output=True,
+            text=True,
+            timeout=timeout_seconds,
+            check=False,
+        )
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail="Claude CLI not found on this machine") from exc
+    except subprocess.TimeoutExpired as exc:
+        raise HTTPException(status_code=504, detail="AI answer timed out; try a shorter prompt") from exc
+
+    answer = (result.stdout or "").strip()
+    if result.returncode != 0 or not answer:
+        stderr = (result.stderr or "").strip()
+        detail = stderr or "AI assistant failed to generate an answer"
+        raise HTTPException(status_code=502, detail=detail)
+    return answer
+
+
+def generate_manual_assist_answer(payload: ManualAssistRequest) -> dict[str, str]:
+    question = payload.question.strip()
+    context = (payload.context or "").strip()
+    job_ref = (payload.job_ref or "").strip()
+
+    if not question:
         raise HTTPException(status_code=400, detail="Question is required")
 
-      job_summary = ""
-      if job_ref:
+    job_summary = ""
+    if job_ref:
         try:
-          job_yaml = _find_job_yaml(job_ref)
-          row = read_job_yaml(job_yaml)
-          job_summary = (
-            f"Company: {row.get('company', '')}\n"
-            f"Position: {row.get('position', '')}\n"
-            f"Location: {row.get('location', '')}\n"
-            f"Source URL: {row.get('apply_url', '')}\n"
-          )
+            job_yaml = _find_job_yaml(job_ref)
+            row = read_job_yaml(job_yaml)
+            job_summary = (
+                f"Company: {row.get('company', '')}\n"
+                f"Position: {row.get('position', '')}\n"
+                f"Location: {row.get('location', '')}\n"
+                f"Source URL: {row.get('apply_url', '')}\n"
+            )
         except HTTPException:
-          # Keep going; job_ref is optional for this workflow.
-          pass
+            # Keep going; job_ref is optional for this workflow.
+            pass
 
-      prompt = (
+    prompt = (
         "You are helping fill a job application form manually. "
         "Write one concise, professional answer in first person. "
         "Return plain text only (no markdown).\n\n"
@@ -694,39 +766,23 @@ def queue_auto_apply_from_link(payload: AutoApplyLinkRequest) -> dict[str, str]:
         f"Additional Context:\n{context or 'None'}\n\n"
         f"Question:\n{question}\n\n"
         "Answer:"
-      )
+    )
 
-      try:
-        result = subprocess.run(
-          [
-            "claude",
-            "-p",
-            prompt,
-            "--dangerously-skip-permissions",
-            "--max-turns",
-            "80",
-          ],
-          cwd=ROOT_DIR,
-          capture_output=True,
-          text=True,
-          timeout=120,
-          check=False,
+    provider = os.getenv("MANUAL_ASSIST_PROVIDER", "ollama").strip().lower()
+    if provider == "ollama":
+        answer = _generate_with_ollama(prompt)
+    elif provider == "claude":
+        answer = _generate_with_claude(prompt)
+    else:
+        raise HTTPException(
+            status_code=400,
+            detail="Unsupported MANUAL_ASSIST_PROVIDER. Use 'ollama' or 'claude'.",
         )
-      except FileNotFoundError as exc:
-        raise HTTPException(status_code=503, detail="Claude CLI not found on this machine") from exc
-      except subprocess.TimeoutExpired as exc:
-        raise HTTPException(status_code=504, detail="AI answer timed out; try a shorter prompt") from exc
 
-      answer = (result.stdout or "").strip()
-      if result.returncode != 0 or not answer:
-        stderr = (result.stderr or "").strip()
-        detail = stderr or "AI assistant failed to generate an answer"
-        raise HTTPException(status_code=502, detail=detail)
-
-      return {
+    return {
         "answer": answer,
         "job_ref": job_ref,
-      }
+    }
 
 
 def record_submission(payload: SubmissionRecord) -> dict[str, str]:
