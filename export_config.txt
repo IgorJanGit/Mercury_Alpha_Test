@@ -1,0 +1,138 @@
+================================================================
+FILE: .env
+================================================================
+# Pipeline analytics
+POSTHOG_API_KEY=
+POSTHOG_USER_NAME=Igor Janotti
+POSTHOG_DISTINCT_ID=1e02b5d9-6209-43b1-aa39-c7275c09083d
+
+# Optional model API keys
+# DEEP_SEEK_API_KEY=
+# GOOGLE_API_KEY=
+
+# Set to false to disable telemetry
+# ANONYMIZED_TELEMETRY=false
+
+================================================================
+FILE: knowledge/credentials.yaml
+================================================================
+# ATS Platform Credentials — CUSTOMIZE THIS (DO NOT COMMIT the real version)
+# Copy to credentials.yaml and fill in your actual credentials.
+# The submit agent uses these when a platform session has expired.
+
+linkedin:
+  username: ""
+  password: ""
+  note: ""
+
+indeed:
+  username: ""
+  password: ""
+  note: ""
+
+Upwork:
+  username: ""
+  password: ""
+  note: ""
+
+greenhouse:
+  username: ""
+  password: ""
+  note: ""
+
+dataannotation:
+  username: "igorjanottibusiness@gmail.com"
+  password: "SecurePass123!@#"
+  note: "Created 2026-06-10 for DataAnnotation C++ Engineer - AI Trainer role"
+
+# Add entries as needed for other ATS platforms:
+# greenhouse:
+#   username: "your.email@example.com"
+#   password: "your-password"
+#   note: "Created YYYY-MM-DD for Company Name"
+
+================================================================
+FILE: knowledge/profile.yaml
+================================================================
+# Candidate Profile
+# Used by job application agents for resume tailoring and form filling
+
+personal:
+  full_name: "Igor Janotti"
+  legal_name: "Igor Janotti"
+  preferred_name: "Igor"
+  pronouns: "he/him, "
+
+contact:
+  email: "igorjanottibusiness@gmail.com"
+  phone: "+1 (425) 638-3519"
+  website: "TODO: https://yourwebsite.dev/"
+  github: "https://github.com/IgorJanGit"
+  linkedin: "TODO: https://linkedin.com/in/your-profile"
+
+summary:
+  default: >-
+    Software Engineer with experience in systems-level development, distributed systems, and
+    networked services. Strong foundation in data structures, operating systems, and concurrent
+    programming, with hands-on work building event-driven and device-oriented systems in C/C++
+    and Python. Interested in low-level infrastructure, energy systems, and high-performance
+    distributed services.
+  short: >-
+    Systems-focused Software Engineer experienced in distributed systems, networked services,
+    and event-driven architectures using C/C++ and Python.
+
+education:
+  - institution: "Bellevue College"
+    degree: "Bachelor of Science"
+    field: "Computer Science"
+    start_date: "TODO: YYYY-MM"
+    end_date: "2025-05"
+    gpa: 3.54
+    activities: []
+    location: "Bellevue, WA"
+
+work_authorization:
+  status: "US Citizen"
+  authorized_to_work_in_us: true
+  sponsorship_required: false
+  note: >-
+    US Citizen — no sponsorship required.
+
+relocate: " Yes"
+start: "TODO: 2 weeks notice | Immediately"
+
+cover_letter_notes:
+  tone: >-
+    Professional and direct. Genuine enthusiasm without overselling. Grounded in
+    technical specifics — not vague buzzwords. Reads like a real engineer wrote it,
+    not a template. Confident but not arrogant.
+
+  structure: >-
+    1. Opening: name the role and company, briefly state background, express specific
+       excitement about what the company/team builds (not generic praise).
+    2. PNNL paragraph: lead with the most relevant systems work — BACnet discovery,
+       networked services, event-driven backends, Linux debugging, reliability/scalability.
+    3. Skills/interests paragraph: tie technical skills (C, C++, Python, C#, APIs,
+       async workflows) to the role; express genuine interest in the problem domain
+       (low-level infrastructure, distributed systems, storage, runtime layers, etc.).
+    4. Closing: express eagerness to contribute and learn from the team; thank them.
+       One sentence of role-specific excitement if it fits naturally.
+
+  always_include:
+    - "Reference the PNNL internship — BACnet device discovery, distributed agent-based system, networked services"
+    - "Mention Linux environment experience and system-level debugging"
+    - "Connect to the company's specific technical domain (storage, infra, distributed systems, etc.)"
+    - "Express genuine interest in working close to the system level"
+
+  avoid:
+    - "Don't open with 'I am writing to apply' — use a stronger hook"
+    - "Don't repeat resume bullets verbatim — synthesize and contextualize instead"
+    - "Don't use filler phrases like 'fast-paced environment', 'team player', 'passion for technology'"
+    - "Don't pad the letter — four tight paragraphs is better than five loose ones"
+
+  extra_context: >-
+    Core interests: distributed systems, low-level infrastructure, systems programming,
+    storage systems, event-driven architectures, runtime-layer software. Comfortable
+    working across C, C++, Python, C#. Strong foundation in OS concepts, concurrency,
+    and debugging complex service interactions. Recent CS grad (Bellevue College, May 2025,
+    GPA 3.54). Based in Issaquah, WA — targeting Seattle/Eastside/remote roles.

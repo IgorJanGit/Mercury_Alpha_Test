@@ -8,6 +8,7 @@ data/upwork-scout-state.yaml
 # Credentials & secrets
 .env
 knowledge/credentials.yaml
+portable/my-info/
 
 # Runtime artifacts
 logs/

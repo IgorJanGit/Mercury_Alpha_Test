@@ -1,13 +1,218 @@
-# Personality & History — 35 Q&A
+# Personality & History — Q&A
 # Used by AI agents to write more authentic cover letters and form responses.
-# Format: list of question/answer pairs.
-# Paste your answers below and click Save on the Profile page.
+# Source: Canonical Junior Ubuntu Software Engineer assignment template responses.
 
 questions:
-  - q: "Question 1 — replace with your actual question"
-    a: "Your answer here"
+  - q: "Describe a skill or knowledge you acquired recently that has been impactful for you. Why did you make this investment? What has the outcome been?"
+    a: >-
+      A skill I acquired is learning and understanding how to contribute to open source projects and
+      how to go through and read documentation better. The reason why I made this investment was a
+      mix of my work experience and wanting to contribute to projects that are actually being used by
+      people. I wanted to get better at understanding larger codebases and learning how real software
+      development works outside of school projects. The outcome was making multiple contributions to
+      open source projects such as VOLTTRON and Appwrite. Through this experience, I improved my
+      coding, debugging, and communication skills, while also learning how to work with other
+      developers and follow project standards.
 
-  - q: "Question 2 — replace with your actual question"
-    a: "Your answer here"
+  - q: "What new skill would you like to learn? Why do you think this is important or timely or interesting? Why do you think you will be good at it?"
+    a: >-
+      Currently learning about OpenTelemetry and understanding how it works. OpenTelemetry is
+      important because it is becoming the de facto way to collect observability data. I became
+      interested in it because modern software systems rely heavily on monitoring, metrics, logging,
+      and tracing to understand performance and debug problems. The important part is gaining the
+      skill and building a better understanding of its usage — it will help me better understand how
+      large-scale systems communicate, how developers track issues in production, and how software
+      reliability is maintained.
 
-  # ... add all 35 below
+  - q: "What kinds of software projects have you worked on before? Which operating systems, development environments, languages, databases?"
+    a: >-
+      Worked on projects focused on distributed systems, backend infrastructure, protocol testing,
+      and reliability engineering. During my internship at Pacific Northwest National Laboratory, I
+      worked on Eclipse VOLTTRON — built BACnet device discovery and test automation, debugged
+      multi-service issues, and made a natural language interpreter using LLMs for non-technical
+      users. Also contributed to open-source projects and backend projects involving APIs,
+      automation, and system debugging. OSes: Linux and Windows. Dev tools: VS Code, Git, GDB, log
+      analysis/debugging tools. Languages: Python and C/C++ primarily, additional C# and Java. SQL
+      databases for data validation, storage, and analysis.
+
+  - q: "Would you describe yourself as a high quality coder? Why?"
+    a: >-
+      Yes. I follow best coding practices focused on maintainability, readability, and writing code
+      with the next developer in mind. I care about software security and avoid unnecessary or
+      redundant comments. The most important thing for me is readability — making sure the code is
+      easy for the next developer to understand, whether they are maintaining it or adding new
+      features.
+
+  - q: "Describe your experience building large systems with many services. What are the key things to think about in regard to architecture, maintainability, and reliability?"
+    a: >-
+      Limited direct experience with very large systems, but at PNNL I learned the importance of
+      keeping systems contained and modular so they are easier to maintain and debug. Consistent
+      tests for each segment of a project improve reliability and catch issues early. Good
+      integration, architecture, and communication between services, APIs, and data components are
+      critical in larger systems.
+
+  - q: "Outline your thoughts on quality in software development. What practices are most effective to drive improvements in quality?"
+    a: >-
+      Maintaining good and up-to-date unit tests by either modifying existing ones or adding new
+      ones is essential. Comments should be kept to a necessary minimum so they do not clutter the
+      code. Having a clear plan and keeping it updated is important since requirements will change —
+      a good plan should be flexible and adaptable while still keeping the team aligned.
+
+  - q: "Outline your thoughts on documentation in large software projects. What practices should teams follow? What are great examples of open source docs?"
+    a: >-
+      Documentation should not live in code comments unless absolutely necessary — it should be
+      external, either in a documentation site or a separate folder, so it stays organized,
+      scalable, and easy to maintain separately from the codebase. Good documentation should explain
+      how the system works and the mindset behind the design, not just what the code is doing. It
+      should focus on architecture, setup, and how to contribute so new developers can understand
+      the system quickly. OpenTelemetry is a good example of clear and well-labeled open source
+      documentation.
+
+  - q: "Outline your thoughts on user experience, usability and design in software. How do you lead teams to deliver outstanding user experience?"
+    a: >-
+      Good UX means the user can naturally flow through the software without having to think too
+      hard or search for how to do basic things. If the experience feels intuitive and predictable,
+      it is successful. To lead teams toward good UX: keep things simple, reduce unnecessary
+      complexity, and constantly think from the user's perspective. Value feedback and iteration —
+      make small improvements based on how real users interact with the system rather than assuming
+      what they need.
+
+  - q: "Outline your thoughts on performance in software engineering. How do you ensure that your product is fast?"
+    a: >-
+      Performance comes down to testing, identifying bottlenecks, and optimizing where it actually
+      matters instead of guessing. Focus on profiling to figure out which parts of the system are
+      slow before making changes. Writing modular code makes it easier to improve or replace
+      specific parts without breaking the whole system — you can optimize components independently
+      instead of rewriting everything.
+
+  - q: "Outline your thoughts on security in software engineering. How do you lead your engineers to improve their security posture and awareness?"
+    a: >-
+      Security should be part of the foundation from the start. It should be built into the design
+      early so it becomes a stable baseline, then improved over time as the system grows. Good
+      engineering practice is to always consider security when handling design, input validation,
+      and avoiding risky patterns from the beginning — so it does not become something that is
+      'added later' and harder to fix.
+
+  - q: "Outline your thoughts on devops and devsecops. Which practices are effective, and which are overrated?"
+    a: >-
+      DevOps is about improving how developers and operations work together using automation,
+      testing, and continuous improvement. Developers should already be doing many DevOps practices
+      like automated testing, CI/CD, and continuous small improvements. Good operation documents
+      and monitoring systems are essential. In case of incidents in production the focus should
+      first be on minimizing impact for users. DevSecOps adds security into every step of the
+      process — security should be continuous and added early, not only at the end.
+
+  - q: "Outline your thoughts on open source software development. What is important to get right? What open source projects have you worked on?"
+    a: >-
+      The most important thing in open-source projects is documentation. I would rather work with a
+      slightly less well-built project that has strong documentation than a better project with poor
+      documentation. Open-source projects I have worked on include Appwrite and VOLTTRON, mainly as
+      a contributor rather than a maintainer. (VOLTTRON work is not yet publicly visible — PNNL has
+      not made the repository public.)
+
+  - q: "How comprehensive would you say your knowledge of a Linux distribution is, from the kernel up? How familiar are you with low-level system architecture, runtimes, and Linux distro packaging?"
+    a: >-
+      Familiar with Linux as a user. I like working in a containerized-like setup because it keeps
+      environments clean and makes it easier to develop and separate workspaces. My understanding
+      comes from coursework, my internship, and personal projects. At PNNL I worked in Linux
+      environments while contributing to VOLTTRON, which helped me get more comfortable with
+      debugging, logs, and system behavior in a real distributed system. Knowledge is still growing
+      in deeper low-level areas like kernel internals, runtimes, and packaging.
+
+  - q: "Detail your experience and contributions to any Linux distributions."
+    a: >-
+      Worked with Ubuntu and Debian mainly as development and runtime environments for coursework
+      and projects. Comfortable using them for development workflows, package installation,
+      debugging, and running services. Have not yet made direct upstream contributions to Linux
+      distributions — most contribution experience has been in application-level open-source
+      projects like Appwrite and VOLTTRON.
+
+  - q: "Outline your experience with software packaging."
+    a: >-
+      Used Dockerfiles for projects to containerize applications and manage consistent development
+      environments. Outside of Docker, do not yet have direct experience with Debian packages,
+      RPMs, Snaps, or Nix — but understand the general purpose and am interested in gaining more
+      experience in those areas.
+
+  - q: "According to your experience so far, how would you engineer a release pipeline for a major software project?"
+    a: >-
+      Use a CI/CD automation pipeline starting by focusing on major, high-impact tests first —
+      build verification, integration tests, and unit tests. Gradually add smaller and more niche
+      tests to cover edge cases and specific scenarios as the system grows. In the run-up to a
+      release, continuously run tests to catch regressions early and validate different usage
+      scenarios. Build confidence step by step: start broad with general usage coverage, then cover
+      specific cases so that every release is stable and well-tested before deployment.
+
+  - q: "How did you rank in your final year of high school in mathematics?"
+    a: "My high school did not use formal class rankings. I completed the required coursework and maintained satisfactory performance."
+
+  - q: "Please state your high school graduation results or university entrance results, and explain the grading system used."
+    a: "My school used a standard 4.0 GPA grading system. Final academic performance was evaluated based on GPA across coursework rather than class ranking. I had a 3.00."
+
+  - q: "Can you make a case that you are in the top 5% in your academic year, or top 1%?"
+    a: "My high school did not use formal ranking or publish student percentiles. In my current studies my GPA is 3.54 on a 4.0 scale, which reflects consistent academic performance and improvement in my last year."
+
+  - q: "What sort of high school student were you? Outside of class, what were your interests and hobbies? What would your high school peers remember you for?"
+    a: "Generally quiet but friendly and helpful. Outside of class I enjoyed reading history and painting models."
+
+  - q: "Which university and degree did you choose? What other universities did you consider, and why did you select that one?"
+    a: "Chose Bellevue College for a Bachelor's in Computer Science. Also considered other local schools such as Bothell but decided to continue at Bellevue College since I was already enrolled and had been accepted into the CS bachelor's program."
+
+  - q: "Overall, what was your degree result and how did that reflect on your ability?"
+    a: "Bachelor's in Computer Science from Bellevue College. Grading system is a 4.0 GPA scale. Academic performance reflects steady progress through CS fundamentals and related technical subjects."
+
+  - q: "During all of your education years, can you describe any achievements that were truly exceptional?"
+    a: >-
+      During my college capstone project, my team won the 'Most Promising Innovation' award at the
+      Computer Vision Expo 2024 for our project 'Following Mechanics with our YOLO Model.' This
+      recognition highlighted the project's innovation and practical application of computer vision
+      techniques.
+
+  - q: "What leadership roles did you take on during your education? Did you conceive of, and drive to completion, any initiatives outside of your required classwork?"
+    a: >-
+      Held an event planning role in my computer science club — organized meetings and coordinated
+      timelines for group activities and projects. In team projects, I often helped structure
+      schedules, set deadlines, and keep the group aligned. Outside of coursework, took initiative
+      to learn independently, including exploring open-source projects such as OpenTelemetry.
+
+  - q: "Outline your thoughts on the mission of Canonical. What is it about the company's purpose and goals which is most appealing to you?"
+    a: >-
+      I strongly align with Canonical's mission of making open-source software accessible to
+      everyone and enabling global collaboration through open-source communities. I am especially
+      drawn to building tools that are widely usable and benefit the public. Ubuntu is my preferred
+      Linux distribution and I would love to work on it.
+
+  - q: "What do you see as risky or mistaken in our offering, positioning or strategy?"
+    a: "Concerned about how you deliver a product that is free and high quality but still have customers paying for premium support if the product is 'good enough.'"
+
+  - q: "How should Canonical set about winning, commercially?"
+    a: >-
+      Continue strengthening its open-source foundation while building strong commercial value on
+      top — enterprise support, managed services, and premium features. Combining deep expertise in
+      open source with the ability to deliver reliable paid offerings for organizations that need
+      scale, security, and long-term support.
+
+  - q: "How should Canonical amplify its impact in open source?"
+    a: >-
+      Engage more directly with universities and students through courses, workshops, and
+      open-source contribution programs. There is often limited exposure to open-source development
+      in college curricula — earlier involvement could help more students understand and contribute
+      to real-world projects.
+
+  - q: "Why do you most want to work for Canonical?"
+    a: >-
+      Drawn to Canonical because of its focus on continuous improvement and progression through
+      open source. I enjoy learning and want to be in an environment where I am constantly growing
+      while contributing to meaningful projects. I am especially motivated by the idea that the code
+      I work on could be used by people and systems in real-world applications. I also appreciate
+      Canonical's focus on sustainability, which aligns with my interest in past projects related to
+      energy efficiency and environmental impact.
+
+  - q: "What gives you the most satisfaction at work?"
+    a: "Seeing a feature I worked on pass all unit tests, get merged into the main branch, and knowing it will be used by others. Consistent learning and growing as a developer."
+
+  - q: "What would you most want to change about Canonical?"
+    a: "I do not have enough direct experience with Canonical to suggest specific changes. I would need to gain more exposure to the internal workflows and culture before forming a strong opinion."
+
+  - q: "What gets you most excited about this role?"
+    a: "Contributing to open-source projects and knowing that the project I am working on will be used in real-world systems by many people. Also motivated by the opportunity to constantly learn, grow, and improve as an engineer."

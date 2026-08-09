@@ -11,6 +11,8 @@ languages:
     proficiency: intermediate
   - name: Java
     proficiency: intermediate
+  - name: SQL
+    proficiency: intermediate
 
 frameworks_and_libraries:
   ai_and_ml:

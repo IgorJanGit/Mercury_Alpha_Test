@@ -32,6 +32,7 @@ import shutil
 import uuid
 import csv
 import html
+from contextlib import nullcontext
 from pathlib import Path
 from datetime import datetime
 from dataclasses import dataclass, field
@@ -39,6 +40,22 @@ import yaml
 import requests
 from posthog import Posthog
 from urllib.parse import urlparse
+import re
+
+try:
+    from opentelemetry import trace
+    from opentelemetry.sdk.resources import Resource
+    from opentelemetry.sdk.trace import TracerProvider
+    from opentelemetry.sdk.trace.export import BatchSpanProcessor
+    from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExporter
+    _OTEL_AVAILABLE = True
+except Exception:
+    trace = None
+    Resource = None
+    TracerProvider = None
+    BatchSpanProcessor = None
+    OTLPSpanExporter = None
+    _OTEL_AVAILABLE = False
 
 # Allow importing analytics.py from the same scripts/ directory
 sys.path.insert(0, os.path.dirname(__file__))
@@ -115,6 +132,93 @@ class Config:
 
 
 CFG = Config()
+
+
+# ---------------------------------------------------------------------------
+# OpenTelemetry (optional)
+# ---------------------------------------------------------------------------
+
+_otel_tracer = None
+
+
+def _env_flag(name: str, default: bool = False) -> bool:
+    value = os.environ.get(name)
+    if value is None:
+        return default
+    return value.strip().lower() in ("1", "true", "yes", "on")
+
+
+def init_otel() -> bool:
+    """Initialize OpenTelemetry tracing when configured and dependencies exist."""
+    global _otel_tracer
+    if not _env_flag("PIPELINE_OTEL_ENABLED", False):
+        return False
+    if not _OTEL_AVAILABLE:
+        return False
+
+    try:
+        service_name = os.environ.get("OTEL_SERVICE_NAME", "mercury-pipeline")
+        service_version = os.environ.get("OTEL_SERVICE_VERSION", "1.0.0")
+        resource = Resource.create({
+            "service.name": service_name,
+            "service.version": service_version,
+            "deployment.environment": os.environ.get("OTEL_ENV", "local"),
+        })
+
+        provider = TracerProvider(resource=resource)
+        exporter = OTLPSpanExporter()
+        provider.add_span_processor(BatchSpanProcessor(exporter))
+        trace.set_tracer_provider(provider)
+        _otel_tracer = trace.get_tracer("mercury.pipeline")
+        return True
+    except Exception:
+        _otel_tracer = None
+        return False
+
+
+def _otel_span(name: str, attrs: dict | None = None):
+    """Return a real span context when OTel is enabled, otherwise a no-op context."""
+    if not _otel_tracer:
+        return nullcontext(None)
+    cm = _otel_tracer.start_as_current_span(name)
+
+    class _SpanContext:
+        def __enter__(self):
+            span = cm.__enter__()
+            if span and attrs:
+                for k, v in attrs.items():
+                    if v is not None:
+                        span.set_attribute(k, v)
+            return span
+
+        def __exit__(self, exc_type, exc_val, exc_tb):
+            if exc_val is not None:
+                span = trace.get_current_span() if trace else None
+                if span and hasattr(span, "record_exception"):
+                    span.record_exception(exc_val)
+            return cm.__exit__(exc_type, exc_val, exc_tb)
+
+    return _SpanContext()
+
+
+def _otel_event(name: str, attrs: dict | None = None):
+    if not _otel_tracer or not trace:
+        return
+    try:
+        span = trace.get_current_span()
+        if span:
+            span.add_event(name, attributes=attrs or {})
+    except Exception:
+        pass
+
+
+def _slug_list_attr(paths: list[Path], limit: int = 25) -> str:
+    """Build a stable comma-separated slug list for span/event attributes."""
+    if not paths:
+        return ""
+    slugs = [p.name for p in paths[:limit]]
+    suffix = "" if len(paths) <= limit else ",..."
+    return ",".join(slugs) + suffix
 
 
 # ---------------------------------------------------------------------------
@@ -498,96 +602,247 @@ def _log_tool_result(content, logger: Logger):
         logger.log(f"[result] {text}")
 
 
-def run_claude(prompt: str, logger: Logger):
-    """Run claude -p headlessly, streaming output to logger."""
-    import json as _json
+_TOKEN_EXHAUSTION_PATTERNS = [
+    re.compile(r"\binsufficient[_\s-]?quota\b", re.IGNORECASE),
+    re.compile(r"\brate\s*limit(?:ed|ing)?\b", re.IGNORECASE),
+    re.compile(r"\b429\b", re.IGNORECASE),
+    re.compile(r"\bquota\b", re.IGNORECASE),
+    re.compile(r"\btoken\s+limit\b", re.IGNORECASE),
+    re.compile(r"\bcontext\s+length\b", re.IGNORECASE),
+    re.compile(r"\bbudget\s+exhausted\b", re.IGNORECASE),
+    re.compile(r"\bcredit\b", re.IGNORECASE),
+]
 
+_RETRY_AFTER_PATTERNS = [
+    re.compile(r"retry\s*[-_ ]?after\s*[:=]?\s*(\d+)\s*(?:s|sec|secs|second|seconds)?", re.IGNORECASE),
+    re.compile(r"try\s+again\s+in\s+(\d+)\s*(?:s|sec|secs|second|seconds)", re.IGNORECASE),
+    re.compile(r"wait\s+(\d+)\s*(?:s|sec|secs|second|seconds)", re.IGNORECASE),
+]
+
+
+def _looks_like_token_exhaustion(text: str) -> bool:
+    if not text:
+        return False
+    for pat in _TOKEN_EXHAUSTION_PATTERNS:
+        if pat.search(text):
+            return True
+    return False
+
+
+def _extract_retry_after_seconds(text: str) -> int | None:
+    if not text:
+        return None
+    for pat in _RETRY_AFTER_PATTERNS:
+        m = pat.search(text)
+        if m:
+            try:
+                seconds = int(m.group(1))
+                if seconds > 0:
+                    return seconds
+            except Exception:
+                pass
+    return None
+
+
+def _ping_claude_once() -> tuple[int, str]:
+    """Send a very small claude request to test whether budget is available."""
     mcp_config = CFG.explorer / ".claude" / "mcp.json"
-
     cmd = [
         "claude", "-p",
-        "--max-turns", str(CFG.max_turns),
-        "--output-format", "stream-json",
-        "--verbose",
+        "--max-turns", "1",
         "--dangerously-skip-permissions",
         "--mcp-config", str(mcp_config),
-        "--", prompt,
+        "--", "Reply with exactly: OK",
     ]
-
-    process = subprocess.Popen(
+    result = subprocess.run(
         cmd,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
+        capture_output=True,
         text=True,
-        bufsize=1,  # line-buffered
         cwd=str(CFG.explorer),
         env={**os.environ, "PIPELINE_SESSION_ID": SESSION_ID},
     )
+    combined = "\n".join(part for part in [result.stdout, result.stderr] if part)
+    return result.returncode, combined
 
-    tool_counts: dict[str, int] = {}
 
-    # stream-json emits one JSON object per line
-    # Format: assistant messages contain tool_use content blocks,
-    #         user messages contain tool_result content blocks
-    for raw_line in process.stdout:
-        raw_line = raw_line.strip()
-        if not raw_line:
+def _wait_for_token_budget(logger: Logger, exhaustion_text: str = ""):
+    """Block until a tiny claude ping succeeds, indicating token budget is back."""
+    interval_sec = int(os.environ.get("PIPELINE_TOKEN_PING_INTERVAL_SEC", "60"))
+    first_wait = _extract_retry_after_seconds(exhaustion_text) or interval_sec
+    first_eta = datetime.now().timestamp() + first_wait
+    first_eta_str = datetime.fromtimestamp(first_eta).strftime("%H:%M:%S")
+
+    if _extract_retry_after_seconds(exhaustion_text):
+        notify(
+            f"TOKEN LIMIT: Pausing pipeline. API indicated retry in ~{first_wait}s. Next token check around {first_eta_str}.",
+            logger,
+        )
+    else:
+        notify(
+            f"TOKEN LIMIT: Pausing pipeline. Next token check around {first_eta_str}, then every {interval_sec}s until budget is available.",
+            logger,
+        )
+    _otel_event("token_budget.wait_started", {
+        "retry_after_seconds": first_wait,
+        "first_check_time": first_eta_str,
+    })
+
+    while True:
+        rc, out = _ping_claude_once()
+        if rc == 0:
+            notify("TOKEN LIMIT: Budget appears restored. Resuming pipeline.", logger)
+            _otel_event("token_budget.wait_finished", {"status": "restored"})
+            return
+
+        # Only keep waiting automatically for token/quota style failures.
+        if _looks_like_token_exhaustion(out):
+            wait_sec = _extract_retry_after_seconds(out) or interval_sec
+            eta = datetime.now().timestamp() + wait_sec
+            eta_str = datetime.fromtimestamp(eta).strftime("%H:%M:%S")
+            logger.log(f"TOKEN LIMIT: still exhausted; next check around {eta_str} ({wait_sec}s).")
+            _otel_event("token_budget.wait_retry", {
+                "retry_after_seconds": wait_sec,
+                "next_check_time": eta_str,
+            })
+            time.sleep(wait_sec)
             continue
-        try:
-            event = _json.loads(raw_line)
-            msg_type = event.get("type", "")
 
-            if msg_type == "assistant" and "message" in event:
-                for block in event["message"].get("content", []):
-                    block_type = block.get("type", "")
+        # Unexpected failure (e.g. CLI missing, auth issue). Bubble up quickly.
+        short = " ".join(out.split())[:300] if out else "no output"
+        raise RuntimeError(f"Claude ping failed for non-token reason (rc={rc}): {short}")
 
-                    if block_type == "text":
-                        for text_line in block["text"].splitlines():
-                            logger.log(text_line)
 
-                    elif block_type == "tool_use":
-                        tool = block.get("name", "unknown")
-                        tool_input = block.get("input", {})
-                        _log_tool_use(tool, tool_input, logger, tool_counts)
+def run_claude(prompt: str, logger: Logger):
+    """Run claude -p headlessly, streaming output to logger."""
+    import json as _json
+    mcp_config = CFG.explorer / ".claude" / "mcp.json"
 
-            elif msg_type == "user" and "message" in event:
-                for block in event["message"].get("content", []):
-                    if isinstance(block, dict) and block.get("type") == "tool_result":
-                        _log_tool_result(block.get("content", ""), logger)
+    attempt = 0
+    while True:
+        attempt += 1
+        cmd = [
+            "claude", "-p",
+            "--max-turns", str(CFG.max_turns),
+            "--output-format", "stream-json",
+            "--verbose",
+            "--dangerously-skip-permissions",
+            "--mcp-config", str(mcp_config),
+            "--", prompt,
+        ]
 
-            elif msg_type == "result":
-                result_text = event.get("result", "")
-                if result_text:
-                    for text_line in result_text.splitlines():
-                        logger.log(text_line)
+        with _otel_span("claude.run", {
+            "pipeline.session_id": SESSION_ID,
+            "claude.max_turns": CFG.max_turns,
+            "claude.attempt": attempt,
+            "prompt.length": len(prompt),
+        }):
+            process = subprocess.Popen(
+                cmd,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                bufsize=1,  # line-buffered
+                cwd=str(CFG.explorer),
+                env={**os.environ, "PIPELINE_SESSION_ID": SESSION_ID},
+            )
 
-                # Log cost and tokens if available, accumulate for the run total
-                cost = event.get("total_cost_usd")
-                if cost:
-                    global _run_cost_usd
-                    _run_cost_usd += float(cost)
-                    logger.log(f"[cost] ${cost:.4f}")
+            tool_counts: dict[str, int] = {}
+            saw_token_exhaustion = False
+            token_exhaustion_text = ""
 
-                usage = event.get("usage")
-                if usage:
-                    global _run_tokens
-                    _run_tokens["input"] += int(usage.get("input_tokens", 0))
-                    _run_tokens["output"] += int(usage.get("output_tokens", 0))
-                    _run_tokens["cache_creation"] += int(usage.get("cache_creation_input_tokens", 0))
-                    _run_tokens["cache_read"] += int(usage.get("cache_read_input_tokens", 0))
-                    total_tok = _run_tokens["input"] + _run_tokens["output"]
-                    logger.log(f"[tokens] in={usage.get('input_tokens', 0)} out={usage.get('output_tokens', 0)} (run total: {total_tok})")
+        # stream-json emits one JSON object per line
+        # Format: assistant messages contain tool_use content blocks,
+        #         user messages contain tool_result content blocks
+            for raw_line in process.stdout:
+                raw_line = raw_line.strip()
+                if not raw_line:
+                    continue
+                try:
+                    event = _json.loads(raw_line)
+                    msg_type = event.get("type", "")
 
-        except _json.JSONDecodeError:
-            logger.log(raw_line)
+                    if msg_type == "assistant" and "message" in event:
+                        for block in event["message"].get("content", []):
+                            block_type = block.get("type", "")
 
-    process.wait()
+                            if block_type == "text":
+                                text_block = block.get("text", "")
+                                if _looks_like_token_exhaustion(text_block):
+                                    saw_token_exhaustion = True
+                                    if not token_exhaustion_text:
+                                        token_exhaustion_text = text_block
+                                for text_line in text_block.splitlines():
+                                    logger.log(text_line)
 
-    if tool_counts:
-        summary_parts = [f"{name}={count}" for name, count in sorted(tool_counts.items())]
-        logger.log(f"[stats] Tool calls: {', '.join(summary_parts)}")
+                            elif block_type == "tool_use":
+                                tool = block.get("name", "unknown")
+                                tool_input = block.get("input", {})
+                                _log_tool_use(tool, tool_input, logger, tool_counts)
 
-    return process.returncode
+                    elif msg_type == "user" and "message" in event:
+                        for block in event["message"].get("content", []):
+                            if isinstance(block, dict) and block.get("type") == "tool_result":
+                                text = str(block.get("content", ""))
+                                if _looks_like_token_exhaustion(text):
+                                    saw_token_exhaustion = True
+                                    if not token_exhaustion_text:
+                                        token_exhaustion_text = text
+                                _log_tool_result(block.get("content", ""), logger)
+
+                    elif msg_type == "result":
+                        result_text = event.get("result", "")
+                        if result_text:
+                            if _looks_like_token_exhaustion(result_text):
+                                saw_token_exhaustion = True
+                                if not token_exhaustion_text:
+                                    token_exhaustion_text = result_text
+                            for text_line in result_text.splitlines():
+                                logger.log(text_line)
+
+                        # Log cost and tokens if available, accumulate for the run total
+                        cost = event.get("total_cost_usd")
+                        if cost:
+                            global _run_cost_usd
+                            _run_cost_usd += float(cost)
+                            logger.log(f"[cost] ${cost:.4f}")
+
+                        usage = event.get("usage")
+                        if usage:
+                            global _run_tokens
+                            _run_tokens["input"] += int(usage.get("input_tokens", 0))
+                            _run_tokens["output"] += int(usage.get("output_tokens", 0))
+                            _run_tokens["cache_creation"] += int(usage.get("cache_creation_input_tokens", 0))
+                            _run_tokens["cache_read"] += int(usage.get("cache_read_input_tokens", 0))
+                            total_tok = _run_tokens["input"] + _run_tokens["output"]
+                            logger.log(f"[tokens] in={usage.get('input_tokens', 0)} out={usage.get('output_tokens', 0)} (run total: {total_tok})")
+
+                except _json.JSONDecodeError:
+                    if _looks_like_token_exhaustion(raw_line):
+                        saw_token_exhaustion = True
+                        if not token_exhaustion_text:
+                            token_exhaustion_text = raw_line
+                    logger.log(raw_line)
+
+            process.wait()
+
+            if tool_counts:
+                summary_parts = [f"{name}={count}" for name, count in sorted(tool_counts.items())]
+                logger.log(f"[stats] Tool calls: {', '.join(summary_parts)}")
+            _otel_event("claude.run.finished", {
+                "claude.return_code": process.returncode,
+                "tool.unique_count": len(tool_counts),
+                "token_exhausted": saw_token_exhaustion,
+            })
+
+        if process.returncode == 0:
+            return 0
+
+        if saw_token_exhaustion:
+            _wait_for_token_budget(logger, token_exhaustion_text)
+            notify("TOKEN LIMIT: Retrying previous Claude task after budget recovery.", logger)
+            continue
+
+        return process.returncode
 
 
 # ---------------------------------------------------------------------------
@@ -596,23 +851,32 @@ def run_claude(prompt: str, logger: Logger):
 
 def phase_scout(num_jobs: int, logger: Logger) -> int:
     """Scout for jobs. Retries up to 3 times if quota not met. Returns jobs found."""
-    before = count_jobs()["scouted"]
-    max_retries = 3
-    found_new = 0
+    with _otel_span("pipeline.phase.scout", {
+        "pipeline.phase": "scout",
+        "pipeline.target_jobs": num_jobs,
+        "pipeline.session_id": SESSION_ID,
+    }):
+        before = count_jobs()["scouted"]
+        max_retries = 3
+        found_new = 0
 
-    for attempt in range(1, max_retries + 1):
-        remaining = num_jobs - found_new
-        if remaining <= 0:
-            break
+        for attempt in range(1, max_retries + 1):
+            remaining = num_jobs - found_new
+            if remaining <= 0:
+                break
+            _otel_event("pipeline.phase.scout.attempt", {
+                "attempt": attempt,
+                "remaining_jobs": remaining,
+            })
 
-        if attempt > 1:
-            notify(f"SCOUT RETRY {attempt}/{max_retries}: still need {remaining} more jobs...", logger)
-        else:
-            notify(f"SCOUT: Finding {num_jobs} new jobs...", logger)
+            if attempt > 1:
+                notify(f"SCOUT RETRY {attempt}/{max_retries}: still need {remaining} more jobs...", logger)
+            else:
+                notify(f"SCOUT: Finding {num_jobs} new jobs...", logger)
 
-        # Agents self-manage dedup via scout-state.yaml and Glob on data/jobs/
-        # No skip list needed in the prompt
-        prompt = f"""You are the pipeline orchestrator. Scout for exactly {remaining} new Software Engineer jobs.
+            # Agents self-manage dedup via scout-state.yaml and Glob on data/jobs/
+            # No skip list needed in the prompt
+            prompt = f"""You are the pipeline orchestrator. Scout for exactly {remaining} new Software Engineer jobs.
 
 Spawn the Job-Scouter agent via the Task tool (subagent_type="Job-Scouter").
 Tell it to search LinkedIn and Indeed for Software Engineer positions in Washington state and remote.
@@ -621,40 +885,52 @@ The agent will check data/jobs/scout-state.yaml to resume from where previous sc
 After scouting completes, list the jobs found with company name and position title.
 Do NOT proceed to the build phase — only scout."""
 
-        exit_code = run_claude(prompt, logger)
+            exit_code = run_claude(prompt, logger)
 
-        if exit_code != 0:
-            notify(f"SCOUT: claude exited with code {exit_code} (budget/turn limit?)", logger)
-            ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
-                              properties={"session_id": SESSION_ID, "phase": "scout", "exit_code": exit_code, "agent_model": "haiku"})
+            if exit_code != 0:
+                notify(f"SCOUT: claude exited with code {exit_code} (budget/turn limit?)", logger)
+                ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
+                                  properties={"session_id": SESSION_ID, "phase": "scout", "exit_code": exit_code, "agent_model": "haiku"})
 
-        after = count_jobs()["scouted"]
-        found_new = after - before
-        notify(f"SCOUT: found {found_new}/{num_jobs} so far", logger)
+            after = count_jobs()["scouted"]
+            found_new = after - before
+            notify(f"SCOUT: found {found_new}/{num_jobs} so far", logger)
 
-    if found_new == 0:
-        notify("SCOUT FAILED: found 0 new jobs after all retries.", logger)
-    elif found_new < num_jobs:
-        notify(f"SCOUT PARTIAL: wanted {num_jobs}, got {found_new}. Continuing with what we have.", logger)
-    else:
-        notify(f"SCOUT DONE: {found_new} new jobs found.", logger)
+        if found_new == 0:
+            notify("SCOUT FAILED: found 0 new jobs after all retries.", logger)
+        elif found_new < num_jobs:
+            notify(f"SCOUT PARTIAL: wanted {num_jobs}, got {found_new}. Continuing with what we have.", logger)
+        else:
+            notify(f"SCOUT DONE: {found_new} new jobs found.", logger)
+        _otel_event("pipeline.phase.scout.complete", {
+            "jobs_found": found_new,
+            "jobs_requested": num_jobs,
+        })
 
-    return found_new
+        return found_new
 
 
 def phase_build(logger: Logger) -> tuple[int, int]:
     """Build applications. One claude call, all jobs in parallel."""
-    jobs = jobs_with_status("scouted")
+    with _otel_span("pipeline.phase.build", {
+        "pipeline.phase": "build",
+        "pipeline.session_id": SESSION_ID,
+    }):
+        jobs = jobs_with_status("scouted")
 
-    if not jobs:
-        notify("BUILD: No scouted jobs to build. Skipping.", logger)
-        return 0, 0
+        if not jobs:
+            notify("BUILD: No scouted jobs to build. Skipping.", logger)
+            return 0, 0
 
-    notify(f"BUILD: Building applications for {len(jobs)} scouted jobs...", logger)
+        notify(f"BUILD: Building applications for {len(jobs)} scouted jobs...", logger)
+        _otel_event("pipeline.phase.build.start", {
+            "jobs_count": len(jobs),
+            "job_slugs": _slug_list_attr(jobs),
+        })
 
-    job_list = "\n".join(f"- {job_dir}" for job_dir in jobs)
+        job_list = "\n".join(f"- {job_dir}" for job_dir in jobs)
 
-    prompt = f"""You are the pipeline orchestrator. Build tailored applications for ALL of the following scouted jobs IN PARALLEL.
+        prompt = f"""You are the pipeline orchestrator. Build tailored applications for ALL of the following scouted jobs IN PARALLEL.
 
 Jobs to build:
 {job_list}
@@ -670,59 +946,63 @@ Each agent should:
 
 After ALL agents complete, report a summary: which jobs succeeded and which failed."""
 
-    exit_code = run_claude(prompt, logger)
-    if exit_code != 0:
-        ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
-                          properties={"session_id": SESSION_ID, "phase": "build", "exit_code": exit_code})
+        exit_code = run_claude(prompt, logger)
+        if exit_code != 0:
+            ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
+                              properties={"session_id": SESSION_ID, "phase": "build", "exit_code": exit_code})
 
-    # Check results
-    succeeded = 0
-    failed = 0
-    for job_dir in jobs:
-        has_resume = (job_dir / "resume.pdf").exists()
-        has_cover = (job_dir / "cover_letter.pdf").exists()
-        if has_resume and has_cover and read_job_status(job_dir / "job.yaml") == "built":
-            succeeded += 1
-            try:
-                job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
-                ph_client.capture(
-                    distinct_id=DISTINCT_ID,
-                    event="build_succeeded",
-                    properties={
-                        "session_id": SESSION_ID,
-                        "job_id": job_dir.name,
-                        "company": job_data.get("company", "unknown"),
-                        "position": job_data.get("position", "unknown"),
-                        "source": job_data.get("source", "unknown"),
-                        "agent_model": "haiku",
-                    },
-                )
-            except Exception:
-                pass
-        else:
-            failed += 1
-            notify(f"BUILD FAILED: {job_dir.name}", logger)
-            try:
-                job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
-                # KPI: build_failed — Build Reliability
-                ph_client.capture(
-                    distinct_id=DISTINCT_ID,
-                    event="build_failed",
-                    properties={
-                        "session_id": SESSION_ID,
-                        "job_id": job_dir.name,
-                        "company": job_data.get("company", "unknown"),
-                        "position": job_data.get("position", "unknown"),
-                        "source": job_data.get("source", "unknown"),
-                        "missing_resume": not has_resume,
-                        "missing_cover_letter": not has_cover,
-                    },
-                )
-            except Exception:
-                pass
+        # Check results
+        succeeded = 0
+        failed = 0
+        for job_dir in jobs:
+            has_resume = (job_dir / "resume.pdf").exists()
+            has_cover = (job_dir / "cover_letter.pdf").exists()
+            if has_resume and has_cover and read_job_status(job_dir / "job.yaml") == "built":
+                succeeded += 1
+                try:
+                    job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
+                    ph_client.capture(
+                        distinct_id=DISTINCT_ID,
+                        event="build_succeeded",
+                        properties={
+                            "session_id": SESSION_ID,
+                            "job_id": job_dir.name,
+                            "company": job_data.get("company", "unknown"),
+                            "position": job_data.get("position", "unknown"),
+                            "source": job_data.get("source", "unknown"),
+                            "agent_model": "haiku",
+                        },
+                    )
+                except Exception:
+                    pass
+            else:
+                failed += 1
+                notify(f"BUILD FAILED: {job_dir.name}", logger)
+                try:
+                    job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
+                    # KPI: build_failed — Build Reliability
+                    ph_client.capture(
+                        distinct_id=DISTINCT_ID,
+                        event="build_failed",
+                        properties={
+                            "session_id": SESSION_ID,
+                            "job_id": job_dir.name,
+                            "company": job_data.get("company", "unknown"),
+                            "position": job_data.get("position", "unknown"),
+                            "source": job_data.get("source", "unknown"),
+                            "missing_resume": not has_resume,
+                            "missing_cover_letter": not has_cover,
+                        },
+                    )
+                except Exception:
+                    pass
 
-    notify(f"BUILD DONE: {succeeded} succeeded, {failed} failed", logger)
-    return succeeded, failed
+        notify(f"BUILD DONE: {succeeded} succeeded, {failed} failed", logger)
+        _otel_event("pipeline.phase.build.complete", {
+            "jobs_succeeded": succeeded,
+            "jobs_failed": failed,
+        })
+        return succeeded, failed
 
 
 def phase_retry_blocked(logger: Logger) -> tuple[int, int, int]:
@@ -777,63 +1057,78 @@ def phase_retry_blocked(logger: Logger) -> tuple[int, int, int]:
 
 def phase_submit(logger: Logger) -> tuple[int, int, int]:
     """Submit applications. One claude call per batch of 4 to avoid context overflow."""
-    jobs = jobs_with_status("built")
+    with _otel_span("pipeline.phase.submit", {
+        "pipeline.phase": "submit",
+        "pipeline.session_id": SESSION_ID,
+    }):
+        jobs = jobs_with_status("built")
 
-    if not jobs:
-        notify("SUBMIT: No built jobs to submit. Skipping.", logger)
-        return 0, 0, 0
+        if not jobs:
+            notify("SUBMIT: No built jobs to submit. Skipping.", logger)
+            return 0, 0, 0
 
-    notify(f"SUBMIT: Submitting {len(jobs)} applications in batches of 4...", logger)
+        notify(f"SUBMIT: Submitting {len(jobs)} applications in batches of 4...", logger)
+        _otel_event("pipeline.phase.submit.start", {
+            "jobs_count": len(jobs),
+            "batch_size": 4,
+            "job_slugs": _slug_list_attr(jobs),
+        })
 
-    BATCH_SIZE = 4
-    total_submitted = 0
-    total_blocked = 0
-    total_failed = 0
+        BATCH_SIZE = 4
+        total_submitted = 0
+        total_blocked = 0
+        total_failed = 0
 
-    # Fetch outbound IP once per submit phase for bot-detection context
-    try:
-        machine_ip = requests.get("https://api.ipify.org", timeout=3).text.strip()
-    except Exception:
-        machine_ip = "unknown"
+        # Fetch outbound IP once per submit phase for bot-detection context
+        try:
+            machine_ip = requests.get("https://api.ipify.org", timeout=3).text.strip()
+        except Exception:
+            machine_ip = "unknown"
 
-    for i in range(0, len(jobs), BATCH_SIZE):
-        batch = jobs[i:i + BATCH_SIZE]
-        batch_num = (i // BATCH_SIZE) + 1
-        total_batches = (len(jobs) + BATCH_SIZE - 1) // BATCH_SIZE
+        for i in range(0, len(jobs), BATCH_SIZE):
+            batch = jobs[i:i + BATCH_SIZE]
+            batch_num = (i // BATCH_SIZE) + 1
+            total_batches = (len(jobs) + BATCH_SIZE - 1) // BATCH_SIZE
 
-        notify(f"SUBMIT BATCH {batch_num}/{total_batches}: {len(batch)} jobs...", logger)
+            notify(f"SUBMIT BATCH {batch_num}/{total_batches}: {len(batch)} jobs...", logger)
+            _otel_event("pipeline.phase.submit.batch_start", {
+                "batch_num": batch_num,
+                "total_batches": total_batches,
+                "batch_count": len(batch),
+                "job_slugs": _slug_list_attr(batch),
+            })
 
-        # KPI: app_started — fired per job before each submission attempt
-        batch_start = time.time()
-        for job_dir in batch:
-            try:
-                job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
-                apply_url = job_data.get("apply_url", job_data.get("url", ""))
-                retry_count = job_data.get("retry_count", 0)
-                ph_client.capture(
-                    distinct_id=DISTINCT_ID,
-                    event="app_started",
-                    properties={
-                        "session_id": SESSION_ID,
-                        "job_id": job_dir.name,
-                        "company": job_data.get("company", "unknown"),
-                        "position": job_data.get("position", "unknown"),
-                        "apply_url": apply_url,
-                        "job_board_domain": urlparse(apply_url).netloc or "unknown",
-                        "source": job_data.get("source", "unknown"),
-                        "batch_num": batch_num,
-                        "batch_size": len(batch),
-                        "agent_model": "haiku",
-                        "retry_count": retry_count,
-                        "is_retry": retry_count > 0,
-                    },
-                )
-            except Exception:
-                pass
+            # KPI: app_started — fired per job before each submission attempt
+            batch_start = time.time()
+            for job_dir in batch:
+                try:
+                    job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
+                    apply_url = job_data.get("apply_url", job_data.get("url", ""))
+                    retry_count = job_data.get("retry_count", 0)
+                    ph_client.capture(
+                        distinct_id=DISTINCT_ID,
+                        event="app_started",
+                        properties={
+                            "session_id": SESSION_ID,
+                            "job_id": job_dir.name,
+                            "company": job_data.get("company", "unknown"),
+                            "position": job_data.get("position", "unknown"),
+                            "apply_url": apply_url,
+                            "job_board_domain": urlparse(apply_url).netloc or "unknown",
+                            "source": job_data.get("source", "unknown"),
+                            "batch_num": batch_num,
+                            "batch_size": len(batch),
+                            "agent_model": "haiku",
+                            "retry_count": retry_count,
+                            "is_retry": retry_count > 0,
+                        },
+                    )
+                except Exception:
+                    pass
 
-        job_list = "\n".join(f"- {job_dir}" for job_dir in batch)
+            job_list = "\n".join(f"- {job_dir}" for job_dir in batch)
 
-        prompt = f"""You are the pipeline orchestrator. Submit applications for the following {len(batch)} jobs.
+            prompt = f"""You are the pipeline orchestrator. Submit applications for the following {len(batch)} jobs.
 Launch ALL of them in parallel — each gets its own browser instance.
 
 Jobs to submit:
@@ -852,64 +1147,76 @@ Each agent should:
 
 After ALL agents complete, report a short summary."""
 
-        cost_before_batch = _run_cost_usd
-        exit_code = run_claude(prompt, logger)
-        batch_duration = int(time.time() - batch_start)
-        batch_cost_usd = round(_run_cost_usd - cost_before_batch, 4)
+            cost_before_batch = _run_cost_usd
+            exit_code = run_claude(prompt, logger)
+            batch_duration = int(time.time() - batch_start)
+            batch_cost_usd = round(_run_cost_usd - cost_before_batch, 4)
 
-        if exit_code != 0:
-            ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
-                              properties={"session_id": SESSION_ID, "phase": "submit", "exit_code": exit_code,
-                                          "batch_num": batch_num, "agent_model": "haiku"})
+            if exit_code != 0:
+                ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
+                                  properties={"session_id": SESSION_ID, "phase": "submit", "exit_code": exit_code,
+                                              "batch_num": batch_num, "agent_model": "haiku"})
 
-        # Check results for this batch
-        for job_dir in batch:
-            status = read_job_status(job_dir / "job.yaml")
-            try:
-                job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
-                apply_url = job_data.get("apply_url", job_data.get("url", ""))
-                retry_count = job_data.get("retry_count", 0)
-                job_props = {
-                    "session_id": SESSION_ID,
-                    "job_id": job_dir.name,
-                    "company": job_data.get("company", "unknown"),
-                    "position": job_data.get("position", "unknown"),
-                    "apply_url": apply_url,
-                    "job_board_domain": urlparse(apply_url).netloc or "unknown",
-                    "source": job_data.get("source", "unknown"),
-                    "batch_num": batch_num,
-                    "batch_size": len(batch),
-                    "duration_seconds": batch_duration,
-                    "batch_cost_usd": batch_cost_usd,
-                    "agent_model": "haiku",
-                    "retry_count": retry_count,
-                    "is_retry": retry_count > 0,
-                    "apply_method": job_data.get("apply_method", "unknown"),
-                    "form_field_count": job_data.get("form_field_count"),
-                    "form_page_count": job_data.get("form_page_count"),
-                    "ph_browser_session_id": job_data.get("ph_browser_session_id"),
-                }
-            except Exception:
-                job_props = {"session_id": SESSION_ID, "job_id": job_dir.name, "batch_num": batch_num, "duration_seconds": batch_duration, "batch_cost_usd": batch_cost_usd}
+            # Check results for this batch
+            for job_dir in batch:
+                status = read_job_status(job_dir / "job.yaml")
+                try:
+                    job_data = yaml.safe_load((job_dir / "job.yaml").read_text())
+                    apply_url = job_data.get("apply_url", job_data.get("url", ""))
+                    retry_count = job_data.get("retry_count", 0)
+                    job_props = {
+                        "session_id": SESSION_ID,
+                        "job_id": job_dir.name,
+                        "company": job_data.get("company", "unknown"),
+                        "position": job_data.get("position", "unknown"),
+                        "apply_url": apply_url,
+                        "job_board_domain": urlparse(apply_url).netloc or "unknown",
+                        "source": job_data.get("source", "unknown"),
+                        "batch_num": batch_num,
+                        "batch_size": len(batch),
+                        "duration_seconds": batch_duration,
+                        "batch_cost_usd": batch_cost_usd,
+                        "agent_model": "haiku",
+                        "retry_count": retry_count,
+                        "is_retry": retry_count > 0,
+                        "apply_method": job_data.get("apply_method", "unknown"),
+                        "form_field_count": job_data.get("form_field_count"),
+                        "form_page_count": job_data.get("form_page_count"),
+                        "ph_browser_session_id": job_data.get("ph_browser_session_id"),
+                    }
+                except Exception:
+                    job_props = {"session_id": SESSION_ID, "job_id": job_dir.name, "batch_num": batch_num, "duration_seconds": batch_duration, "batch_cost_usd": batch_cost_usd}
 
-            if status == "submitted":
-                total_submitted += 1
-                # KPI: app_submitted — AI Success Rate numerator
-                ph_client.capture(distinct_id=DISTINCT_ID, event="app_submitted", properties=job_props)
-            elif status == "blocked":
-                total_blocked += 1
-                block_reason = job_data.get("block_reason", "unknown") if isinstance(job_data, dict) else "unknown"
-                # KPI: automation_blocked — Bot Detection Rate
-                ph_client.capture(distinct_id=DISTINCT_ID, event="automation_blocked",
-                                  properties={**job_props, "machine_ip": machine_ip, "block_reason": block_reason})
-            else:
-                total_failed += 1
-                notify(f"SUBMIT FAILED: {job_dir.name} (status={status})", logger)
+                if status == "submitted":
+                    total_submitted += 1
+                    # KPI: app_submitted — AI Success Rate numerator
+                    ph_client.capture(distinct_id=DISTINCT_ID, event="app_submitted", properties=job_props)
+                elif status == "blocked":
+                    total_blocked += 1
+                    block_reason = job_data.get("block_reason", "unknown") if isinstance(job_data, dict) else "unknown"
+                    # KPI: automation_blocked — Bot Detection Rate
+                    ph_client.capture(distinct_id=DISTINCT_ID, event="automation_blocked",
+                                      properties={**job_props, "machine_ip": machine_ip, "block_reason": block_reason})
+                else:
+                    total_failed += 1
+                    notify(f"SUBMIT FAILED: {job_dir.name} (status={status})", logger)
 
-        notify(f"SUBMIT BATCH {batch_num} DONE: running total — {total_submitted} submitted, {total_blocked} blocked, {total_failed} failed", logger)
+            notify(f"SUBMIT BATCH {batch_num} DONE: running total — {total_submitted} submitted, {total_blocked} blocked, {total_failed} failed", logger)
+            _otel_event("pipeline.phase.submit.batch_complete", {
+                "batch_num": batch_num,
+                "submitted_total": total_submitted,
+                "blocked_total": total_blocked,
+                "failed_total": total_failed,
+                "job_slugs": _slug_list_attr(batch),
+            })
 
-    notify(f"SUBMIT DONE: {total_submitted} submitted, {total_blocked} blocked, {total_failed} failed", logger)
-    return total_submitted, total_blocked, total_failed
+        notify(f"SUBMIT DONE: {total_submitted} submitted, {total_blocked} blocked, {total_failed} failed", logger)
+        _otel_event("pipeline.phase.submit.complete", {
+            "submitted_total": total_submitted,
+            "blocked_total": total_blocked,
+            "failed_total": total_failed,
+        })
+        return total_submitted, total_blocked, total_failed
 
 
 # ---------------------------------------------------------------------------
@@ -966,17 +1273,25 @@ Do NOT proceed to the propose phase — only scout."""
 
 def phase_upwork_propose(logger: Logger) -> tuple[int, int]:
     """Write proposals for scouted contracts. All in parallel."""
-    contracts = contracts_with_status("scouted")
+    with _otel_span("pipeline.phase.upwork.propose", {
+        "pipeline.phase": "upwork_propose",
+        "pipeline.session_id": SESSION_ID,
+    }):
+        contracts = contracts_with_status("scouted")
 
-    if not contracts:
-        notify("UPWORK PROPOSE: No scouted contracts. Skipping.", logger)
-        return 0, 0
+        if not contracts:
+            notify("UPWORK PROPOSE: No scouted contracts. Skipping.", logger)
+            return 0, 0
 
-    notify(f"UPWORK PROPOSE: Writing proposals for {len(contracts)} contracts...", logger)
+        notify(f"UPWORK PROPOSE: Writing proposals for {len(contracts)} contracts...", logger)
+        _otel_event("pipeline.phase.upwork.propose.start", {
+            "contracts_count": len(contracts),
+            "contract_slugs": _slug_list_attr(contracts),
+        })
 
-    contract_list = "\n".join(f"- {d}" for d in contracts)
+        contract_list = "\n".join(f"- {d}" for d in contracts)
 
-    prompt = f"""You are the pipeline orchestrator. Write proposals for ALL of the following scouted Upwork contracts IN PARALLEL.
+        prompt = f"""You are the pipeline orchestrator. Write proposals for ALL of the following scouted Upwork contracts IN PARALLEL.
 
 Contracts to propose for:
 {contract_list}
@@ -994,50 +1309,55 @@ Each agent should:
 
 After ALL agents complete, report a summary: which contracts succeeded and which failed."""
 
-    exit_code = run_claude(prompt, logger)
-    if exit_code != 0:
-        ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
-                          properties={"session_id": SESSION_ID, "phase": "upwork_propose", "exit_code": exit_code, "agent_model": "haiku"})
+        exit_code = run_claude(prompt, logger)
+        if exit_code != 0:
+            ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
+                              properties={"session_id": SESSION_ID, "phase": "upwork_propose", "exit_code": exit_code, "agent_model": "haiku"})
 
-    # Check results
-    succeeded = 0
-    failed = 0
-    for d in contracts:
-        cy = d / "contract.yaml"
-        try:
-            data = yaml.safe_load(cy.read_text())
-            has_proposal = bool(data.get("proposal_text") and data.get("proposed_bid") and read_contract_status(cy) == "proposed")
-            if has_proposal:
-                succeeded += 1
-                ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_proposal_succeeded", properties={
-                    "session_id": SESSION_ID,
-                    "contract_id": d.name,
-                    "client": data.get("client", "unknown"),
-                    "title": data.get("title", "unknown"),
-                    "proposed_bid": data.get("proposed_bid"),
-                    "proposed_bid_type": data.get("proposed_bid_type", "unknown"),
-                    "budget_type": data.get("budget_type", "unknown"),
-                    "budget_low": data.get("budget_low"),
-                    "budget_high": data.get("budget_high"),
-                    "agent_model": "haiku",
-                })
-            else:
+        # Check results
+        succeeded = 0
+        failed = 0
+        for d in contracts:
+            cy = d / "contract.yaml"
+            try:
+                data = yaml.safe_load(cy.read_text())
+                has_proposal = bool(data.get("proposal_text") and data.get("proposed_bid") and read_contract_status(cy) == "proposed")
+                if has_proposal:
+                    succeeded += 1
+                    ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_proposal_succeeded", properties={
+                        "session_id": SESSION_ID,
+                        "contract_id": d.name,
+                        "client": data.get("client", "unknown"),
+                        "title": data.get("title", "unknown"),
+                        "proposed_bid": data.get("proposed_bid"),
+                        "proposed_bid_type": data.get("proposed_bid_type", "unknown"),
+                        "budget_type": data.get("budget_type", "unknown"),
+                        "budget_low": data.get("budget_low"),
+                        "budget_high": data.get("budget_high"),
+                        "agent_model": "haiku",
+                    })
+                else:
+                    failed += 1
+                    notify(f"UPWORK PROPOSE FAILED: {d.name}", logger)
+                    ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_proposal_failed", properties={
+                        "session_id": SESSION_ID,
+                        "contract_id": d.name,
+                        "client": data.get("client", "unknown"),
+                        "title": data.get("title", "unknown"),
+                        "missing_proposal_text": not bool(data.get("proposal_text")),
+                        "missing_bid": not bool(data.get("proposed_bid")),
+                        "agent_model": "haiku",
+                    })
+            except Exception:
                 failed += 1
-                notify(f"UPWORK PROPOSE FAILED: {d.name}", logger)
-                ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_proposal_failed", properties={
-                    "session_id": SESSION_ID,
-                    "contract_id": d.name,
-                    "client": data.get("client", "unknown"),
-                    "title": data.get("title", "unknown"),
-                    "missing_proposal_text": not bool(data.get("proposal_text")),
-                    "missing_bid": not bool(data.get("proposed_bid")),
-                    "agent_model": "haiku",
-                })
-        except Exception:
-            failed += 1
 
-    notify(f"UPWORK PROPOSE DONE: {succeeded} succeeded, {failed} failed", logger)
-    return succeeded, failed
+        notify(f"UPWORK PROPOSE DONE: {succeeded} succeeded, {failed} failed", logger)
+        _otel_event("pipeline.phase.upwork.propose.complete", {
+            "contracts_succeeded": succeeded,
+            "contracts_failed": failed,
+            "contract_slugs": _slug_list_attr(contracts),
+        })
+        return succeeded, failed
 
 
 def log_contract_inventory(logger: Logger):
@@ -1077,6 +1397,7 @@ def log_contract_inventory(logger: Logger):
 def run_upwork_pipeline(num_contracts: int, phase: str = "all"):
     """Main entry point for Upwork pipeline."""
     global _run_cost_usd, _run_tokens
+    init_otel()
     _run_cost_usd = 0.0
     _run_tokens = {"input": 0, "output": 0, "cache_creation": 0, "cache_read": 0}
     run_start = time.time()
@@ -1084,45 +1405,57 @@ def run_upwork_pipeline(num_contracts: int, phase: str = "all"):
     notify(f"Upwork pipeline started: phase={phase}, contracts={num_contracts}", logger)
     log_contract_inventory(logger)
 
-    try:
-        if phase in ("upwork-all", "upwork-scout"):
-            found = phase_upwork_scout(num_contracts, logger)
-            if phase == "upwork-all" and found == 0:
-                notify("STOPPING: no contracts scouted.", logger)
-                return
+    with _otel_span("pipeline.run.upwork", {
+        "pipeline.session_id": SESSION_ID,
+        "pipeline.phase": phase,
+        "pipeline.target_contracts": num_contracts,
+    }):
+        try:
+            if phase in ("upwork-all", "upwork-scout"):
+                found = phase_upwork_scout(num_contracts, logger)
+                if phase == "upwork-all" and found == 0:
+                    notify("STOPPING: no contracts scouted.", logger)
+                    return
 
-        if phase in ("upwork-all", "upwork-propose"):
-            ok, fail = phase_upwork_propose(logger)
-            if phase == "upwork-all":
-                notify("UPWORK: Scout+propose done. Run 'pipeline upwork approve' to review bids, then 'pipeline upwork submit'.", logger)
+            if phase in ("upwork-all", "upwork-propose"):
+                ok, fail = phase_upwork_propose(logger)
+                if phase == "upwork-all":
+                    notify("UPWORK: Scout+propose done. Run 'pipeline upwork approve' to review bids, then 'pipeline upwork submit'.", logger)
 
-        counts = count_contracts()
-        summary = " | ".join(f"{k}={v}" for k, v in counts.items())
-        notify(f"UPWORK PIPELINE COMPLETE: {summary}", logger)
-        ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_pipeline_complete", properties={
-            "session_id": SESSION_ID,
-            "phase": phase,
-            "num_contracts": num_contracts,
-            **counts,
-            "duration_seconds": int(time.time() - run_start),
-            "total_cost_usd": round(_run_cost_usd, 4),
-            "input_tokens": _run_tokens["input"],
-            "output_tokens": _run_tokens["output"],
-            "cache_creation_tokens": _run_tokens["cache_creation"],
-            "cache_read_tokens": _run_tokens["cache_read"],
-            "total_tokens": _run_tokens["input"] + _run_tokens["output"],
-        })
+            counts = count_contracts()
+            summary = " | ".join(f"{k}={v}" for k, v in counts.items())
+            notify(f"UPWORK PIPELINE COMPLETE: {summary}", logger)
+            _otel_event("pipeline.run.upwork.complete", {
+                "duration_seconds": int(time.time() - run_start),
+                "contracts_submitted": counts.get("submitted", 0),
+                "contracts_scouted": counts.get("scouted", 0),
+                "contracts_proposed": counts.get("proposed", 0),
+            })
+            ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_pipeline_complete", properties={
+                "session_id": SESSION_ID,
+                "phase": phase,
+                "num_contracts": num_contracts,
+                **counts,
+                "duration_seconds": int(time.time() - run_start),
+                "total_cost_usd": round(_run_cost_usd, 4),
+                "input_tokens": _run_tokens["input"],
+                "output_tokens": _run_tokens["output"],
+                "cache_creation_tokens": _run_tokens["cache_creation"],
+                "cache_read_tokens": _run_tokens["cache_read"],
+                "total_tokens": _run_tokens["input"] + _run_tokens["output"],
+            })
 
-    except KeyboardInterrupt:
-        notify("Upwork pipeline interrupted.", logger)
-        ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_pipeline_interrupted", properties={"session_id": SESSION_ID})
-    except Exception as e:
-        notify(f"Upwork pipeline failed: {e}", logger)
-        ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_pipeline_failed", properties={"session_id": SESSION_ID, "error": str(e)})
-        raise
-    finally:
-        ph_client.flush()
-        logger.close()
+        except KeyboardInterrupt:
+            notify("Upwork pipeline interrupted.", logger)
+            ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_pipeline_interrupted", properties={"session_id": SESSION_ID})
+        except Exception as e:
+            notify(f"Upwork pipeline failed: {e}", logger)
+            _otel_event("pipeline.run.upwork.failed", {"error": str(e)})
+            ph_client.capture(distinct_id=DISTINCT_ID, event="upwork_pipeline_failed", properties={"session_id": SESSION_ID, "error": str(e)})
+            raise
+        finally:
+            ph_client.flush()
+            logger.close()
 
 
 def log_job_inventory(logger: Logger):
@@ -1164,6 +1497,7 @@ def log_job_inventory(logger: Logger):
 def run_pipeline(num_jobs: int, phase: str = "all"):
     """Main entry point — runs the requested phase(s) with proper routing."""
     global _run_cost_usd, _run_tokens
+    init_otel()
     _run_cost_usd = 0.0
     _run_tokens = {"input": 0, "output": 0, "cache_creation": 0, "cache_read": 0}
     run_start = time.time()
@@ -1171,61 +1505,74 @@ def run_pipeline(num_jobs: int, phase: str = "all"):
     notify(f"Pipeline started: phase={phase}, jobs={num_jobs}", logger)
     log_job_inventory(logger)
 
-    try:
-        # --- Scout ---
-        if phase in ("all", "scout"):
-            found = phase_scout(num_jobs, logger)
+    with _otel_span("pipeline.run.jobs", {
+        "pipeline.session_id": SESSION_ID,
+        "pipeline.phase": phase,
+        "pipeline.target_jobs": num_jobs,
+    }):
+        try:
+            # --- Scout ---
+            if phase in ("all", "scout"):
+                found = phase_scout(num_jobs, logger)
 
-            if phase == "all" and found == 0:
-                notify("STOPPING: no jobs scouted, nothing to build or submit.", logger)
-                return
+                if phase == "all" and found == 0:
+                    notify("STOPPING: no jobs scouted, nothing to build or submit.", logger)
+                    return
 
-        # --- Build ---
-        if phase in ("all", "build"):
-            built_ok, built_fail = phase_build(logger)
+            # --- Build ---
+            if phase in ("all", "build"):
+                built_ok, built_fail = phase_build(logger)
 
-            if phase == "all" and built_ok == 0:
-                notify("STOPPING: no applications built, nothing to submit.", logger)
-                return
+                if phase == "all" and built_ok == 0:
+                    notify("STOPPING: no applications built, nothing to submit.", logger)
+                    return
 
-        # --- Submit ---
-        if phase in ("all", "submit"):
-            sub_ok, sub_blocked, sub_fail = phase_submit(logger)
+            # --- Submit ---
+            if phase in ("all", "submit"):
+                sub_ok, sub_blocked, sub_fail = phase_submit(logger)
 
-        # --- Retry blocked ---
-        if phase == "retry":
-            sub_ok, sub_blocked, sub_fail = phase_retry_blocked(logger)
+            # --- Retry blocked ---
+            if phase == "retry":
+                sub_ok, sub_blocked, sub_fail = phase_retry_blocked(logger)
 
-        # --- Summary ---
-        counts = count_jobs()
-        summary = " | ".join(f"{k}={v}" for k, v in counts.items())
-        notify(f"PIPELINE COMPLETE: {summary}", logger)
-        total_cost = round(_run_cost_usd, 4)
-        ph_client.capture(distinct_id=DISTINCT_ID, event="pipeline_complete", properties={
-            "session_id": SESSION_ID,
-            "phase": phase,
-            "num_jobs": num_jobs,
-            **counts,
-            "duration_seconds": int(time.time() - run_start),
-            "total_cost_usd": total_cost,
-            "cost_per_submitted_app": compute_cost_per_app(total_cost, counts.get("submitted", 0)),
-            "input_tokens": _run_tokens["input"],
-            "output_tokens": _run_tokens["output"],
-            "cache_creation_tokens": _run_tokens["cache_creation"],
-            "cache_read_tokens": _run_tokens["cache_read"],
-            "total_tokens": _run_tokens["input"] + _run_tokens["output"],
-        })
+            # --- Summary ---
+            counts = count_jobs()
+            summary = " | ".join(f"{k}={v}" for k, v in counts.items())
+            notify(f"PIPELINE COMPLETE: {summary}", logger)
+            total_cost = round(_run_cost_usd, 4)
+            _otel_event("pipeline.run.jobs.complete", {
+                "duration_seconds": int(time.time() - run_start),
+                "jobs_submitted": counts.get("submitted", 0),
+                "jobs_blocked": counts.get("blocked", 0),
+                "jobs_scouted": counts.get("scouted", 0),
+                "jobs_built": counts.get("built", 0),
+            })
+            ph_client.capture(distinct_id=DISTINCT_ID, event="pipeline_complete", properties={
+                "session_id": SESSION_ID,
+                "phase": phase,
+                "num_jobs": num_jobs,
+                **counts,
+                "duration_seconds": int(time.time() - run_start),
+                "total_cost_usd": total_cost,
+                "cost_per_submitted_app": compute_cost_per_app(total_cost, counts.get("submitted", 0)),
+                "input_tokens": _run_tokens["input"],
+                "output_tokens": _run_tokens["output"],
+                "cache_creation_tokens": _run_tokens["cache_creation"],
+                "cache_read_tokens": _run_tokens["cache_read"],
+                "total_tokens": _run_tokens["input"] + _run_tokens["output"],
+            })
 
-    except KeyboardInterrupt:
-        notify("Pipeline interrupted by user.", logger)
-        ph_client.capture(distinct_id=DISTINCT_ID, event="pipeline_interrupted", properties={"session_id": SESSION_ID})
-    except Exception as e:
-        notify(f"Pipeline failed: {e}", logger)
-        ph_client.capture(distinct_id=DISTINCT_ID, event="pipeline_failed", properties={"session_id": SESSION_ID, "error": str(e)})
-        raise
-    finally:
-        ph_client.flush()
-        logger.close()
+        except KeyboardInterrupt:
+            notify("Pipeline interrupted by user.", logger)
+            ph_client.capture(distinct_id=DISTINCT_ID, event="pipeline_interrupted", properties={"session_id": SESSION_ID})
+        except Exception as e:
+            notify(f"Pipeline failed: {e}", logger)
+            _otel_event("pipeline.run.jobs.failed", {"error": str(e)})
+            ph_client.capture(distinct_id=DISTINCT_ID, event="pipeline_failed", properties={"session_id": SESSION_ID, "error": str(e)})
+            raise
+        finally:
+            ph_client.flush()
+            logger.close()
 
 
 # ---------------------------------------------------------------------------
