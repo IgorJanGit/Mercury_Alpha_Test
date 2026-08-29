@@ -26,3 +26,4 @@ playwright-mcp/node_modules/
 playwright-mcp/packages/*/dist/
 playwright-mcp/packages/*/node_modules/
 playwright-mcp/playwright/packages/playwright/lib/
+venv/

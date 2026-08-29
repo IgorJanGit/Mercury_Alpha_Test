@@ -5,7 +5,7 @@ personal:
   full_name: "Igor Janotti"
   legal_name: "Igor Janotti"
   preferred_name: "Igor"
-  pronouns: "he/him, "
+  pronouns: "he/him"
 
 contact:
   email: "igorjanottibusiness@gmail.com"
@@ -44,8 +44,29 @@ work_authorization:
   note: >-
     US Citizen — no sponsorship required.
 
-relocate: " Yes"
+relocate: "Yes — open to relocating anywhere in the US, not just the Seattle area"
 start: "TODO: 2 weeks notice | Immediately"
+
+# Actual seniority level — used by the scout agent to target the right tier
+# of postings and by build agents to avoid over-claiming seniority. Do not
+# target "Senior"/"Staff"/"Principal"/"Lead" postings by default.
+experience_level: >-
+  Entry-level / New Grad. Recent CS graduate (Bellevue College, May 2025) with
+  one internship (PNNL, systems/backend focus) — no full-time professional
+  software engineering experience yet. Target Entry Level, Associate, New
+  Grad, or unleveled "Software Engineer" postings (roles asking for 0-2 years
+  experience). Do not target Senior/Staff/Principal/Lead postings.
+
+# Voluntary EEO/demographic self-identification answers, for application
+# forms that ask (e.g. Greenhouse EEO section). These never affect resume/
+# cover letter content or hiring-relevant answers — only use for optional
+# self-ID form fields, and only fill a field this doesn't cover with the
+# form's own "decline to answer" option rather than guessing.
+eeo_self_identification:
+  gender_identity: "Male"
+  race_ethnicity: "Decline to answer"
+  disability_status: "Yes, I have a disability"
+  lgbtq_identity: "No / not part of the LGBTQ+ community"
 
 cover_letter_notes:
   tone: >-
@@ -81,4 +102,5 @@ cover_letter_notes:
     storage systems, event-driven architectures, runtime-layer software. Comfortable
     working across C, C++, Python, C#. Strong foundation in OS concepts, concurrency,
     and debugging complex service interactions. Recent CS grad (Bellevue College, May 2025,
-    GPA 3.54). Based in Issaquah, WA — targeting Seattle/Eastside/remote roles.
+    GPA 3.54), entry-level/new-grad — one internship (PNNL), no full-time SWE experience yet.
+    Based in Issaquah, WA, but open to relocating anywhere in the US.

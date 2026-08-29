@@ -5,16 +5,13 @@
 % and generates a tailored version per job by replacing
 % the content sections while preserving the formatting.
 %
-% SETUP: Replace the <<HEADER_*>> placeholders in the
-% header section with your actual information.
+% SETUP: Header/education are filled with real candidate
+% info already — they don't change per job.
 %
-% PLACEHOLDERS (wrapped in <<>>):
-%   <<HEADER_NAME>>      - Your full name
-%   <<HEADER_LINKS>>     - Your contact links (see format below)
-%   <<PROJECTS>>         - 2-3 most relevant projects with bullets
-%   <<EXPERIENCE>>       - Relevant work experience entries
-%   <<SKILLS>>           - Tailored skills list matching job requirements
-%   <<EDUCATION>>        - Your education entries
+% PLACEHOLDERS (wrapped in double angle brackets, see body below):
+%   PROJECTS    - 2-3 most relevant projects with bullets
+%   EXPERIENCE  - Relevant work experience entries
+%   SKILLS      - Tailored skills list matching job requirements
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \documentclass[letterpaper,10pt]{article}
@@ -137,43 +134,21 @@
 }
 
 \section{Summary}
-Backend software engineer with hands-on experience building distributed systems, event-driven architectures, and fault-tolerant infrastructure. Strong foundation in data structures, algorithms, and system-level debugging across Python and C/C++. Recent CS graduate with production experience at Pacific Northwest National Laboratory building reliability-critical systems managing real-world infrastructure at scale.
+Systems-focused Software Engineer with hands-on experience in distributed systems, networked services, and real-world infrastructure integration. Proficient in Python and C/C++ with strong foundation in systems programming, debugging, and fault-tolerant architecture design. Recent computer science graduate with internship experience at a Department of Energy national lab, bringing deep technical expertise in system-level problem-solving, performance optimization, and reliable service delivery.
 
 % ---------%
 %  Projects %
 % ---------%
 \section{Projects}
 
-\headingBf{VOLTTRON AI: Conversational Smart-Grid Control Interface}{Professional}
-\headingIt{Python, Pydantic AI, Distributed Systems, System Architecture}{}
-\begin{resume_list}
-  \item Built model-agnostic LLM interface for VOLTTRON using Pydantic AI, designing a structured tool-calling layer that maps natural language inputs to typed platform API calls
-  \item Engineered prompt and tool schema optimization to maintain behavioral consistency across models with vastly different context window and instruction-following capabilities
-  \item Implemented lazy initialization, singleton environment management, and path caching in Python to reduce startup overhead and improve cross-session reliability
-  \item Developed modular tool system in Python with separate modules for agent control, configuration management, error analysis, and streaming response handling
-\end{resume_list}
-
-\headingBf{Cloud-Based License Plate Processing System}{Personal Project}
-\headingIt{C\#, AWS Lambda, AWS DynamoDB, AWS S3, Event-Driven Architecture}{}
-\begin{resume_list}
-  \item Delivered real-time license plate processing pipeline on AWS, enabling scalable image ingestion and storage without synchronous bottlenecks
-  \item Reduced processing coupling by building asynchronous event-driven workflows, improving fault isolation across ingestion, processing, and storage stages
-  \item Designed end-to-end asynchronous pipeline architecture, selecting AWS Lambda and SNS event triggers to decouple processing stages and improve scalability
-\end{resume_list}
+<<PROJECTS>>
 
 % ------------%
 %  Experience %
 % ------------%
 \section{Experience}
 
-\headingBf{Pacific Northwest National Laboratory}{Bellevue, WA}
-\headingIt{Software Engineer Intern, Distributed Systems}{Jun 2025 -- May 2026}
-\begin{resume_list}
-  \item Improved visibility of networked building devices by delivering a BACnet discovery and scanning system that automated device enumeration across distributed infrastructure
-  \item Increased cross-service communication reliability by implementing networked service layers enabling coordination across distributed system components
-  \item Strengthened system fault tolerance by building event-driven backend features focused on reliability and graceful degradation under failure conditions
-  \item Improved runtime stability and performance by identifying and resolving system-level bugs across distributed services using Linux debugging tooling
-\end{resume_list}
+<<EXPERIENCE>>
 
 % -----------%
 %  Education %
@@ -188,10 +163,6 @@ Backend software engineer with hands-on experience building distributed systems,
 % --------%
 \section{Skills}
 
-\heading{Languages:}{Python, C/C++, C\#, Java}
-\heading{Backend \& Distributed Systems:}{Event-Driven Architecture, Networked Services, Fault Tolerance, Asynchronous Workflows}
-\heading{Databases:}{MySQL, MongoDB, Data Structure Design}
-\heading{Cloud \& Infrastructure:}{AWS Lambda, AWS DynamoDB, AWS S3, Docker, Linux}
-\heading{Development \& Debugging:}{GDB, Linux System Diagnostics, Git, Concurrent Programming, Algorithms, Software Design}
+<<SKILLS>>
 
 \end{document}

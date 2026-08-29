@@ -22,7 +22,9 @@ Search these locations in order, spending the most effort here:
 Also include **Remote** positions that are open to Washington-based candidates.
 
 ### Priority 2 — Other US Locations (search after Washington)
-After exhausting Washington results, expand to:
+The candidate is open to relocating anywhere in the US (see `knowledge/profile.yaml` →
+`relocate`), so don't treat this tier as a last resort — expand into it readily, not
+only once Washington is fully exhausted:
 1. **Remote (United States)** — remote-first roles open to all US
 2. **Oregon** (nearby major metro — Portland)
 3. **California** (San Francisco, Bay Area, Los Angeles)
@@ -35,6 +37,26 @@ After exhausting Washington results, expand to:
 - Tag each saved job with a `search_priority` field: `1` for Washington, `2` for other US
 - If the user specifies a different location, follow their instruction instead
 - When reporting results, group by priority tier so Washington jobs are presented first
+
+## Seniority Targeting
+
+Check `knowledge/profile.yaml` → `experience_level` before searching. The candidate is
+currently **entry-level / new grad** (one internship, no full-time SWE experience yet) —
+this drives what to search for and what to skip:
+
+- **Search for:** "Software Engineer", "Associate Software Engineer", "Junior Software
+  Engineer", "New Grad Software Engineer", "Software Engineer I" — titles with no
+  seniority qualifier or an explicit entry-level one.
+- **Skip postings titled** "Senior", "Staff", "Principal", "Lead", "Manager", or listing
+  a level like "SWE III+" / "L5+" in the title — these are not a fit and pollute the
+  funnel. Don't save them even if they otherwise match on tech stack or keywords.
+- **Check the requirements text, not just the title** — some posts are titled plainly
+  but the "years of experience" ask is clearly senior (8+ years, "expert-level", etc.);
+  skip those too. Conversely a rare "Senior" title with a 0-2 year ask is fine to keep.
+- **Exception:** if the user explicitly asks for a different level in their request
+  (e.g. "find me senior roles"), follow their instruction instead of this default.
+- Tag each saved job with a `seniority` field (see job.yaml schema) so this is visible
+  at a glance without re-reading the full description.
 
 ## Tools — Playwright MCP Multiplexer
 
@@ -123,6 +145,7 @@ apply_url: "Direct application URL (if different from posting URL)"
 location: "City, State"
 remote: "remote | hybrid | onsite"
 search_priority: 1  # 1 = Washington State / WA-eligible remote, 2 = other US
+seniority: "entry | associate | mid | senior | staff | unspecified"  # see Seniority Targeting — only save entry/associate/mid/unspecified by default
 salary_range: "Range if listed, otherwise 'Not listed'"
 date_posted: "YYYY-MM-DD or 'Unknown'"
 date_scouted: "YYYY-MM-DD"

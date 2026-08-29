@@ -5,17 +5,15 @@
 % and generates a tailored version per job by replacing
 % the placeholders while preserving the formatting.
 %
-% SETUP: Replace <<HEADER_*>> placeholders with your info.
+% SETUP: Header/signature are filled with real candidate
+% info already — they don't change per job.
 %
-% PLACEHOLDERS (wrapped in <<>>):
-%   <<HEADER_NAME>>           - Your full name
-%   <<HEADER_CONTACT_LINKS>>  - Your contact info line
-%   <<COMPANY_NAME>>          - Target company name
-%   <<OPENING_PARAGRAPH>>     - Hook + why this role/company
-%   <<BODY_PARAGRAPHS>>       - 2-3 paragraphs connecting
-%                               experience/projects to job requirements
-%   <<CLOSING_PARAGRAPH>>     - Call to action + enthusiasm
-%   <<SIGNATURE_NAME>>        - Your name for the signature
+% PLACEHOLDERS (wrapped in double angle brackets, see body below):
+%   COMPANY_NAME       - Target company name
+%   OPENING_PARAGRAPH  - Hook + why this role/company
+%   BODY_PARAGRAPHS    - 2-3 paragraphs connecting
+%                        experience/projects to job requirements
+%   CLOSING_PARAGRAPH  - Call to action + enthusiasm
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \documentclass[letterpaper,11pt]{article}
@@ -67,7 +65,7 @@
 %  Address  %
 % ----------%
 Hiring Manager\\
-Duolingo
+<<COMPANY_NAME>>
 
 \vspace{10pt}
 
@@ -81,21 +79,17 @@ Dear Hiring Manager,
 % ----------%
 %  Opening  %
 % ----------%
-I'm applying for the Senior Software Engineer, Backend position on Duolingo's Observability team. As a systems-focused engineer with hands-on experience building distributed infrastructure, event-driven backends, and fault-tolerant services, I'm drawn to your team's mission of giving engineers confidence and clarity at Duolingo scale. My background building backend systems that operate reliably across networked services, combined with my focus on debugging and system-level visibility, aligns directly with the work of building monitoring, alerting, and observability infrastructure for a platform serving hundreds of millions of learners.
+<<OPENING_PARAGRAPH>>
 
 % ----------%
 %  Body     %
 % ----------%
-At Pacific Northwest National Laboratory, I built backend infrastructure for real-world distributed systems managing energy and building infrastructure. I designed and implemented a BACnet device discovery system that automated enumeration of networked devices across production systems---work that required deep protocol-level communication, API design, and infrastructure visibility. I also implemented event-driven backend services in Python using asynchronous patterns for reliable cross-service coordination, and I regularly debugged system-level issues across distributed services in Linux environments, identifying bottlenecks and implementing fixes that improved runtime stability and performance. This experience gave me direct exposure to the challenges of understanding system behavior at scale and ensuring reliability across complex service interactions.
-
-In my personal projects, I've further developed my approach to building scalable, observable systems. I built VOLTTRON AI, a backend system that instruments smart-grid platform operations through structured tool-calling and error analysis modules---work that required thinking carefully about how to make system behavior transparent and debuggable. I also designed a cloud-based event-driven pipeline using AWS Lambda, DynamoDB, and SNS, implementing asynchronous workflows that decouple processing stages for improved fault isolation and visibility into failures. Both projects reinforced the importance of designing systems from the ground up with observability and debuggability in mind.
-
-I am proficient in Python and C/C++ with strong foundations in data structures, algorithms, and software design. I bring practical experience with distributed systems, concurrency, Linux-level debugging, and AWS infrastructure. I'm motivated by the challenge of building systems that are both fast and reliable, and I'm particularly interested in infrastructure and tooling that helps teams understand and respond to failures effectively.
+<<BODY_PARAGRAPHS>>
 
 % ----------%
 %  Closing  %
 % ----------%
-I would welcome the opportunity to discuss how my background in distributed systems and backend infrastructure can contribute to Duolingo's observability platform and mission. Thank you for your consideration, and I look forward to speaking with you.
+<<CLOSING_PARAGRAPH>>
 
 \vspace{20pt}
 

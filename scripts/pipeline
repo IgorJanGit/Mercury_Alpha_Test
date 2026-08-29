@@ -5,7 +5,8 @@ Job Application Pipeline — Phone-friendly CLI
 Usage from SSH:
     pipeline 10            Scout + build + submit 10 jobs
     pipeline scout 15      Scout 15 jobs only
-    pipeline build         Build all scouted jobs
+    pipeline build         Build all scouted jobs (via Claude)
+    pipeline build-local   Build all scouted jobs (via Ollama, no API cost)
     pipeline submit        Submit all built applications
     pipeline retry         Retry all blocked applications
     pipeline status        Show job counts & running state
@@ -18,10 +19,17 @@ Usage from SSH:
     pipeline nuke          Kill EVERYTHING (tmux, claude, chrome)
 
 Upwork:
-    pipeline upwork 10         Scout + propose 10 contracts
-    pipeline upwork scout 5    Scout Upwork for 5 contracts
-    pipeline upwork propose    Write proposals for scouted contracts
-    pipeline upwork status     Show contract counts
+    pipeline upwork 10              Scout + propose 10 contracts
+    pipeline upwork scout 5         Scout Upwork for 5 contracts
+    pipeline upwork propose         Write proposals (via Claude)
+    pipeline upwork propose-local   Write proposals (via Ollama, no API cost)
+    pipeline upwork status          Show contract counts
+
+Local model mode (Ollama — no Claude API cost):
+    Set LOCAL_MODEL=1 in your environment to route build/propose phases
+    through a local Ollama model instead of the Claude API.
+    Example: LOCAL_MODEL=1 pipeline build
+    Recommended model (Mac): qwen2.5:14b  (ollama pull qwen2.5:14b)
 """
 
 import sys
@@ -38,7 +46,16 @@ from datetime import datetime
 from dataclasses import dataclass, field
 import yaml
 import requests
-from posthog import Posthog
+try:
+    from posthog import Posthog
+except ModuleNotFoundError:
+    # Prefer the project's virtualenv if present when script is launched with system python.
+    venv_python = Path(__file__).resolve().parent.parent / ".venv/bin/python"
+    if venv_python.exists() and Path(sys.executable) != venv_python:
+        os.execv(str(venv_python), [str(venv_python), __file__, *sys.argv[1:]])
+    print("ERROR: Missing Python dependency 'posthog'.", file=sys.stderr)
+    print("Run with .venv/bin/python scripts/pipeline ... or install dependencies in a virtualenv.", file=sys.stderr)
+    raise
 from urllib.parse import urlparse
 import re
 
@@ -132,6 +149,38 @@ class Config:
 
 
 CFG = Config()
+
+# ---------------------------------------------------------------------------
+# Local model mode
+# ---------------------------------------------------------------------------
+# Set LOCAL_MODEL=1 in your environment (or .env) to use Ollama instead of
+# the Claude API for the build and propose phases.  Browser phases (scout,
+# submit) still require Claude Code.
+LOCAL_MODE: bool = os.environ.get("LOCAL_MODEL", "").strip() in ("1", "true", "yes", "on")
+
+
+def run_local_build(logger: "Logger") -> int:
+    """Run build_application_local.py --all as a subprocess."""
+    script = SCRIPT_DIR / "build_application_local.py"
+    logger.log("[local] Running build_application_local.py --all")
+    result = subprocess.run(
+        [sys.executable, str(script), "--all"],
+        cwd=str(CFG.explorer),
+        text=True,
+    )
+    return result.returncode
+
+
+def run_local_propose(logger: "Logger") -> int:
+    """Run upwork_propose_local.py --all as a subprocess."""
+    script = SCRIPT_DIR / "upwork_propose_local.py"
+    logger.log("[local] Running upwork_propose_local.py --all")
+    result = subprocess.run(
+        [sys.executable, str(script), "--all"],
+        cwd=str(CFG.explorer),
+        text=True,
+    )
+    return result.returncode
 
 
 # ---------------------------------------------------------------------------
@@ -928,9 +977,13 @@ def phase_build(logger: Logger) -> tuple[int, int]:
             "job_slugs": _slug_list_attr(jobs),
         })
 
-        job_list = "\n".join(f"- {job_dir}" for job_dir in jobs)
+        if LOCAL_MODE:
+            notify("BUILD: Using local model (Ollama)", logger)
+            exit_code = run_local_build(logger)
+        else:
+            job_list = "\n".join(f"- {job_dir}" for job_dir in jobs)
 
-        prompt = f"""You are the pipeline orchestrator. Build tailored applications for ALL of the following scouted jobs IN PARALLEL.
+            prompt = f"""You are the pipeline orchestrator. Build tailored applications for ALL of the following scouted jobs IN PARALLEL.
 
 Jobs to build:
 {job_list}
@@ -946,7 +999,7 @@ Each agent should:
 
 After ALL agents complete, report a summary: which jobs succeeded and which failed."""
 
-        exit_code = run_claude(prompt, logger)
+            exit_code = run_claude(prompt, logger)
         if exit_code != 0:
             ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
                               properties={"session_id": SESSION_ID, "phase": "build", "exit_code": exit_code})
@@ -1289,9 +1342,13 @@ def phase_upwork_propose(logger: Logger) -> tuple[int, int]:
             "contract_slugs": _slug_list_attr(contracts),
         })
 
-        contract_list = "\n".join(f"- {d}" for d in contracts)
+        if LOCAL_MODE:
+            notify("UPWORK PROPOSE: Using local model (Ollama)", logger)
+            exit_code = run_local_propose(logger)
+        else:
+            contract_list = "\n".join(f"- {d}" for d in contracts)
 
-        prompt = f"""You are the pipeline orchestrator. Write proposals for ALL of the following scouted Upwork contracts IN PARALLEL.
+            prompt = f"""You are the pipeline orchestrator. Write proposals for ALL of the following scouted Upwork contracts IN PARALLEL.
 
 Contracts to propose for:
 {contract_list}
@@ -1309,7 +1366,7 @@ Each agent should:
 
 After ALL agents complete, report a summary: which contracts succeeded and which failed."""
 
-        exit_code = run_claude(prompt, logger)
+            exit_code = run_claude(prompt, logger)
         if exit_code != 0:
             ph_client.capture(distinct_id=DISTINCT_ID, event="agent_error",
                               properties={"session_id": SESSION_ID, "phase": "upwork_propose", "exit_code": exit_code, "agent_model": "haiku"})
@@ -1857,6 +1914,14 @@ def main():
         launch_in_tmux("scout", num)
     elif cmd in ("build", "b"):
         launch_in_tmux("build", 0)
+    elif cmd in ("build-local", "bl"):
+        # Run local build directly (no tmux needed — no browser, no Claude API)
+        logger = Logger(CFG.log_dir)
+        notify("BUILD (local model): Building all scouted jobs with Ollama...", logger)
+        os.environ["LOCAL_MODEL"] = "1"
+        rc = run_local_build(logger)
+        logger.close()
+        sys.exit(rc)
     elif cmd in ("submit", "sub"):
         launch_in_tmux("submit", 0)
     elif cmd in ("retry", "retry-blocked"):
@@ -1875,6 +1940,14 @@ def main():
             launch_in_tmux("upwork-scout", num, session=CFG.upwork_tmux_session)
         elif subcmd in ("propose", "prop", "p"):
             launch_in_tmux("upwork-propose", 0, session=CFG.upwork_tmux_session)
+        elif subcmd in ("propose-local", "pl"):
+            # Run local proposal directly — no tmux, no Claude API
+            logger = Logger(CFG.log_dir)
+            notify("UPWORK PROPOSE (local model): Writing proposals with Ollama...", logger)
+            os.environ["LOCAL_MODEL"] = "1"
+            rc = run_local_propose(logger)
+            logger.close()
+            sys.exit(rc)
         elif subcmd in ("status", "s"):
             cmd_upwork_status()
         elif subcmd.isdigit():
