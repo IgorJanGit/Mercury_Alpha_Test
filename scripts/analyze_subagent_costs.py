@@ -6,8 +6,8 @@ Analyzes every individual subagent JSONL file, computes its total cost,
 identifies the dominant model, and shows how model switches affected cost.
 
 Usage:
-    python scripts/analyze_subagent_costs.py          # Human-readable report
-    python scripts/analyze_subagent_costs.py --json   # Machine-readable JSON
+    python3 scripts/analyze_subagent_costs.py          # Human-readable report
+    python3 scripts/analyze_subagent_costs.py --json   # Machine-readable JSON
 """
 
 import argparse

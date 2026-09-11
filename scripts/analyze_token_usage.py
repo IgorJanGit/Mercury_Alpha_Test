@@ -6,8 +6,8 @@ Parses JSONL conversation files from ~/.claude/projects/ to compute token
 usage, cost breakdown by model, and agent type classification.
 
 Usage:
-    python scripts/analyze_token_usage.py          # Human-readable report
-    python scripts/analyze_token_usage.py --json   # Machine-readable JSON
+    python3 scripts/analyze_token_usage.py          # Human-readable report
+    python3 scripts/analyze_token_usage.py --json   # Machine-readable JSON
 """
 
 import argparse

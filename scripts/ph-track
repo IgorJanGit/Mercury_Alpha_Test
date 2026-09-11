@@ -3,12 +3,12 @@
 PostHog event tracker — called by the Claude orchestrator during interactive sessions.
 
 Usage:
-    python scripts/ph-track <event_name> [key=value ...]
+    python3 scripts/ph-track <event_name> [key=value ...]
 
 Examples:
-    python scripts/ph-track scout_complete jobs_found=3
-    python scripts/ph-track pipeline_complete phase=scout scouted=5 built=0
-    python scripts/ph-track session_replay_start phase=submit
+    python3 scripts/ph-track scout_complete jobs_found=3
+    python3 scripts/ph-track pipeline_complete phase=scout scouted=5 built=0
+    python3 scripts/ph-track session_replay_start phase=submit
 """
 
 import sys

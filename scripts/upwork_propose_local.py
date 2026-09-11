@@ -6,11 +6,11 @@ Replaces the Claude-based Upwork-Proposer agent for lower-cost runs.
 Uses Ollama (local inference) instead of the Claude API.
 
 Usage:
-    python scripts/upwork_propose_local.py <contract_folder>
-    python scripts/upwork_propose_local.py data/contracts/acme_react_a1b2c3d4/
+    python3 scripts/upwork_propose_local.py <contract_folder>
+    python3 scripts/upwork_propose_local.py data/contracts/acme_react_a1b2c3d4/
 
     # Propose for ALL scouted contracts:
-    python scripts/upwork_propose_local.py --all
+    python3 scripts/upwork_propose_local.py --all
 
 Environment variables:
     LOCAL_MODEL_NAME   Model to use (default: qwen2.5:14b)

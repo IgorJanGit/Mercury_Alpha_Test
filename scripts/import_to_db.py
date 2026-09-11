@@ -6,7 +6,7 @@ data/jobs/*/job.yaml and data/contracts/*/contract.yaml files.
 Safe to run multiple times — uses INSERT OR IGNORE so duplicates are silently
 skipped. Run from the Explorer/ directory:
 
-    python scripts/import_to_db.py
+    python3 scripts/import_to_db.py
 """
 
 import glob

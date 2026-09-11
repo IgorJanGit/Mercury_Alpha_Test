@@ -4,8 +4,8 @@ Pipeline data validation script: cross-validates SQLite DB, YAML files,
 and filesystem artifacts. Reports mismatches and computes pipeline metrics.
 
 Usage:
-    python scripts/validate_pipeline.py          # Human-readable report
-    python scripts/validate_pipeline.py --json   # Machine-readable JSON
+    python3 scripts/validate_pipeline.py          # Human-readable report
+    python3 scripts/validate_pipeline.py --json   # Machine-readable JSON
 """
 
 import argparse
