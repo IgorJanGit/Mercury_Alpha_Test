@@ -2285,10 +2285,11 @@ def main():
             launch_in_tmux("upwork-all", int(subcmd), session=CFG.upwork_tmux_session)
         else:
             print("Upwork commands:")
-            print("  pipeline upwork 10          Scout + propose 10 contracts")
-            print("  pipeline upwork scout 5     Scout Upwork for 5 contracts")
-            print("  pipeline upwork propose     Write proposals for scouted contracts")
-            print("  pipeline upwork status      Show contract counts")
+            print("  pipeline upwork 10              Scout + propose 10 contracts")
+            print("  pipeline upwork scout 5         Scout Upwork for 5 contracts")
+            print("  pipeline upwork propose         Write proposals for scouted contracts (via Claude)")
+            print("  pipeline upwork propose-local   Write proposals for scouted contracts (via Ollama, no API cost)")
+            print("  pipeline upwork status          Show contract counts")
             print("  (bid approval and submission are done manually via Claude Code)")
 
     else:
