@@ -50,9 +50,12 @@ These are installed automatically by `setup.sh`. For manual installation:
 
 ```bash
 # Chrome (for browser automation)
-wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
-echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list
-sudo apt-get update && sudo apt-get install -y google-chrome-stable 6 
+# apt-key is deprecated and removed entirely on modern Debian/Ubuntu
+# (confirmed absent on Ubuntu 26.04) — use keyrings + signed-by instead.
+sudo mkdir -p /etc/apt/keyrings
+wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo gpg --dearmor -o /etc/apt/keyrings/google-chrome.gpg
+echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/google-chrome.gpg] http://dl.google.com/linux/chrome/deb/ stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list
+sudo apt-get update && sudo apt-get install -y google-chrome-stable
 
 # Xvfb (required by the multiplexer for headless probe instances — even in --headed mode)
 sudo apt-get install -y xvfb
@@ -327,7 +330,7 @@ python scripts/pipeline 10
 # Step by step
 python scripts/pipeline scout 15     # Find 15 jobs
 python scripts/pipeline status       # Review what was found
-dir        # Build applications for all scouted
+python scripts/pipeline build        # Build applications for all scouted
 python scripts/pipeline submit       # Submit all built applications
 
 # Monitor
