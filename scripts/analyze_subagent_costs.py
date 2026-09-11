@@ -24,7 +24,16 @@ from datetime import datetime
 
 CLAUDE_PROJECTS = pathlib.Path.home() / ".claude" / "projects"
 
+# Derive from the actual repo root instead of hardcoding a path — a hardcoded
+# one silently breaks (0 files scanned, $0.00 reported, with no error) the
+# moment this repo moves to a new machine or directory. This exact bug was
+# already found and fixed in the sibling script analyze_token_usage.py; this
+# one has the same PROJECT_DIRS list and needs the same fix. See that file's
+# comment for the fuller story.
+_REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROJECT_DIRS = [
+    str(_REPO_ROOT).replace("/", "-").replace("_", "-"),
+    # Older paths this repo has lived at, kept for historical cost reports.
     "-home-electron-projects-explorer-workspace-Explorer",
     "-home-electron-projects-explorer-workspace",
     "-home-electron-projects-Explorer",
@@ -47,13 +56,32 @@ MODEL_PRICING = {
         "input": 3.0, "output": 15.0,
         "cache_read": 0.30, "cache_write": 3.75,
     },
+    # Current (Claude 5) family — missing entries here fell through to the
+    # opus fallback in get_pricing(), silently pricing every Sonnet-5/Haiku
+    # subagent invocation at Opus rates (roughly 5x too high). Same bug,
+    # same fix, as analyze_token_usage.py.
+    "claude-sonnet-5": {
+        "input": 3.0, "output": 15.0,
+        "cache_read": 0.30, "cache_write": 3.75,
+    },
+    "claude-opus-5": {
+        "input": 15.0, "output": 75.0,
+        "cache_read": 1.50, "cache_write": 18.75,
+    },
+    "claude-haiku-4-5": {
+        "input": 0.80, "output": 4.0,
+        "cache_read": 0.08, "cache_write": 1.00,
+    },
 }
 
 MODEL_SHORT = {
-    "claude-opus-4-6": "opus",
+    "claude-opus-4-6": "opus-4.6",
     "claude-haiku-4-5-20251001": "haiku",
     "claude-sonnet-4-5-20250929": "sonnet-4.5",
     "claude-sonnet-4-6": "sonnet-4.6",
+    "claude-sonnet-5": "sonnet-5",
+    "claude-opus-5": "opus-5",
+    "claude-haiku-4-5": "haiku-4.5",
     "<synthetic>": "synthetic",
 }
 
