@@ -286,7 +286,7 @@ def job_rows() -> list[dict[str, str]]:
         except Exception:
             continue
 
-    status_rank = {"submitted": 0, "built": 1, "scouted": 2, "blocked": 3, "unknown": 4}
+    status_rank = {"submitted": 0, "built": 1, "scouted": 2, "blocked": 3, "closed": 4, "unknown": 5}
     rows.sort(key=lambda row: (status_rank.get(row["status"], 4), row["company"].lower(), row["position"].lower()))
     return rows
 
@@ -973,6 +973,7 @@ def render_dashboard(rows: list[dict[str, str]]) -> str:
         ("built", counts.get("built", 0)),
         ("submitted", counts.get("submitted", 0)),
         ("blocked", counts.get("blocked", 0)),
+        ("closed", counts.get("closed", 0)),
     ]
 
     card_html = "".join(
@@ -982,7 +983,7 @@ def render_dashboard(rows: list[dict[str, str]]) -> str:
 
     table_rows = []
     for row in rows:
-        status_class = row["status"] if row["status"] in {"submitted", "built", "scouted", "blocked"} else "other"
+        status_class = row["status"] if row["status"] in {"submitted", "built", "scouted", "blocked", "closed"} else "other"
         apply_url = row["apply_url"]
         url_cell = f"<a href='{escape(apply_url)}' target='_blank' rel='noreferrer'>open</a>" if apply_url else ""
         notes = row["notes"] or row["last_status_note"]
@@ -1037,6 +1038,7 @@ def render_dashboard(rows: list[dict[str, str]]) -> str:
       --built: #1d4ed8;
       --scouted: #92400e;
       --blocked: #b91c1c;
+      --closed: #475569;
     }}
     * {{ box-sizing: border-box; }}
     body {{
@@ -1148,6 +1150,7 @@ def render_dashboard(rows: list[dict[str, str]]) -> str:
     .badge.built {{ background: rgba(29, 78, 216, 0.12); color: var(--built); }}
     .badge.scouted {{ background: rgba(146, 64, 14, 0.12); color: var(--scouted); }}
     .badge.blocked {{ background: rgba(185, 28, 28, 0.12); color: var(--blocked); }}
+    .badge.closed {{ background: rgba(71, 85, 105, 0.12); color: var(--closed); }}
     .badge.other {{ background: rgba(100, 116, 139, 0.12); color: #475569; }}
     a {{ color: var(--accent); text-decoration: none; }}
     a:hover {{ text-decoration: underline; }}
