@@ -206,19 +206,20 @@ This way the orchestrator does NOT need to pass you a skip list — you figure o
 
 **URL is the only reliable dedup key.** Directory slugs can collide; the same job can be scouted under different slugs. Always check the database before saving.
 
-### Before saving any job.yaml
+> [!CRITICAL]
+> **Multiple scout agents run in parallel against the same DB.** A plain "SELECT to check, save the file, INSERT afterward" sequence has a real race window: two parallel scouts can both SELECT and find nothing for the same URL *before either has inserted*, and both then save a `job.yaml` for the same posting — one of which goes on to get built and submitted as a duplicate application to a real employer (this has actually happened — a Rover.com posting was submitted to twice this way). The DB's `INSERT OR IGNORE` on a `UNIQUE(url)` column is atomic even with concurrent writers; the SELECT-then-write sequence is not. **Reserve the row in the DB before writing `job.yaml` to disk, not after** — see the exact order below.
+
+### Step 1 — Cheap pre-filter (before spending effort extracting full details)
 
 Run a URL check via `mcp__explorer-db__read_query`:
 ```sql
 SELECT status, slug FROM jobs WHERE url = '<job_url>';
 ```
+If the row **exists** → skip this job entirely (already scouted or submitted). This is just an early exit to avoid wasted work — it does NOT replace the reservation step below, since another scout could still insert the row in between this check and your write.
 
-- If the row **exists** → skip this job entirely (already scouted or submitted)
-- If **no row** → proceed to save `job.yaml`, then insert into DB
+### Step 2 — Reserve the row BEFORE writing job.yaml to disk
 
-### After saving job.yaml — insert into DB
-
-Run via `mcp__explorer-db__write_query`:
+Once you've extracted enough to build the slug and required fields, insert into the DB **first**, before creating the `data/jobs/<slug>/` directory or writing anything to disk:
 ```sql
 INSERT OR IGNORE INTO jobs
   (slug, url, apply_url, company, position, location, remote,
@@ -229,7 +230,14 @@ VALUES
    '<date_posted>', '<date_scouted>', '<source>', <search_priority>, 'scouted');
 ```
 
-Use `INSERT OR IGNORE` — if the URL somehow already exists, it's silently skipped.
+### Step 3 — Verify you actually won the reservation
+
+Immediately re-query:
+```sql
+SELECT slug FROM jobs WHERE url = '<job_url>';
+```
+- If the returned `slug` **matches the one you just inserted** → you won the race. Proceed to create `data/jobs/<slug>/` and write `job.yaml`.
+- If it returns a **different** slug → another scout already claimed this URL in between your pre-filter and your insert. **Do not create a directory or write job.yaml for this job** — treat it exactly like a pre-existing duplicate and move on. This is the check that actually closes the race; the Step 1 pre-filter alone cannot.
 
 ### Cross-platform duplicate check (same job, different URL)
 
@@ -325,9 +333,9 @@ One `browser_snapshot` call on the individual job page gives you the full descri
 
 #### Step 3: Save the job.yaml
 - Generate the slug
-- Create the directory: `data/jobs/<slug>/`
-- Write `job.yaml` with all extracted data
-- Set status to "scouted"
+- Follow the **Deduplication** section above in order: pre-filter SELECT, reserve via `INSERT OR IGNORE`, verify you won it
+- Only if you won the reservation: create the directory `data/jobs/<slug>/`, write `job.yaml` with all extracted data, set status to "scouted"
+- If you did not win the reservation, skip this job entirely — do not create a directory
 
 #### Step 4: Repeat for all filtered jobs
 
