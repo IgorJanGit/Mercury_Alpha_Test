@@ -7,8 +7,8 @@ INPUT=$(cat)
 TIMESTAMP=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
 TODAY=$(date -u +%Y-%m-%d)
 PROJECT_DIR="${CLAUDE_PROJECT_DIR}"
-SESSION_ID=$(echo "$INPUT" | jq -r '.session_id // empty')
-HOOK_EVENT=$(echo "$INPUT" | jq -r '.hook_event_name // empty')
+SESSION_ID=$(echo "$INPUT" | jq -r '.session_id // empty' 2>/dev/null)
+HOOK_EVENT=$(echo "$INPUT" | jq -r '.hook_event_name // empty' 2>/dev/null)
 MAPPING_DIR="${PROJECT_DIR}/.claude/hooks/.sessions"
 LOG_DIR="${PROJECT_DIR}/logs"
 
