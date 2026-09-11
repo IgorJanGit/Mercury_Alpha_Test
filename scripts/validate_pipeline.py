@@ -332,6 +332,16 @@ def check_remote_breakdown(yaml_jobs: dict[str, dict]) -> dict:
 # ---------------------------------------------------------------------------
 
 def load_all_jobs() -> dict[str, dict]:
+    """Load every data/jobs/<slug>/job.yaml, keyed by directory name.
+
+    Deliberately does NOT skip slugs matching MALFORMED_SLUG_RE — a slug
+    with a space or other odd character is still a real job with real
+    status/history, and excluding it here previously made it invisible to
+    every check below (status counts, artifacts, slug sync, etc.), which
+    produced a false "in DB but not on disk" report for a job that was
+    actually present on disk the whole time. See check_malformed_slugs()
+    for the explicit, correct way to flag these instead.
+    """
     jobs = {}
     if not JOBS_DIR.exists():
         return jobs
@@ -339,8 +349,6 @@ def load_all_jobs() -> dict[str, dict]:
         if not job_dir.is_dir():
             continue
         slug = job_dir.name
-        if MALFORMED_SLUG_RE.search(slug):
-            continue
         yaml_path = job_dir / "job.yaml"
         if not yaml_path.exists():
             continue
@@ -351,6 +359,8 @@ def load_all_jobs() -> dict[str, dict]:
 
 
 def load_all_contracts() -> dict[str, dict]:
+    """Load every data/contracts/<slug>/contract.yaml. See load_all_jobs()
+    docstring — malformed slugs are included, not silently skipped."""
     contracts = {}
     if not CONTRACTS_DIR.exists():
         return contracts
@@ -358,8 +368,6 @@ def load_all_contracts() -> dict[str, dict]:
         if not contract_dir.is_dir():
             continue
         slug = contract_dir.name
-        if MALFORMED_SLUG_RE.search(slug):
-            continue
         yaml_path = contract_dir / "contract.yaml"
         if not yaml_path.exists():
             continue
@@ -367,6 +375,20 @@ def load_all_contracts() -> dict[str, dict]:
         if data:
             contracts[slug] = data
     return contracts
+
+
+def check_malformed_slugs(yaml_jobs: dict[str, dict], yaml_contracts: dict[str, dict]) -> dict:
+    """Flag directory slugs containing characters the naming convention
+    forbids (space, &, ;, |) — e.g. a company name that wasn't properly
+    slugified. These are still fully included in every other check; this
+    is purely a data-hygiene warning."""
+    bad_jobs = sorted(s for s in yaml_jobs if MALFORMED_SLUG_RE.search(s))
+    bad_contracts = sorted(s for s in yaml_contracts if MALFORMED_SLUG_RE.search(s))
+    return {
+        "bad_jobs": bad_jobs,
+        "bad_contracts": bad_contracts,
+        "ok": not bad_jobs and not bad_contracts,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -443,6 +465,17 @@ def print_report(results: dict) -> None:
         for s in css["db_only"][:10]:
             print(f"    - {s}")
 
+    # 4b. Malformed slugs (space/&/;/| in a directory name — still fully
+    # checked everywhere else above, this is just a naming-hygiene flag)
+    ms = results["malformed_slugs"]
+    bad_count = len(ms["bad_jobs"]) + len(ms["bad_contracts"])
+    print(f"\n[{warn_indicator(bad_count)}] Malformed Slugs (contain space/&/;/| — "
+          f"rename to match the '<company>_<position>_<hash>' convention)")
+    for s in ms["bad_jobs"]:
+        print(f"    job:      {s}")
+    for s in ms["bad_contracts"]:
+        print(f"    contract: {s}")
+
     # 5. File artifacts
     art = results["artifacts"]
     print(f"\n[{indicator(art['ok'])}] File Artifacts (built/submitted jobs: {art['checked']})")
@@ -501,7 +534,7 @@ def print_report(results: dict) -> None:
 
     # Overall
     print("\n" + "=" * 70)
-    all_checks = [jsc["ok"], csc["ok"], jss["ok"], css["ok"], art["ok"], dup["ok"]]
+    all_checks = [jsc["ok"], csc["ok"], jss["ok"], css["ok"], art["ok"], dup["ok"], ms["ok"]]
     passed = sum(all_checks)
     total = len(all_checks)
     print(f"  Validation: {passed}/{total} checks passed")
@@ -531,6 +564,7 @@ def main() -> None:
         "contract_status_counts": check_contract_status_counts(yaml_contracts, db_conn),
         "job_slug_sync": check_slug_sync(set(yaml_jobs.keys()), db_conn, "jobs"),
         "contract_slug_sync": check_slug_sync(set(yaml_contracts.keys()), db_conn, "contracts"),
+        "malformed_slugs": check_malformed_slugs(yaml_jobs, yaml_contracts),
         "artifacts": check_artifacts(yaml_jobs),
         "duplicate_urls": check_duplicate_urls(yaml_jobs),
         "platform_breakdown": check_platform_breakdown(yaml_jobs),

@@ -128,7 +128,7 @@ Save the result as `PH_SESSION_ID` — write it to `job.yaml` as `ph_browser_ses
   - `form_page_count`: integer — number of pages/steps in the application form
   - Append to `status_history`
 - DB: `UPDATE jobs SET status = 'submitted', updated_at = datetime('now') WHERE url = '<url>'`
-- If UPDATE hit 0 rows: `INSERT OR IGNORE INTO jobs (slug, url, company, position, status) VALUES (..., 'submitted')`
+- If UPDATE hit 0 rows: `INSERT OR IGNORE INTO jobs (slug, url, company, position, status) VALUES (..., 'submitted')` — **use the job's actual directory name as `slug`** (the folder you've been working in this whole time, e.g. `data/jobs/<slug>/`), never derive a new one from company/position. A synthesized slug that doesn't match any real directory has happened before and leaves a permanently orphaned row that confuses every future dedup check against this URL.
 
 **If blocked:**
 - Update `job.yaml`:
@@ -136,6 +136,7 @@ Save the result as `PH_SESSION_ID` — write it to `job.yaml` as `ph_browser_ses
   - `block_reason`: one of `captcha` | `login_wall` | `sms_verification` | `form_error` | `cors_blocked` | `other`. `form_error` means a genuinely broken/unresolvable form (crash, persistent validation error, truly unresponsive control after trying the fallbacks above) — never use it just because the form was long or had many fields.
   - Append to `status_history` with the specific reason as the note
 - DB: `UPDATE jobs SET status = 'blocked', updated_at = datetime('now') WHERE url = '<url>'`
+- If UPDATE hit 0 rows (the URL was never in the DB — e.g. the scout skipped the insert step): `INSERT OR IGNORE INTO jobs (slug, url, company, position, status) VALUES (..., 'blocked')`, using the job's actual directory name as `slug`, same as the submitted case above.
 
 **If the position is closed** (page says "no longer accepting applications," "position filled," "this job is no longer available," or similar — the posting itself is stale, not a form/auth problem):
 - Use `status: closed`, **not** `blocked`. This is an acceptable, expected outcome — postings go stale — not an automation failure, and it should never be retried (`pipeline retry` only looks at `blocked` jobs, so this is handled automatically by using the right status).
@@ -143,6 +144,7 @@ Save the result as `PH_SESSION_ID` — write it to `job.yaml` as `ph_browser_ses
   - `status: closed`
   - Append to `status_history` with a note describing what the page said
 - DB: `UPDATE jobs SET status = 'closed', updated_at = datetime('now') WHERE url = '<url>'`
+- If UPDATE hit 0 rows: `INSERT OR IGNORE INTO jobs (slug, url, company, position, status) VALUES (..., 'closed')`, using the job's actual directory name as `slug`, same as above.
 
 ## Output
 
