@@ -539,12 +539,27 @@ def _upsert_job_in_db(job_data: dict[str, Any]) -> None:
 
 
 def _update_job_in_db(slug: str, job_data: dict[str, Any]) -> None:
+    """Update the DB row for `slug`, or insert one if it doesn't exist yet.
+
+    _find_job_yaml() (every caller's first step) locates jobs purely from
+    disk, independent of whether a DB row exists for that slug — e.g. a job
+    that was scouted without its insert step ever running (a known gap
+    elsewhere in this pipeline) or a manually-added job.yaml. A bare UPDATE
+    would silently affect 0 rows in that case with no error and no visible
+    sign anything went wrong, leaving the DB permanently out of sync with a
+    job the user just explicitly acted on through this UI.
+    """
     conn = open_db()
     try:
-        conn.execute(
+        # COALESCE guards url/company/position (all NOT NULL) against a
+        # job_data dict that's missing one of them — keep the existing DB
+        # value instead of crashing the whole request with an
+        # IntegrityError over a field this particular caller didn't touch.
+        cur = conn.execute(
             """
             UPDATE jobs
-               SET url = ?, apply_url = ?, company = ?, position = ?, location = ?, remote = ?,
+               SET url = COALESCE(?, url), apply_url = ?, company = COALESCE(?, company),
+                   position = COALESCE(?, position), location = ?, remote = ?,
                    salary_range = ?, date_posted = ?, date_scouted = ?, source = ?,
                    search_priority = ?, status = ?, updated_at = datetime('now')
              WHERE slug = ?
@@ -565,6 +580,30 @@ def _update_job_in_db(slug: str, job_data: dict[str, Any]) -> None:
                 slug,
             ),
         )
+        if cur.rowcount == 0:
+            conn.execute(
+                """
+                INSERT OR IGNORE INTO jobs
+                  (slug, url, apply_url, company, position, location, remote,
+                   salary_range, date_posted, date_scouted, source, search_priority, status)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    slug,
+                    job_data.get("url"),
+                    job_data.get("apply_url"),
+                    job_data.get("company", ""),
+                    job_data.get("position", ""),
+                    job_data.get("location"),
+                    job_data.get("remote"),
+                    job_data.get("salary_range"),
+                    job_data.get("date_posted"),
+                    job_data.get("date_scouted"),
+                    job_data.get("source"),
+                    job_data.get("search_priority"),
+                    job_data.get("status", "scouted"),
+                ),
+            )
         conn.commit()
     finally:
         conn.close()
