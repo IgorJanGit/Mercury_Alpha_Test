@@ -24,7 +24,19 @@ from datetime import datetime
 
 CLAUDE_PROJECTS = pathlib.Path.home() / ".claude" / "projects"
 
+# Claude Code names each project's session directory after the repo's
+# absolute path with "/" AND "_" both replaced by "-" (e.g.
+# /home/igor/Mercury_Alpha_Test -> -home-igor-Mercury-Alpha-Test — note
+# Mercury_Alpha_Test's underscores become hyphens too, not just the slashes).
+# Derive it from the actual repo root instead of hardcoding a path — a
+# hardcoded one silently breaks (0 files, $0.00 reported) the moment this
+# repo moves to a new machine or directory, which is exactly what happened
+# here: it used to point at /home/electron/projects/... from a previous
+# environment.
+_REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROJECT_DIRS = [
+    str(_REPO_ROOT).replace("/", "-").replace("_", "-"),
+    # Older paths this repo has lived at, kept for historical cost reports.
     "-home-electron-projects-explorer-workspace-Explorer",
     "-home-electron-projects-explorer-workspace",
     "-home-electron-projects-Explorer",
@@ -55,6 +67,24 @@ MODEL_PRICING = {
         "output": 15.0,
         "cache_read": 0.30,
         "cache_write": 3.75,
+    },
+    "claude-sonnet-5": {
+        "input": 3.0,
+        "output": 15.0,
+        "cache_read": 0.30,
+        "cache_write": 3.75,
+    },
+    "claude-opus-5": {
+        "input": 15.0,
+        "output": 75.0,
+        "cache_read": 1.50,
+        "cache_write": 18.75,
+    },
+    "claude-haiku-4-5": {
+        "input": 0.80,
+        "output": 4.0,
+        "cache_read": 0.08,
+        "cache_write": 1.00,
     },
 }
 

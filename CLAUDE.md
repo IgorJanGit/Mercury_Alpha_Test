@@ -89,7 +89,9 @@ Jobs progress through statuses in `data/jobs/<slug>/job.yaml`:
 scouted → built → submitted
 ```
 
-If blocked at any stage: `blocked` (with a reason in status_history).
+If blocked at any stage: `blocked` (with a reason in status_history) — an automation gap (login wall, CAPTCHA, form too complex, etc.) that `pipeline retry` will attempt again later.
+
+If the posting itself is no longer accepting applications: `closed` — an acceptable, expected outcome (the listing went stale), not an automation failure. Never retried.
 
 ## How to Orchestrate
 

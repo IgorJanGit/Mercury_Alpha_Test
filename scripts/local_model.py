@@ -39,21 +39,16 @@ def _timeout() -> int:
     return int(os.environ.get("LOCAL_MODEL_TIMEOUT", str(_DEFAULT_TIMEOUT)))
 
 
-def _is_wsl() -> bool:
-    try:
-        with open("/proc/version") as f:
-            return "microsoft" in f.read().lower()
-    except OSError:
-        return False
-
-
-def _wsl_gateway_host() -> str | None:
-    """On WSL2, Ollama commonly runs on the Windows host, reached via the
-    default-route gateway IP (e.g. 172.x.x.1). That IP can change across a
-    Windows reboot, so this is used as a fallback when LOCAL_MODEL_HOST is
-    unreachable — not as the primary source of truth."""
-    if not _is_wsl():
-        return None
+def _default_gateway_host() -> str | None:
+    """Return http://<default-route-gateway>:11434, or None if it can't be
+    determined. Used as a fallback host when Ollama runs on a machine reached
+    through this box's default gateway — WSL2 (Windows host), a Linux VM
+    under a hypervisor's NAT (e.g. Apple Virtualization's 192.168.64.1,
+    UTM, VirtualBox NAT), or similar setups where the "other side" of the
+    default route is the box actually running Ollama. That gateway IP can
+    drift (DHCP lease renewal, VM network mode reverting to NAT after a
+    restart, host reboot), so this is only a fallback — LOCAL_MODEL_HOST in
+    .env stays the primary, documented source of truth."""
     try:
         out = subprocess.run(
             ["ip", "route", "show", "default"],
@@ -117,13 +112,16 @@ def generate(
         },
     }).encode()
 
-    # Try the configured host first. On WSL2, if that fails, fall back to
-    # the current default-gateway IP — the Windows-host bridge address can
-    # change across a Windows reboot even though LOCAL_MODEL_HOST in .env
-    # stays pinned to the old one.
+    # Try the configured host first. If that fails, fall back to the current
+    # default-gateway IP — on WSL2, a Linux VM under a hypervisor's NAT
+    # (Apple Virtualization, UTM, VirtualBox, etc.), or similar setups, the
+    # host actually running Ollama sits on the other side of the default
+    # route, and that gateway IP can drift (DHCP renewal, VM network mode
+    # flipping back to NAT after a restart) even though LOCAL_MODEL_HOST in
+    # .env stays pinned to the old address.
     primary_host = _host()
     candidates = [primary_host]
-    fallback_host = _wsl_gateway_host()
+    fallback_host = _default_gateway_host()
     if fallback_host and fallback_host != primary_host:
         candidates.append(fallback_host)
 
@@ -187,10 +185,10 @@ def generate(
 
 def _resolve_host() -> str | None:
     """Return the first reachable Ollama host: the configured one, or the
-    WSL2 gateway fallback. None if neither responds."""
+    default-gateway fallback. None if neither responds."""
     primary_host = _host()
     candidates = [primary_host]
-    fallback_host = _wsl_gateway_host()
+    fallback_host = _default_gateway_host()
     if fallback_host and fallback_host != primary_host:
         candidates.append(fallback_host)
     for host in candidates:

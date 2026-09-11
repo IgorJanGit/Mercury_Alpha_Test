@@ -15,8 +15,11 @@ LOG_DIR="${PROJECT_DIR}/logs"
 mkdir -p "$MAPPING_DIR" "$LOG_DIR"
 
 # Try to extract a job/contract folder from anywhere in the input (file paths, URLs, etc.)
-JOB_SLUG=$(echo "$INPUT" | grep -oP 'data/(jobs|contracts)/\K[^/"+]+' | head -1)
-DATA_TYPE=$(echo "$INPUT" | grep -oP 'data/\K(jobs|contracts)' | head -1)
+# Uses grep -E/sed -E (portable POSIX ERE) instead of grep -P, which macOS's
+# BSD grep doesn't support.
+MATCH=$(echo "$INPUT" | grep -oE 'data/(jobs|contracts)/[^/"+]+' | head -1)
+JOB_SLUG=$(echo "$MATCH" | sed -E 's#data/(jobs|contracts)/##')
+DATA_TYPE=$(echo "$MATCH" | sed -E 's#data/(jobs|contracts)/.*#\1#')
 
 # If we found a slug, save the session→slug mapping (include data type)
 if [ -n "$JOB_SLUG" ] && [ -n "$SESSION_ID" ]; then

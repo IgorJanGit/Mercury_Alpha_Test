@@ -4,12 +4,20 @@ Job Application Pipeline — Phone-friendly CLI
 
 Usage from SSH:
     pipeline 10            Scout + build + submit 10 jobs
+    pipeline batch 50      Same, but in chunks of 10 with a Chrome/memory
+                           cleanup between each chunk — for large runs
+    pipeline batch 50 5    Same, chunks of 5 instead of 10
+    pipeline batch-log     Last 50 lines of the batch-run log (which chunk,
+                           cleanup results) — separate from the per-chunk log
+    pipeline batch-follow  Stream the batch-run log in real-time
     pipeline scout 15      Scout 15 jobs only
     pipeline build         Build all scouted jobs (via Claude)
     pipeline build-local   Build all scouted jobs (via Ollama, no API cost)
     pipeline submit        Submit all built applications
     pipeline retry         Retry all blocked applications
     pipeline status        Show job counts & running state
+    pipeline failures      Breakdown of why jobs got blocked/failed — local,
+                           queryable data (not the maintainer's PostHog project)
     pipeline watch         Live dashboard (refreshes every 5s)
     pipeline sheet         Export a spreadsheet view of jobs
     pipeline follow        Stream log output in real-time
@@ -17,6 +25,7 @@ Usage from SSH:
     pipeline attach        Attach to running tmux session
     pipeline stop          Kill pipeline + claude processes
     pipeline nuke          Kill EVERYTHING (tmux, claude, chrome)
+    pipeline clean-chrome  Free memory: kill leftover/stuck Chrome processes
 
 Upwork:
     pipeline upwork 10              Scout + propose 10 contracts
@@ -34,6 +43,7 @@ Local model mode (Ollama — no Claude API cost):
 
 import sys
 import os
+import sqlite3
 import subprocess
 import time
 import shutil
@@ -325,9 +335,83 @@ def read_job_status(job_yaml: Path) -> str | None:
     return None
 
 
+_SUBMISSION_EVENTS_SCHEMA = """
+CREATE TABLE IF NOT EXISTS submission_events (
+  id                INTEGER PRIMARY KEY AUTOINCREMENT,
+  timestamp         TEXT NOT NULL DEFAULT (datetime('now')),
+  session_id        TEXT,
+  job_slug          TEXT NOT NULL,
+  company           TEXT,
+  position          TEXT,
+  apply_url         TEXT,
+  job_board_domain  TEXT,
+  outcome           TEXT NOT NULL,   -- submitted | blocked | closed | failed
+  block_reason      TEXT,            -- set only when outcome = 'blocked'
+  status_note       TEXT,            -- the status_history note at time of recording
+  apply_method      TEXT,
+  form_field_count  INTEGER,
+  form_page_count   INTEGER,
+  batch_num         INTEGER,
+  batch_size        INTEGER,
+  duration_seconds  INTEGER,
+  batch_cost_usd    REAL,
+  retry_count       INTEGER,
+  is_retry          INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_submission_events_outcome ON submission_events(outcome);
+CREATE INDEX IF NOT EXISTS idx_submission_events_reason  ON submission_events(block_reason);
+CREATE INDEX IF NOT EXISTS idx_submission_events_job     ON submission_events(job_slug);
+"""
+
+
+def record_submission_event(job_props: dict, outcome: str, block_reason: str | None = None,
+                             status_note: str | None = None) -> None:
+    """Write one row per submit attempt to a local, queryable table in
+    explorer.db — every field already computed for the PostHog capture is
+    reused here. This exists because PostHog is configured with the project
+    maintainer's own API key by default (see .env.example) — that data isn't
+    something the person running this pipeline can see or query themselves.
+    This table is 100% local and queryable with plain SQL, e.g.:
+
+      sqlite3 data/explorer.db "SELECT block_reason, COUNT(*) FROM
+        submission_events WHERE outcome='blocked' GROUP BY block_reason
+        ORDER BY 2 DESC"
+
+    Best-effort: any failure here is logged to stderr and swallowed — this
+    is an analytics side-channel, never a reason to fail a real submission.
+    """
+    try:
+        db_path = CFG.explorer / "data" / "explorer.db"
+        con = sqlite3.connect(str(db_path), timeout=10)
+        try:
+            con.executescript(_SUBMISSION_EVENTS_SCHEMA)
+            con.execute(
+                """INSERT INTO submission_events
+                   (session_id, job_slug, company, position, apply_url, job_board_domain,
+                    outcome, block_reason, status_note, apply_method, form_field_count,
+                    form_page_count, batch_num, batch_size, duration_seconds, batch_cost_usd,
+                    retry_count, is_retry)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    job_props.get("session_id"), job_props.get("job_id"), job_props.get("company"),
+                    job_props.get("position"), job_props.get("apply_url"), job_props.get("job_board_domain"),
+                    outcome, block_reason, status_note, job_props.get("apply_method"),
+                    job_props.get("form_field_count"), job_props.get("form_page_count"),
+                    job_props.get("batch_num"), job_props.get("batch_size"), job_props.get("duration_seconds"),
+                    job_props.get("batch_cost_usd"), job_props.get("retry_count"),
+                    1 if job_props.get("is_retry") else 0,
+                ),
+            )
+            con.commit()
+        finally:
+            con.close()
+    except Exception as e:
+        print(f"[warn] record_submission_event failed: {e}", file=sys.stderr)
+
+
 def count_jobs() -> dict[str, int]:
     """Count jobs by their current status."""
-    counts = {"scouted": 0, "built": 0, "submitted": 0, "blocked": 0}
+    counts = {"scouted": 0, "built": 0, "submitted": 0, "blocked": 0, "closed": 0}
     if not CFG.jobs_dir.exists():
         return counts
     for job_yaml in CFG.jobs_dir.glob("*/job.yaml"):
@@ -374,7 +458,7 @@ def _job_tracker_rows() -> list[dict[str, str]]:
             "last_status_note": str(latest.get("note", "")),
         })
 
-    status_rank = {"submitted": 0, "built": 1, "scouted": 2, "blocked": 3, "unknown": 4}
+    status_rank = {"submitted": 0, "built": 1, "scouted": 2, "blocked": 3, "closed": 4, "unknown": 5}
     rows.sort(key=lambda row: (status_rank.get(row["status"], 4), row["company"].lower(), row["position"].lower()))
     return rows
 
@@ -404,6 +488,7 @@ def _write_job_tracker_html(rows: list[dict[str, str]], output_path: Path) -> No
         "built": "built",
         "scouted": "scouted",
         "blocked": "blocked",
+        "closed": "closed",
     }
 
     body_rows = []
@@ -1058,13 +1143,18 @@ After ALL agents complete, report a summary: which jobs succeeded and which fail
         return succeeded, failed
 
 
-def phase_retry_blocked(logger: Logger) -> tuple[int, int, int]:
-    """Reset blocked jobs that have PDFs back to 'built' and re-submit them."""
+def phase_retry_blocked(logger: Logger) -> tuple[int, int, int, int]:
+    """Reset blocked jobs that have PDFs back to 'built' and re-submit them.
+
+    Only jobs_with_status("blocked") are candidates — a "closed" posting
+    (position no longer accepting applications) is a separate terminal status
+    and is correctly never retried here.
+    """
     blocked = jobs_with_status("blocked")
 
     if not blocked:
         notify("RETRY: No blocked jobs to retry.", logger)
-        return 0, 0, 0
+        return 0, 0, 0, 0
 
     # Only retry jobs that have their PDFs built — no point submitting without them
     retryable = []
@@ -1082,7 +1172,7 @@ def phase_retry_blocked(logger: Logger) -> tuple[int, int, int]:
 
     if not retryable:
         notify("RETRY: No retryable blocked jobs (all are missing PDFs).", logger)
-        return 0, 0, 0
+        return 0, 0, 0, 0
 
     notify(f"RETRY: Resetting {len(retryable)} blocked jobs to 'built' and re-submitting...", logger)
 
@@ -1108,7 +1198,7 @@ def phase_retry_blocked(logger: Logger) -> tuple[int, int, int]:
     return phase_submit(logger)
 
 
-def phase_submit(logger: Logger) -> tuple[int, int, int]:
+def phase_submit(logger: Logger) -> tuple[int, int, int, int]:
     """Submit applications. One claude call per batch of 4 to avoid context overflow."""
     with _otel_span("pipeline.phase.submit", {
         "pipeline.phase": "submit",
@@ -1118,7 +1208,7 @@ def phase_submit(logger: Logger) -> tuple[int, int, int]:
 
         if not jobs:
             notify("SUBMIT: No built jobs to submit. Skipping.", logger)
-            return 0, 0, 0
+            return 0, 0, 0, 0
 
         notify(f"SUBMIT: Submitting {len(jobs)} applications in batches of 4...", logger)
         _otel_event("pipeline.phase.submit.start", {
@@ -1130,6 +1220,7 @@ def phase_submit(logger: Logger) -> tuple[int, int, int]:
         BATCH_SIZE = 4
         total_submitted = 0
         total_blocked = 0
+        total_closed = 0
         total_failed = 0
 
         # Fetch outbound IP once per submit phase for bot-detection context
@@ -1238,38 +1329,62 @@ After ALL agents complete, report a short summary."""
                         "ph_browser_session_id": job_data.get("ph_browser_session_id"),
                     }
                 except Exception:
+                    # Reset job_data too — otherwise a parse failure here leaves it
+                    # holding whatever the previous job_dir in this loop set it to
+                    # (or an unrelated job's data from the app_started loop above),
+                    # and the status_history lookup below would silently misattribute
+                    # that other job's note to this one.
+                    job_data = None
                     job_props = {"session_id": SESSION_ID, "job_id": job_dir.name, "batch_num": batch_num, "duration_seconds": batch_duration, "batch_cost_usd": batch_cost_usd}
+
+                _history = job_data.get("status_history", []) if isinstance(job_data, dict) else []
+                _note = _history[-1].get("note") if _history else None
 
                 if status == "submitted":
                     total_submitted += 1
                     # KPI: app_submitted — AI Success Rate numerator
                     ph_client.capture(distinct_id=DISTINCT_ID, event="app_submitted", properties=job_props)
+                    record_submission_event(job_props, "submitted", status_note=_note)
+                elif status == "closed":
+                    # Position no longer accepting applications — an acceptable
+                    # outcome (the posting went stale), not an automation
+                    # failure or a login/CAPTCHA-style block. Tracked
+                    # separately so it doesn't skew failure-rate metrics or
+                    # get logged as a failure below.
+                    total_closed += 1
+                    notify(f"SUBMIT: {job_dir.name} — position closed, skipping.", logger)
+                    ph_client.capture(distinct_id=DISTINCT_ID, event="posting_closed", properties=job_props)
+                    record_submission_event(job_props, "closed", status_note=_note)
                 elif status == "blocked":
                     total_blocked += 1
                     block_reason = job_data.get("block_reason", "unknown") if isinstance(job_data, dict) else "unknown"
                     # KPI: automation_blocked — Bot Detection Rate
                     ph_client.capture(distinct_id=DISTINCT_ID, event="automation_blocked",
                                       properties={**job_props, "machine_ip": machine_ip, "block_reason": block_reason})
+                    record_submission_event(job_props, "blocked", block_reason=block_reason, status_note=_note)
                 else:
                     total_failed += 1
                     notify(f"SUBMIT FAILED: {job_dir.name} (status={status})", logger)
+                    record_submission_event(job_props, "failed", status_note=f"status stayed '{status}' — agent likely ran out of turns/time")
 
-            notify(f"SUBMIT BATCH {batch_num} DONE: running total — {total_submitted} submitted, {total_blocked} blocked, {total_failed} failed", logger)
+            notify(f"SUBMIT BATCH {batch_num} DONE: running total — {total_submitted} submitted, {total_blocked} blocked, {total_closed} closed, {total_failed} failed", logger)
             _otel_event("pipeline.phase.submit.batch_complete", {
                 "batch_num": batch_num,
                 "submitted_total": total_submitted,
                 "blocked_total": total_blocked,
+                "closed_total": total_closed,
                 "failed_total": total_failed,
                 "job_slugs": _slug_list_attr(batch),
             })
 
-        notify(f"SUBMIT DONE: {total_submitted} submitted, {total_blocked} blocked, {total_failed} failed", logger)
+        notify(f"SUBMIT DONE: {total_submitted} submitted, {total_blocked} blocked, {total_closed} closed, {total_failed} failed", logger)
         _otel_event("pipeline.phase.submit.complete", {
             "submitted_total": total_submitted,
             "blocked_total": total_blocked,
+            "closed_total": total_closed,
             "failed_total": total_failed,
         })
-        return total_submitted, total_blocked, total_failed
+        return total_submitted, total_blocked, total_closed, total_failed
 
 
 # ---------------------------------------------------------------------------
@@ -1586,11 +1701,11 @@ def run_pipeline(num_jobs: int, phase: str = "all"):
 
             # --- Submit ---
             if phase in ("all", "submit"):
-                sub_ok, sub_blocked, sub_fail = phase_submit(logger)
+                sub_ok, sub_blocked, sub_closed, sub_fail = phase_submit(logger)
 
             # --- Retry blocked ---
             if phase == "retry":
-                sub_ok, sub_blocked, sub_fail = phase_retry_blocked(logger)
+                sub_ok, sub_blocked, sub_closed, sub_fail = phase_retry_blocked(logger)
 
             # --- Summary ---
             counts = count_jobs()
@@ -1632,6 +1747,66 @@ def run_pipeline(num_jobs: int, phase: str = "all"):
             logger.close()
 
 
+def get_latest_batch_log() -> Path | None:
+    """Find the most recent batch-run log file."""
+    logs = sorted(CFG.log_dir.glob("batch_*.log"), reverse=True)
+    return logs[0] if logs else None
+
+
+def run_batched_pipeline(total_jobs: int, batch_size: int = 10):
+    """Run `total_jobs` through the full scout+build+submit pipeline in
+    chunks of `batch_size`, cleaning up Chrome/multiplexer processes before
+    each chunk.
+
+    Long runs accumulate browser instances across scout/build/submit faster
+    than this machine's memory can absorb (~3GB RAM/swap total) — a run big
+    enough to matter will eventually stall or start timing out on MCP
+    connections for reasons that look unrelated to memory. Breaking it into
+    chunks with a clean slate in between avoids that without needing anyone
+    to babysit the run.
+
+    Batch-boundary messages (which chunk, cleanup results) previously only
+    went to the tmux pane's raw stdout — invisible to `pipeline log`/`follow`,
+    which only tail the per-chunk run_pipeline() log files. They're now also
+    written to their own dedicated batch_*.log, tailable via `pipeline
+    batch-log` / `pipeline batch-follow` — so the whole run is observable
+    from the command line without attaching to tmux.
+    """
+    CFG.log_dir.mkdir(parents=True, exist_ok=True)
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    batch_log_path = CFG.log_dir / f"batch_{timestamp}.log"
+
+    def log(msg: str):
+        print(msg)
+        with batch_log_path.open("a") as f:
+            ts = datetime.now().strftime("%H:%M:%S")
+            f.write(f"[{ts}] {msg}\n")
+
+    num_batches = (total_jobs + batch_size - 1) // batch_size
+    log(f"BATCH RUN: {total_jobs} jobs in {num_batches} batch(es) of up to {batch_size}")
+    remaining = total_jobs
+    for i in range(1, num_batches + 1):
+        this_batch = min(batch_size, remaining)
+        log(f"=== BATCH {i}/{num_batches}: cleaning up before {this_batch} job(s) ===")
+        before = _mem_available_mb()
+        left_over = _kill_chrome_processes(verbose=False)
+        after = _mem_available_mb()
+        log(f"Chrome cleanup: {left_over} process(es) remained; memory "
+            f"{before if before is not None else '?'}MB -> {after if after is not None else '?'}MB")
+        # Give the OS a moment to actually reclaim memory / the multiplexer
+        # a moment to fully exit before the next run tries to respawn it.
+        time.sleep(3)
+
+        log(f"=== BATCH {i}/{num_batches}: running pipeline for {this_batch} job(s) ===")
+        run_pipeline(this_batch, "all")
+        counts = count_jobs()
+        log(f"=== BATCH {i}/{num_batches} DONE. Current totals: " +
+            " | ".join(f"{k}={v}" for k, v in counts.items()) + " ===")
+        remaining -= this_batch
+
+    log(f"BATCH RUN COMPLETE: {total_jobs} jobs processed in {num_batches} batch(es).")
+
+
 # ---------------------------------------------------------------------------
 # CLI commands (the phone-friendly part)
 # ---------------------------------------------------------------------------
@@ -1667,7 +1842,7 @@ def cmd_status():
             except Exception:
                 pass
 
-        for status in ("submitted", "built", "scouted", "blocked"):
+        for status in ("submitted", "built", "scouted", "blocked", "closed"):
             jobs = jobs_by_status.get(status, [])
             if jobs:
                 print(f"  [{status.upper()}]")
@@ -1741,6 +1916,68 @@ def cmd_follow():
     subprocess.run(["tail", "-f", str(log)])
 
 
+def cmd_failures():
+    """Summarize submission_events — where blocks/failures actually come from."""
+    db_path = CFG.explorer / "data" / "explorer.db"
+    if not db_path.exists():
+        print("No explorer.db found yet — run the pipeline at least once first.")
+        return
+    con = sqlite3.connect(str(db_path))
+    con.executescript(_SUBMISSION_EVENTS_SCHEMA)
+
+    total = con.execute("SELECT COUNT(*) FROM submission_events").fetchone()[0]
+    if total == 0:
+        print("No submission_events recorded yet — run the pipeline at least once first.")
+        con.close()
+        return
+
+    print("--- Submission Outcomes ---")
+    for outcome, n in con.execute(
+        "SELECT outcome, COUNT(*) FROM submission_events GROUP BY outcome ORDER BY 2 DESC"
+    ):
+        print(f"  {outcome:12s} {n}")
+
+    print("\n--- Block Reasons (why 'blocked' jobs actually blocked) ---")
+    for reason, n in con.execute(
+        "SELECT COALESCE(block_reason, 'unknown'), COUNT(*) FROM submission_events "
+        "WHERE outcome='blocked' GROUP BY 1 ORDER BY 2 DESC"
+    ):
+        print(f"  {n:3d}  {reason}")
+
+    print("\n--- Most Recent 10 Blocks/Failures (with the actual note) ---")
+    for row in con.execute(
+        "SELECT timestamp, company, outcome, COALESCE(block_reason, ''), COALESCE(status_note, '') "
+        "FROM submission_events WHERE outcome IN ('blocked', 'failed') "
+        "ORDER BY id DESC LIMIT 10"
+    ):
+        ts, company, outcome, reason, note = row
+        label = f"{outcome}/{reason}" if reason else outcome
+        note_short = (note[:80] + "…") if len(note) > 80 else note
+        print(f"  [{ts}] {company:20s} {label:20s} {note_short}")
+
+    con.close()
+    print("\nFull SQL access: sqlite3 data/explorer.db \"SELECT * FROM submission_events\"")
+
+
+def cmd_batch_log():
+    log = get_latest_batch_log()
+    if log:
+        lines = log.read_text().splitlines()
+        for line in lines[-50:]:
+            print(line)
+    else:
+        print("No batch-run logs found. Did you run 'pipeline batch <N>'?")
+
+
+def cmd_batch_follow():
+    log = get_latest_batch_log()
+    if not log:
+        print("No batch-run logs found. Is a batch run active? ('pipeline batch <N>')")
+        return
+    print(f"Following {log.name} (ctrl+c to stop)...")
+    subprocess.run(["tail", "-f", str(log)])
+
+
 def cmd_watch():
     """Auto-refreshing dashboard. Prints status + last 10 log lines every 5s."""
     try:
@@ -1804,8 +2041,82 @@ def cmd_stop():
         print("No claude processes running.")
 
 
+def _mem_available_mb() -> int | None:
+    """Read MemAvailable from /proc/meminfo (Linux only). Returns None if unreadable."""
+    try:
+        with open("/proc/meminfo") as f:
+            for line in f:
+                if line.startswith("MemAvailable:"):
+                    return int(line.split()[1]) // 1024
+    except Exception:
+        pass
+    return None
+
+
+def _kill_chrome_processes(verbose: bool = True) -> int:
+    """Kill every Chrome/Chromium process, including snap-confined Chromium.
+
+    Plain `pkill -f chrome` (what nuke used to do, and what you'd reach for
+    normally) silently fails against a snap-installed Chromium: snap apps run
+    under AppArmor confinement, so even the owning user gets "Permission
+    denied" trying to signal them directly. subprocess.run(..., capture_output=True)
+    swallows that failure, so the old code looked like it worked when it didn't
+    — leftover Chromium processes (and the memory they hold) survived every
+    "cleanup" silently. Snap Chromium has to be stopped via its systemd user
+    scope instead. Returns the number of chrome-related processes still
+    running after cleanup (0 = fully clean).
+    """
+    # Regular (non-snap) chrome/chromium — plain pkill works fine here.
+    for proc in ("google-chrome", "chrome", "chromium"):
+        subprocess.run(["pkill", "-9", "-f", proc], capture_output=True)
+
+    # Snap-confined Chromium resists that — stop its systemd --user scope(s).
+    result = subprocess.run(
+        ["systemctl", "--user", "list-units", "snap.chromium*.scope", "--no-legend", "--plain"],
+        capture_output=True, text=True,
+    )
+    scopes = [line.split()[0] for line in result.stdout.strip().splitlines() if line.strip()]
+    for scope in scopes:
+        subprocess.run(["systemctl", "--user", "stop", scope], capture_output=True)
+        if verbose:
+            print(f"Stopped snap scope: {scope}")
+
+    # Also kill the playwright multiplexer — otherwise a stale/hung instance
+    # keeps holding chrome-automation locks and MCP reconnects reuse it.
+    subprocess.run(["pkill", "-f", "playwright-mcp-multiplexer"], capture_output=True)
+
+    time.sleep(1)
+    remaining = subprocess.run(
+        ["pgrep", "-fc", "chrome"], capture_output=True, text=True
+    ).stdout.strip()
+    return int(remaining) if remaining.isdigit() else 0
+
+
+def cmd_clean_chrome():
+    """Free memory by killing every leftover Chrome/Chromium process.
+
+    Use this whenever `pipeline status`/MCP tools feel stuck or the
+    playwright-mux-parallel MCP server times out on connect — accumulated
+    browser instances from testing/scouting can exhaust this machine's RAM
+    (it doesn't take many; this is a small VM), and a plain `pkill chrome`
+    doesn't fully clean up snap-installed Chromium (see _kill_chrome_processes).
+    """
+    before = _mem_available_mb()
+    remaining = _kill_chrome_processes()
+    after = _mem_available_mb()
+
+    if remaining == 0:
+        print("Chrome cleanup done — no chrome-related processes remain.")
+    else:
+        print(f"Chrome cleanup ran, but {remaining} chrome-related process(es) still remain "
+              f"(may need a manual look).")
+
+    if before is not None and after is not None:
+        print(f"Available memory: {before} MB -> {after} MB")
+
+
 def cmd_nuke():
-    """Kill everything — tmux, all claude -p, all subagent processes."""
+    """Kill everything — tmux, all claude -p, all subagent processes, all chrome."""
     # Kill tmux
     subprocess.run(["tmux", "kill-server"], capture_output=True)
     print("All tmux sessions killed.")
@@ -1823,9 +2134,9 @@ def cmd_nuke():
     else:
         print("No claude processes found.")
 
-    # Kill any leftover chrome/chromium from playwright
-    for proc in ("chrome", "chromium"):
-        subprocess.run(["pkill", "-f", proc], capture_output=True)
+    remaining = _kill_chrome_processes(verbose=False)
+    if remaining:
+        print(f"Warning: {remaining} chrome-related process(es) survived cleanup.")
 
     print("Everything cleaned up.")
 
@@ -1837,7 +2148,7 @@ def cmd_attach():
         print("No pipeline running.")
 
 
-def launch_in_tmux(phase: str, num_jobs: int, session: str | None = None):
+def launch_in_tmux(phase: str, num_jobs: int, session: str | None = None, extra_args: str = ""):
     """Start the pipeline inside a detached tmux session."""
     session = session or CFG.tmux_session
     if not shutil.which("tmux"):
@@ -1849,7 +2160,7 @@ def launch_in_tmux(phase: str, num_jobs: int, session: str | None = None):
 
     # Build the python command that tmux will run
     script = Path(__file__).resolve()
-    cmd = f"python3 {script} --run {phase} {num_jobs}"
+    cmd = f"python3 {script} --run {phase} {num_jobs} {extra_args}".rstrip()
 
     # Pass DISPLAY/WAYLAND_DISPLAY so Chrome can open windows
     display = os.environ.get("DISPLAY", ":1")
@@ -1886,7 +2197,10 @@ def main():
     if cmd == "--run":
         phase = args[1] if len(args) > 1 else "all"
         num = int(args[2]) if len(args) > 2 else 5
-        if phase.startswith("upwork"):
+        if phase == "batch":
+            batch_size = int(args[3]) if len(args) > 3 else 10
+            run_batched_pipeline(num, batch_size)
+        elif phase.startswith("upwork"):
             run_upwork_pipeline(num, phase)
         else:
             run_pipeline(num, phase)
@@ -1899,12 +2213,20 @@ def main():
         cmd_log()
     elif cmd in ("follow", "f"):
         cmd_follow()
+    elif cmd == "failures":
+        cmd_failures()
+    elif cmd == "batch-log":
+        cmd_batch_log()
+    elif cmd == "batch-follow":
+        cmd_batch_follow()
     elif cmd in ("watch", "w"):
         cmd_watch()
     elif cmd in ("stop", "x"):
         cmd_stop()
     elif cmd == "nuke":
         cmd_nuke()
+    elif cmd in ("clean-chrome", "chrome-clean", "cc"):
+        cmd_clean_chrome()
     elif cmd in ("attach", "a"):
         cmd_attach()
 
@@ -1930,6 +2252,12 @@ def main():
     # Bare number = full pipeline
     elif cmd.isdigit():
         launch_in_tmux("all", int(cmd))
+
+    # Batched run — chunks of 10 with a Chrome/memory cleanup between each
+    elif cmd == "batch":
+        total = int(args[1]) if len(args) > 1 else 50
+        batch_size = int(args[2]) if len(args) > 2 else 10
+        launch_in_tmux("batch", total, extra_args=str(batch_size))
 
     # Upwork commands
     elif cmd == "upwork":

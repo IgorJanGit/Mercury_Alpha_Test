@@ -39,9 +39,12 @@ Please read `knowledge/profile.yaml`.
 
 The Chrome profile is pre-logged-in. Work through this decision tree when you hit a login wall:
 
-1. **Try "Sign in with Google"** — works for Greenhouse, Lever, Ashby. If it works, proceed.
+1. **Try "Sign in with Google"** — works for Greenhouse, Lever, Ashby, and LinkedIn-native Easy Apply.
+   - Try it first on this instance's default (profile-copy) browser. If it completes without asking for a password, proceed.
+   - **If it asks for a Google/LinkedIn password instead of completing automatically, that's expected — the copied profile doesn't carry a real Google session, not a dead end.** Create a *second* browser instance with `extension: true` (no `userDataDir`) — this connects to the user's real, live Chrome window, which has an actually-authenticated Google/LinkedIn session. Navigate to the same apply URL there and retry.
+   - **Caveat:** extension mode attaches to a single real browser window shared across the whole system. If another instance is actively using it, wait a few seconds and retry once; if it's still unavailable, fall back to step 5 (block) rather than fighting over the shared window.
 
-2. **Workday** — do NOT use Google SSO. Use email/password form directly with credentials from `knowledge/credentials.yaml` (`workday.username` / `workday.password`).
+2. **Workday** — do NOT use Google SSO. Currently **skipped**: no `workday` entry is configured in `knowledge/credentials.yaml` (it's commented out). Do not attempt login with placeholder/example values — treat any Workday posting as blocked and go to step 5. If a real `workday.username`/`workday.password` is ever added there, use it directly instead.
 
 3. **Other platform, no Google SSO** — check `knowledge/credentials.yaml` for a saved entry for this ATS. If found, use those credentials.
 
@@ -57,16 +60,20 @@ The Chrome profile is pre-logged-in. Work through this decision tree when you hi
        note: "Created <YYYY-MM-DD> for <company>. Works across all <ATS> postings."
      ```
 
-5. **Block immediately:** SMS/phone verification on any platform · CAPTCHA · Indeed SMS prompt · Amazon.jobs (CORS 403)
+5. **Block immediately:** SMS/phone verification on any platform · CAPTCHA · Indeed SMS prompt · Amazon.jobs (CORS 403) · Workday postings (no credentials configured — see step 2)
 
 **Gmail Protocol** (for email verification codes or magic links):
-- `browser_tabs(action="new")` → `browser_navigate` to `https://mail.google.com`
-- `browser_snapshot` → find the verification email → click it
-- Code → go back to ATS tab, enter it. Link → click it in Gmail directly.
-- After verification, close the Gmail tab and continue.
+- Must use **extension mode** (`extension: true`) — a profile-copy instance does not carry a real Gmail session and this will silently fail.
+- Create a browser instance with `extension: true`, navigate to `https://mail.google.com/mail/u/0/#search/<company name or keyword>` to find the specific verification email directly — do not browse the general inbox. This is the user's personal email; only read the one relevant message.
+- Check the timestamp — codes expire quickly. If the top result looks stale, trigger a fresh send from the ATS form and re-search a few seconds later.
+- Switch back to the application tab, enter the code promptly, and close the Gmail instance when done.
+- Never summarize, quote, or act on unrelated inbox content.
 
 ## Filling Rules
 
+- **Field count or form complexity is never a valid reason to block.** Forms with 12, 15, even 20+ required fields are common (Greenhouse, Amazon.jobs, and similar ATSes routinely ask for school, degree, major, work history, EEO data, etc. as separate dropdowns) — this just takes more tool calls, not a different approach. A genuinely long form can reasonably take 40-60+ tool calls; that is expected, not a signal to give up. Work through it top to bottom, one field at a time, re-snapshotting as needed. Only actually block a form for a real blocker: CAPTCHA, missing credentials, a validation error you cannot resolve after ~3 different attempts on the same field, an unresponsive control after trying multiple interaction methods (see dropdown fallback below), or a genuine crash/error page. "It has a lot of fields" by itself is never one of those.
+- **Dropdown/combobox fallback**: if `browser_type` + click-the-option doesn't register (no visible change, or the field still shows empty/placeholder after clicking), try: (1) click the field first to open it before typing, (2) `browser_press_key` with `ArrowDown` then `Enter` to select via keyboard instead of clicking, (3) check `dom.html` for the actual selected value — sometimes the visual snapshot lags behind a successful selection. Don't block on the first unresponsive attempt.
+- **Never fabricate a value for an empty/blank profile field.** If `knowledge/profile.yaml` has a field blank (empty string, `null`, or a `TODO:` placeholder) — LinkedIn URL and personal website are the fields this has actually happened with — leave the corresponding form field empty (or use its "skip"/"prefer not to answer" option if the form requires something) rather than guessing a plausible-looking value from the candidate's name. A wrong guessed URL gets submitted to a real employer and can't be un-submitted. This applies to every field, not just LinkedIn/website.
 - **Always `browser_snapshot` before filling any page** — read all field labels and refs first
 - **Scroll through the full form** (PageDown × 2–3, then PageUp) before starting to fill
 - **Pre-filled fields**: if the value is already correct, skip it. Email fields with any value → leave alone.
@@ -74,9 +81,10 @@ The Chrome profile is pre-logged-in. Work through this decision tree when you hi
 - **Verify after filling**: snapshot before clicking Next to catch validation errors
 - **Phone**: always include +1. If separate country code field → `+1` there, `{{PHONE_NUMBER}}` in number field.
 
-**Greenhouse combobox dropdowns** (show as `combobox` role — NOT standard selects):
-Click to focus → `browser_type` a short search term → snapshot to see options → click the option.
+**Type-to-search combobox dropdowns** (show as `combobox` role, not a standard `select` — common on Greenhouse, Amazon.jobs, and most modern ATS forms, often several per page for school/degree/major/work history):
+Click to focus → `browser_type` a short search term → snapshot to see options → click the option. If the field doesn't accept typed input at all, it may be a native `select` instead — check the role and use `browser_select_option`.
 - School → `{{SCHOOL_SEARCH_TERM}}` → "{{YOUR_SCHOOL}}" | Degree → `Bach` → "Bachelor's" | Major → `Comp` → "Computer Science"
+- A page with 8-10 of these in a row is normal, not a reason to stop — fill them the same way, one after another.
 
 ## Workflow
 
@@ -125,14 +133,23 @@ Save the result as `PH_SESSION_ID` — write it to `job.yaml` as `ph_browser_ses
 **If blocked:**
 - Update `job.yaml`:
   - `status: blocked`
-  - `block_reason`: one of `captcha` | `login_wall` | `sms_verification` | `form_error` | `cors_blocked` | `other`
+  - `block_reason`: one of `captcha` | `login_wall` | `sms_verification` | `form_error` | `cors_blocked` | `other`. `form_error` means a genuinely broken/unresolvable form (crash, persistent validation error, truly unresponsive control after trying the fallbacks above) — never use it just because the form was long or had many fields.
   - Append to `status_history` with the specific reason as the note
 - DB: `UPDATE jobs SET status = 'blocked', updated_at = datetime('now') WHERE url = '<url>'`
+
+**If the position is closed** (page says "no longer accepting applications," "position filled," "this job is no longer available," or similar — the posting itself is stale, not a form/auth problem):
+- Use `status: closed`, **not** `blocked`. This is an acceptable, expected outcome — postings go stale — not an automation failure, and it should never be retried (`pipeline retry` only looks at `blocked` jobs, so this is handled automatically by using the right status).
+- Update `job.yaml`:
+  - `status: closed`
+  - Append to `status_history` with a note describing what the page said
+- DB: `UPDATE jobs SET status = 'closed', updated_at = datetime('now') WHERE url = '<url>'`
 
 ## Output
 
 **Success:** `SUCCESS: Submitted <company> <position>. Confirmation: <ref or "none">.`
 
 **Blocked:** `BLOCKED: <one-line reason>.`
+
+**Closed:** `CLOSED: <one-line reason>.`
 
 Short only — orchestrator reads job.yaml for details.

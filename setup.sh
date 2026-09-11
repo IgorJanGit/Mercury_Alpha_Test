@@ -165,7 +165,7 @@ source "$REPO_ROOT/.venv/bin/activate"
 
 # Install deps (pip is fast enough for 3 packages)
 echo "  Installing Python packages..."
-pip install -q pyyaml requests posthog 2>&1 | tail -1
+pip install -q pyyaml requests posthog opentelemetry-sdk opentelemetry-exporter-otlp-proto-http 2>&1 | tail -1
 ok "Python packages installed"
 
 # ── Step 4: Environment file ──────────────────────────────────────────────

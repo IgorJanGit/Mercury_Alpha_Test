@@ -35,6 +35,13 @@ CONTRACTS_DIR = REPO_ROOT / "data" / "contracts"
 # Helpers
 # ---------------------------------------------------------------------------
 
+# Template files left behind by setup.md for future manual additions — never
+# real candidate data. Must never reach the model's context or a real
+# proposal sent to a real Upwork client. See
+# knowledge/experience/example-role.yaml and knowledge/projects/example-project.yaml.
+_TEMPLATE_FILE_STEMS = {"example-role", "example-project"}
+
+
 def _read_all_knowledge() -> str:
     parts: list[str] = []
     for fname in ["profile.yaml", "skills.yaml"]:
@@ -42,8 +49,12 @@ def _read_all_knowledge() -> str:
         if p.exists():
             parts.append(f"=== {fname} ===\n{p.read_text()}")
     for exp in sorted((KNOWLEDGE_DIR / "experience").glob("*.yaml")):
+        if exp.stem in _TEMPLATE_FILE_STEMS:
+            continue
         parts.append(f"=== experience/{exp.name} ===\n{exp.read_text()}")
     for proj in sorted((KNOWLEDGE_DIR / "projects").glob("*.yaml")):
+        if proj.stem in _TEMPLATE_FILE_STEMS:
+            continue
         parts.append(f"=== projects/{proj.name} ===\n{proj.read_text()}")
     return "\n\n".join(parts)
 

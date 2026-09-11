@@ -47,6 +47,15 @@ def _read_yaml_raw(path: Path) -> str:
         return ""
 
 
+# Template files left behind by setup.md for future manual additions — never
+# real candidate data. They must never reach the model's context: it can't be
+# trusted not to select "Company Name" / "Default resume-ready bullet point..."
+# placeholder content into a real resume just because it's included in the
+# same directory as real entries. See knowledge/experience/example-role.yaml
+# and knowledge/projects/example-project.yaml.
+_TEMPLATE_FILE_STEMS = {"example-role", "example-project"}
+
+
 def _read_all_knowledge() -> str:
     """Build a single context string containing all knowledge base files."""
     parts: list[str] = []
@@ -60,9 +69,13 @@ def _read_all_knowledge() -> str:
         parts.append(f"=== skills.yaml ===\n{skills_path.read_text()}")
 
     for exp_file in sorted((KNOWLEDGE_DIR / "experience").glob("*.yaml")):
+        if exp_file.stem in _TEMPLATE_FILE_STEMS:
+            continue
         parts.append(f"=== experience/{exp_file.name} ===\n{exp_file.read_text()}")
 
     for proj_file in sorted((KNOWLEDGE_DIR / "projects").glob("*.yaml")):
+        if proj_file.stem in _TEMPLATE_FILE_STEMS:
+            continue
         parts.append(f"=== projects/{proj_file.name} ===\n{proj_file.read_text()}")
 
     return "\n\n".join(parts)
@@ -341,11 +354,15 @@ def _load_selected_files(selection: dict, knowledge: str) -> dict:
     result: dict[str, str] = {}
 
     for proj_name in selection.get("projects", []):
+        if Path(proj_name).stem in _TEMPLATE_FILE_STEMS:
+            continue  # defense in depth — should never be selectable, see _read_all_knowledge
         path = KNOWLEDGE_DIR / "projects" / proj_name
         if path.exists():
             result[f"project:{proj_name}"] = path.read_text()
 
     for exp_name in selection.get("experiences", []):
+        if Path(exp_name).stem in _TEMPLATE_FILE_STEMS:
+            continue  # defense in depth — should never be selectable, see _read_all_knowledge
         path = KNOWLEDGE_DIR / "experience" / exp_name
         if path.exists():
             result[f"experience:{exp_name}"] = path.read_text()

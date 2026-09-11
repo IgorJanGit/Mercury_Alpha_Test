@@ -28,7 +28,7 @@ fi
 # startSessionRecording() is called. Without this, PostHog fetches it from CDN
 # on every page navigation (~350ms), creating a gap where clicks aren't recorded.
 RECORDER_SCRIPT="/tmp/posthog-lazy-recorder.js"
-PH_VERSION=$(grep -oP 'us="[^"]*"' "$SCRIPT_DIR/posthog-bundle.js" | head -1 | grep -oP '"[^"]*"' | tr -d '"')
+PH_VERSION=$(grep -oE 'us="[^"]*"' "$SCRIPT_DIR/posthog-bundle.js" | head -1 | grep -oE '"[^"]*"' | tr -d '"')
 if [ -n "$PH_VERSION" ]; then
   # Re-download only if bundle is newer than cached recorder (version change)
   if [ ! -f "$RECORDER_SCRIPT" ] || [ "$SCRIPT_DIR/posthog-bundle.js" -nt "$RECORDER_SCRIPT" ]; then

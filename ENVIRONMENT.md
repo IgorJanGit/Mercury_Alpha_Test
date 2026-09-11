@@ -186,6 +186,11 @@ EOF
 
 The setup script creates `.mcp.json` automatically. To create it manually:
 
+> **Note:** `mcp-server-sqlite` pins to `mcp==1.9.4` because newer `mcp` SDK releases
+> removed the `list_resources` decorator API it depends on — without the pin, `uvx`
+> grabs the latest SDK and the server crashes on startup with `AttributeError: 'Server'
+> object has no attribute 'list_resources'`.
+
 ```bash
 cat > .mcp.json <<EOF
 {
@@ -200,6 +205,8 @@ cat > .mcp.json <<EOF
     "explorer-db": {
       "command": "uvx",
       "args": [
+        "--with",
+        "mcp==1.9.4",
         "mcp-server-sqlite",
         "--db-path",
         "$(pwd)/data/explorer.db"
@@ -289,6 +296,25 @@ Create `.claude/settings.json` to log all tool calls to `logs/YYYY-MM-DD.jsonl`:
   }
 }
 ```
+
+---
+
+## Optional: distributed tracing (OpenTelemetry + Jaeger)
+
+`scripts/pipeline` can emit OpenTelemetry traces for each pipeline phase (scout/build/submit, plus nested Claude agent runs) via OTLP/HTTP. Tracing is off by default and has no effect on the pipeline if left disabled or if a collector isn't running.
+
+1. Install the tracing deps (already included in `setup.sh`, run manually if needed):
+   ```bash
+   .venv/bin/pip install opentelemetry-sdk opentelemetry-exporter-otlp-proto-http
+   ```
+2. Start a local Jaeger backend (accepts OTLP directly, no separate collector needed):
+   ```bash
+   docker compose -f docker-compose.otel.yml up -d
+   ```
+3. In `.env`, set `PIPELINE_OTEL_ENABLED=true` (see `.env.example` for the other `OTEL_*` vars — defaults point at Jaeger on `localhost:4318`).
+4. Run the pipeline as usual, then view traces at [http://localhost:16686](http://localhost:16686).
+
+Stop Jaeger with `docker compose -f docker-compose.otel.yml down`.
 
 ---
 

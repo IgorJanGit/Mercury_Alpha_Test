@@ -2,22 +2,22 @@
   "mcpServers": {
     "playwright-mux-parallel": {
       "type": "stdio",
-      "command": "node",
+      "command": "bash",
       "args": [
-        "./playwright-mcp/packages/playwright-mcp-multiplexer/dist/cli.js",
-        "--browser=chrome",
-        "--headed",
-        "--user-data-dir=/home/anton/.config/chrome-automation",
-        "--init-script=./scripts/posthog-bundle.js",
-        "--init-script=./scripts/posthog-init.js",
-        "--bypass-csp"
+        "./scripts/start-playwright-mux.sh",
+        "--max-instances=10"
       ],
-      "env": {}
+      "env": {
+        "PLAYWRIGHT_MCP_EXTENSION_TOKEN": "e1Shk4sis4LBuBEYJbQrcc9n84fqgaG59kxORsEgS6s",
+        "PWMCP_TEST_CONNECTION_TIMEOUT": "30000"
+      }
     },
     "explorer-db": {
       "type": "stdio",
       "command": "uvx",
       "args": [
+        "--with",
+        "mcp==1.9.4",
         "mcp-server-sqlite",
         "--db-path",
         "./data/explorer.db"

@@ -129,6 +129,8 @@ python3 scripts/import_to_db.py
 
 This creates `data/explorer.db` with the schema from `data/schema.sql`. The `explorer-db` MCP server uses this as the canonical job/contract registry.
 
+> **Note:** `.mcp.json` runs `explorer-db` via `uvx`, which resolves its own fresh environment regardless of this pip install — and pins `mcp==1.9.4` deliberately. Newer `mcp` SDK releases removed the `list_resources` decorator API `mcp-server-sqlite` depends on, so an unpinned `uvx mcp-server-sqlite` grabs the latest SDK and crashes on startup with `AttributeError: 'Server' object has no attribute 'list_resources'`. Keep the pin in `.mcp.json` — don't drop it when editing that file.
+
 ---
 
 ## Step 6 — Environment variables
@@ -225,6 +227,23 @@ Create `.claude/settings.json` to log all tool calls to `logs/YYYY-MM-DD.jsonl`:
   }
 }
 ```
+
+---
+
+## Step 10 — Optional: distributed tracing (OpenTelemetry + Jaeger)
+
+`scripts/pipeline` can emit OpenTelemetry traces for each pipeline phase (scout/build/submit, plus nested Claude agent runs) via OTLP/HTTP. Tracing is off by default.
+
+1. Install the tracing deps (already included in `setup.sh` on Linux; on Mac run manually):
+   ```bash
+   .venv/bin/pip install opentelemetry-sdk opentelemetry-exporter-otlp-proto-http
+   ```
+2. Start a local Jaeger backend with Docker Desktop (accepts OTLP directly):
+   ```bash
+   docker compose -f docker-compose.otel.yml up -d
+   ```
+3. In `.env`, set `PIPELINE_OTEL_ENABLED=true` (see `.env.example` for the other `OTEL_*` vars — defaults point at Jaeger on `localhost:4318`).
+4. Run the pipeline as usual, then view traces at [http://localhost:16686](http://localhost:16686).
 
 ---
 

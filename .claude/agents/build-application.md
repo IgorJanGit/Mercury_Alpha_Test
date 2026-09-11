@@ -22,6 +22,8 @@ knowledge/
 
 **Always glob the actual files** — do not assume filenames. Use Glob on `knowledge/experience/*.yaml` and `knowledge/projects/*.yaml` to discover what's available, then read each file to understand its content before selecting.
 
+**Never select `example-role.yaml` or `example-project.yaml`.** These are unfilled templates left in place on purpose for future manual additions (see `KNOWLEDGE_BASE.md`) — their content ("Company Name", "Default resume-ready bullet point...") is placeholder text, not real candidate history. Exclude both filenames from consideration entirely, even if a job posting seems to match their placeholder tech stack.
+
 Each project/experience file contains:
 - `bullets` — default resume-ready bullet points
 - `bullet_variants.technical` — emphasize technical depth

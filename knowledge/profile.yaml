@@ -10,9 +10,16 @@ personal:
 contact:
   email: "igorjanottibusiness@gmail.com"
   phone: "+1 (425) 638-3519"
-  website: "TODO: https://yourwebsite.dev/"
+  website: ""  # not set — leave blank on forms, do not guess a URL
   github: "https://github.com/IgorJanGit"
-  linkedin: "TODO: https://linkedin.com/in/your-profile"
+  linkedin: "https://www.linkedin.com/in/igor-janotti/"
+
+address:
+  street: "2103 32nd Ave NE"
+  city: "Issaquah"
+  state: "WA"
+  zip: "98029"
+  country: "United States"
 
 summary:
   default: >-

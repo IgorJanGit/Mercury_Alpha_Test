@@ -231,6 +231,20 @@ VALUES
 
 Use `INSERT OR IGNORE` — if the URL somehow already exists, it's silently skipped.
 
+### Cross-platform duplicate check (same job, different URL)
+
+URL-only dedup misses the same posting scouted twice under **different URLs**
+(e.g. the identical role on LinkedIn, on Indeed, and on the company's own
+Greenhouse/Workday page). Before saving, also run:
+```sql
+SELECT slug, url FROM jobs WHERE company = '<company>' AND position = '<position>';
+```
+Use an exact (case-insensitive) match on `company`+`position`. If a row already
+exists, treat it as a duplicate and skip — do not save a second copy, even
+though the URL differs. This is a known gap that has wasted build/submit
+effort on repeated TikTok/Whatnot/SpaceX/Stripe/Google postings; always run
+this check, not just the URL check.
+
 ### Slug-level fallback (secondary check)
 
 Also keep the Glob-based skip set from Phase 0 to quickly filter out obvious

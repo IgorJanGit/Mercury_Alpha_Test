@@ -16,6 +16,7 @@ import os
 import re
 import sqlite3
 import subprocess
+import sys
 import threading
 import uuid
 from datetime import datetime
@@ -37,6 +38,20 @@ DB_PATH = DATA_DIR / "explorer.db"
 SCHEMA_PATH = DATA_DIR / "schema.sql"
 LOGS_DIR = ROOT_DIR / "scripts" / "logs"
 KNOWLEDGE_DIR = ROOT_DIR / "knowledge"
+
+# Load .env manually (same approach as scripts/pipeline). Needed because this
+# app is normally launched directly via `uvicorn job_tracker_app:app`, which
+# does not go through scripts/pipeline's own .env loading — without this,
+# OLLAMA_API_URL/OLLAMA_MODEL below silently fall back to their hardcoded
+# defaults no matter what .env says.
+_env_path = ROOT_DIR / ".env"
+if _env_path.exists():
+    with open(_env_path) as _f:
+        for _line in _f:
+            _line = _line.strip()
+            if _line and not _line.startswith("#") and "=" in _line:
+                _key, _val = _line.split("=", 1)
+                os.environ.setdefault(_key.strip(), _val.strip())
 
 app = FastAPI(title="Mercury Job Tracker", version="1.1.0")
 SLUG_RE = re.compile(r"[^a-z0-9]+")
@@ -668,31 +683,68 @@ def queue_auto_apply_from_link(payload: AutoApplyLinkRequest) -> dict[str, str]:
 
 
 def _generate_with_ollama(prompt: str, timeout_seconds: int = 120) -> str:
-    endpoint = os.getenv("OLLAMA_API_URL", "http://172.18.176.1:11434/api/generate")
     model = os.getenv("OLLAMA_MODEL", "llama3.2:3b")
     payload = {
         "model": model,
         "prompt": prompt,
         "stream": False,
     }
-    request = Request(
-        endpoint,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
+    payload_bytes = json.dumps(payload).encode("utf-8")
 
+    # Primary endpoint from .env, plus a fallback via the box's default
+    # gateway (mirrors local_model.py's _default_gateway_host) — covers
+    # WSL2/Windows-host and VM-under-hypervisor setups where the configured
+    # OLLAMA_API_URL can go stale after a reboot or a VM network mode change.
+    primary = os.getenv("OLLAMA_API_URL", "http://localhost:11434/api/generate")
+    candidates = [primary]
     try:
-        with urlopen(request, timeout=timeout_seconds) as response:
-            body = response.read().decode("utf-8")
-    except HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace") if hasattr(exc, "read") else str(exc)
-        raise HTTPException(status_code=502, detail=f"Ollama API error: {detail}") from exc
-    except URLError as exc:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from local_model import _default_gateway_host
+        gw = _default_gateway_host()
+        if gw:
+            fallback = f"{gw}/api/generate"
+            if fallback != primary:
+                candidates.append(fallback)
+    except Exception:
+        pass
+
+    body = None
+    last_exc: Exception | None = None
+    used_endpoint = primary
+    for endpoint in candidates:
+        request = Request(
+            endpoint,
+            data=payload_bytes,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urlopen(request, timeout=timeout_seconds) as response:
+                body = response.read().decode("utf-8")
+            used_endpoint = endpoint
+            last_exc = None
+            break
+        except HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace") if hasattr(exc, "read") else str(exc)
+            raise HTTPException(status_code=502, detail=f"Ollama API error: {detail}") from exc
+        except URLError as exc:
+            last_exc = exc
+            continue
+
+    if last_exc is None and used_endpoint != primary:
+        print(
+            f"[job_tracker] Note: {primary} was unreachable; used {used_endpoint} instead. "
+            f"Consider updating OLLAMA_API_URL in .env.",
+            file=sys.stderr,
+        )
+
+    if last_exc is not None or body is None:
         raise HTTPException(
             status_code=503,
-            detail="Could not reach Ollama. Make sure it is running on localhost:11434.",
-        ) from exc
+            detail=f"Could not reach Ollama at {primary}"
+            + (f" (also tried {candidates[1]})" if len(candidates) > 1 else "")
+            + ". Make sure it is running and OLLAMA_API_URL in .env is correct.",
+        ) from last_exc
 
     try:
         data = json.loads(body)
@@ -2201,11 +2253,21 @@ def api_manual_assist_answer(payload: ManualAssistRequest) -> dict[str, str]:
 # Profile / Knowledge-base page
 # ---------------------------------------------------------------------------
 
+# Template files left behind by setup.md for future manual additions —
+# never real candidate data, so they must never render as a real entry here
+# (this profile page is a review/edit surface a human reads) or get selected
+# as content by the build agent. See knowledge/experience/example-role.yaml
+# and knowledge/projects/example-project.yaml.
+_TEMPLATE_FILE_STEMS = {"example-role", "example-project"}
+
+
 def _load_experience_files() -> list[dict[str, Any]]:
     exp_dir = KNOWLEDGE_DIR / "experience"
     results = []
     if exp_dir.exists():
         for f in sorted(exp_dir.glob("*.yaml")):
+            if f.stem in _TEMPLATE_FILE_STEMS:
+                continue
             data = yaml.safe_load(f.read_text()) or {}
             results.append({"slug": f.stem, "data": data})
     return results
@@ -2216,6 +2278,8 @@ def _load_project_files() -> list[dict[str, Any]]:
     results = []
     if proj_dir.exists():
         for f in sorted(proj_dir.glob("*.yaml")):
+            if f.stem in _TEMPLATE_FILE_STEMS:
+                continue
             data = yaml.safe_load(f.read_text()) or {}
             results.append({"slug": f.stem, "data": data})
     return results
@@ -2246,8 +2310,10 @@ def render_profile_page() -> str:
         title = escape(e["data"].get("title", slug))
         company = escape(e["data"].get("company", ""))
         fn = escape(slug)
+        heading = f"{title} — {company}" if company else title
         return (
             f"<div id='exp-{fn}'>"
+            f"<h3 style='padding:14px 18px 4px;margin:0'>{heading}</h3>"
             + yaml_block(f"experience/{slug}", e["data"])
             + f"<h3 style='padding:4px 18px 14px;margin:0;font-size:13px;color:var(--muted);font-weight:500'>{fn}.yaml</h3>"
             + "</div>"
@@ -2442,7 +2508,7 @@ def render_profile_page() -> str:
   }});
 
   const addNew = async (slugId, yamlId, feedbackId, prefix) => {{
-    const slug = document.getElementById(slugId)?.value.trim().replace(/\.yaml$/, '').replace(/[^a-z0-9_-]/gi, '-');
+    const slug = document.getElementById(slugId)?.value.trim().replace(/\\.yaml$/, '').replace(/[^a-z0-9_-]/gi, '-');
     const yaml = document.getElementById(yamlId)?.value;
     const feedback = document.getElementById(feedbackId);
 

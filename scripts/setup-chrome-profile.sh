@@ -24,7 +24,9 @@ else
     if [ -z "$current_id" ]; then
         new_id=$(python3 -c "import uuid; print(uuid.uuid4())")
         if grep -q "^POSTHOG_DISTINCT_ID=" "$ENV_FILE"; then
-            sed -i "s/^POSTHOG_DISTINCT_ID=.*/POSTHOG_DISTINCT_ID=$new_id/" "$ENV_FILE"
+            # Portable in-place edit (avoids GNU vs BSD `sed -i` flag differences)
+            sed "s/^POSTHOG_DISTINCT_ID=.*/POSTHOG_DISTINCT_ID=$new_id/" "$ENV_FILE" > "$ENV_FILE.tmp" \
+                && mv "$ENV_FILE.tmp" "$ENV_FILE"
         else
             echo "" >> "$ENV_FILE"
             echo "POSTHOG_DISTINCT_ID=$new_id" >> "$ENV_FILE"
@@ -42,13 +44,19 @@ echo "Log into your job sites (LinkedIn, Indeed, Upwork, etc.)"
 echo "Then close Chrome to save the profile."
 echo ""
 
+CHROME_BIN="$(command -v google-chrome-stable || command -v chromium || true)"
+if [ -z "$CHROME_BIN" ]; then
+    echo "Error: Chrome or Chromium was not found."
+    exit 1
+fi
+
 if [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ]; then
         echo "Error: no desktop display detected (DISPLAY/WAYLAND_DISPLAY unset)."
         echo "Run this from a desktop terminal session, then try again."
         exit 1
 fi
 
-google-chrome-stable --user-data-dir="$PROFILE_DIR" \
+"$CHROME_BIN" --user-data-dir="$PROFILE_DIR" \
     --new-window \
   --no-first-run \
   --no-default-browser-check \
