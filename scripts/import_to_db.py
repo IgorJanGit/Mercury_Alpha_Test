@@ -49,10 +49,18 @@ def import_jobs(conn: sqlite3.Connection) -> tuple[int, int]:
         p = pathlib.Path(yaml_path)
         slug = p.parent.name
 
-        # Skip ghost/malformed directories
+        # A slug with a space/&/;/| is a naming-convention violation worth
+        # fixing (rename the directory), but it's NOT a SQL/shell injection
+        # risk here — every value below is bound via a parameterized query,
+        # never interpolated into SQL text or a shell command. So warn, but
+        # still import it: silently excluding an otherwise-real, valid job
+        # from the DB forever (until someone notices and manually fixes it)
+        # is worse than the hygiene issue. This previously caused a real
+        # false "job missing from DB" report from validate_pipeline.py for
+        # a job that was actually present and fully built on disk the whole
+        # time.
         if MALFORMED_SLUG_RE.search(slug):
-            skipped += 1
-            continue
+            print(f"  WARN: malformed slug (space/&/;/|), importing anyway — consider renaming: {slug}", file=sys.stderr)
 
         try:
             data = yaml.safe_load(p.read_text())
@@ -113,8 +121,7 @@ def import_contracts(conn: sqlite3.Connection) -> tuple[int, int]:
         slug = p.parent.name
 
         if MALFORMED_SLUG_RE.search(slug):
-            skipped += 1
-            continue
+            print(f"  WARN: malformed slug (space/&/;/|), importing anyway — consider renaming: {slug}", file=sys.stderr)
 
         try:
             data = yaml.safe_load(p.read_text())
