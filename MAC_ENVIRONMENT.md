@@ -279,10 +279,10 @@ Or talk to Claude Code directly in the project directory — it orchestrates all
 
 | Flag | Default | Description |
 |---|---|---|
-| `--browser` | `chromium` | Browser (`chrome`, `chromium`, `firefox`) |
+| `--browser` | `chrome` | Browser (`chrome`, `chromium`, `firefox`) |
 | `--headed` | `false` | Show browser windows |
 | `--headless` | `true` | Hide browser windows |
-| `--max-instances` | `5` | Max concurrent browser instances |
+| `--max-instances` | `10` | Max concurrent browser instances |
 | `--user-data-dir` | — | Chrome profile for pre-authenticated sessions |
 | `--profile` | — | Profile name within user-data-dir |
 | `--auth-dir` | `~/.pride-riot/auth/` | Directory for exported auth state files |
