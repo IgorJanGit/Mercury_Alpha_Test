@@ -2215,6 +2215,8 @@ def main():
         cmd_follow()
     elif cmd == "failures":
         cmd_failures()
+    elif cmd == "sheet":
+        cmd_sheet()
     elif cmd == "batch-log":
         cmd_batch_log()
     elif cmd == "batch-follow":
