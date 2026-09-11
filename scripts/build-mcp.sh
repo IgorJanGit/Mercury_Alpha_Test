@@ -2,7 +2,7 @@
 # build-mcp.sh — Build the Playwright MCP multiplexer from the local fork.
 #
 # Run once after cloning, or after pulling submodule updates.
-# After building, the multiplexer is available via .claude/mcp.json automatically.
+# After building, the multiplexer is available via .mcp.json automatically.
 #
 # Usage:
 #   ./scripts/build-mcp.sh
@@ -40,5 +40,5 @@ echo "Building multiplexer..."
 (cd "$MUX" && npx tsc 2>&1)
 
 echo ""
-echo "Build complete. The multiplexer is configured in .claude/mcp.json."
+echo "Build complete. The multiplexer is configured in .mcp.json."
 echo "Claude agents will use it automatically."

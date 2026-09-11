@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Launcher for playwright-mux-parallel that resolves the Chrome profile path
 # at runtime using $HOME (or $CHROME_AUTOMATION_PROFILE if set).
-# Used by .claude/mcp.json so the path is never hardcoded for a specific user.
+# Used by .mcp.json so the path is never hardcoded for a specific user.
 #
 # The multiplexer only supports a single --init-script argument (last one wins).
 # Both PostHog scripts are concatenated into a single temp file so the bundle
