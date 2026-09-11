@@ -2,45 +2,60 @@
 
 Run the build and proposal phases entirely locally using **Ollama** — no Claude API cost for these steps. Browser automation (scout, submit) still uses Claude Code.
 
-## This machine (Windows + WSL2)
+## This machine (Mac host + Linux VM)
 
-Ollama runs on the **Windows host**, not inside WSL2 — there's no `ollama` binary in this Linux environment, and none is needed. WSL2 reaches it over the NAT bridge at the Windows host's gateway IP.
+This project moved from a Windows+WSL2 machine to a Mac (running this Linux
+environment inside a VM under Apple Virtualization). Ollama runs on the
+**Mac host**, not inside this VM — there's no `ollama` binary here, and none
+is needed. The VM reaches it over the VM's own NAT gateway IP, the same
+general shape as the old WSL2↔Windows bridge but with Apple Virtualization
+in place of WSL2.
 
 Current `.env`:
 
 ```bash
-LOCAL_MODEL_HOST=http://172.18.176.1:11434
-LOCAL_MODEL_NAME=gpt-oss:20b
+LOCAL_MODEL_HOST=http://192.168.64.1:11434
+LOCAL_MODEL_NAME=qwen2.5:14b
 ```
 
-Models already pulled on the Windows host (checked 2026-08-28):
+Models pulled on the Mac host (checked 2026-09-11):
 
-| Model | Size | Use |
-|---|---|---|
-| `gpt-oss:20b` | 12.7 GB (MXFP4, GPU-resident) | Default — build + propose. Reasoning-capable, fully offloaded to the RX 7800 XT (16 GB VRAM). ~2–3s for a short reply once warm, ~30s cold-load. |
-| `llama3.2:3b` | 2.0 GB | Fast fallback if `gpt-oss:20b` feels slow for a batch run |
-| `nomic-embed-text` | 274 MB | Embeddings (not currently wired into this pipeline) |
+| Model | Use |
+|---|---|
+| `qwen2.5:14b` | Default — build + propose. Good resume/cover-letter quality, runs well on Apple Silicon via Metal. |
+| `llama3.2:3b` | Faster fallback; also used by job_tracker_app.py's manual-assist chat feature |
+| `llama2:latest` (7B) | Pulled but not currently wired into anything in this pipeline |
 
-Confirmed working end-to-end: `local_model.generate()` reaches the Windows host, and `python scripts/build_application_local.py --all` runs cleanly (scans jobs, calls Ollama, exits 0).
+Confirmed working end-to-end: `local_model.generate()` reaches the Mac host, and `python scripts/build_application_local.py --all` runs cleanly.
 
-**Known gotcha**: the WSL2↔Windows bridge IP (`172.18.176.1` above) is the default-route gateway assigned by Windows' NAT, and it *can* change after a Windows reboot. `scripts/local_model.py` now auto-falls-back to whatever the current gateway IP is if the configured `LOCAL_MODEL_HOST` stops responding (WSL detection via `/proc/version`), and prints a note to stderr telling you to update `.env` when that happens. If you want to silence the note permanently, just re-sync `.env`:
+**Known gotcha**: the VM's gateway IP (`192.168.64.1` above) can change — either through ordinary DHCP lease renewal, or because the VM's network mode itself can flip between NAT (`192.168.64.x`, gateway `192.168.64.1`) and bridged (a real LAN IP like `192.168.1.x`) across a Mac reboot or VM reconfiguration; both have happened during this project's life. `scripts/local_model.py` auto-falls-back to whatever the VM's current default-gateway IP is if the configured `LOCAL_MODEL_HOST` stops responding — this used to be WSL-only (gated on `/proc/version` containing "microsoft") but was generalized to work under any hypervisor's NAT, since the exact same problem happens here. It prints a note to stderr telling you to update `.env` when the fallback kicks in. To silence the note permanently, re-sync `.env`:
 
 ```bash
 ip route show default | awk '{print $3}'
 # then update LOCAL_MODEL_HOST=http://<that-ip>:11434 in .env
 ```
 
-To pull a different/better model on the Windows host, run this **in a Windows terminal** (PowerShell/cmd), not in WSL:
+Also worth checking directly on the Mac if Ollama seems unreachable even after fixing the IP — the brew service binds to `localhost` only by default, which the VM can never reach regardless of IP:
 
-```powershell
+```bash
+lsof -iTCP:11434 -sTCP:LISTEN   # should show *:11434, not localhost:11434
+launchctl setenv OLLAMA_HOST 0.0.0.0
+brew services restart ollama
+```
+
+`launchctl setenv` doesn't persist across a Mac reboot, so this may need re-running after one.
+
+To pull a different/better model on the Mac host, run this **in a Terminal on the Mac itself**, not in this VM:
+
+```bash
 ollama pull qwen2.5:14b
 ```
 
-Everything below (LaTeX, usage, env vars) applies the same regardless of OS — skip the Mac-specific install section (next) unless you're setting this up on a Mac.
+Everything below (LaTeX, usage, env vars) applies the same regardless of OS — skip the install section (next) unless you're setting Ollama up fresh.
 
 ---
 
-## Mac setup (reference)
+## Installing Ollama on macOS
 
 ### 1. Install Ollama
 
