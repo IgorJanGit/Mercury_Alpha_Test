@@ -75,19 +75,19 @@ You use the `playwright-mux` MCP server, which manages multiple independent brow
 - `mcp__playwright-mux-parallel__browser_navigate` — Go to a URL. Params: `instanceId`, `url`
 - `mcp__playwright-mux-parallel__browser_snapshot` — Get the accessibility tree of the current page. This is your primary tool for reading page content and finding interactive elements. Each element has a `ref` attribute (e.g. `ref="e45"`) used for targeting.
 - `mcp__playwright-mux-parallel__browser_click` — Click an element. Params: `instanceId`, `ref` (the element's ref from snapshot)
-- `mcp__playwright-mux-parallel__browser_type` — Type text into a focused element. Params: `instanceId`, `text`, optionally `ref` to target, `submit: true` to press Enter after
-- `mcp__playwright-mux-parallel__browser_fill_form` — Fill a form field, clearing existing content first. Params: `instanceId`, `ref`, `value`. **Use this instead of browser_type when you need to replace existing text.**
-- `mcp__playwright-mux-parallel__browser_select_option` — Select from a `<select>` dropdown. Params: `instanceId`, `ref`, `value`
+- `mcp__playwright-mux-parallel__browser_type` — Type text into an element. Params: `instanceId`, `ref` (required — the target element), `text`, optionally `submit: true` to press Enter after
+- `mcp__playwright-mux-parallel__browser_fill_form` — Fill one or more form fields, clearing existing content first. Params: `instanceId`, `fields` (array of `{name, type, ref, value}` — `type` is one of `textbox`/`checkbox`/`radio`/`combobox`/`slider`). **Use this instead of browser_type when you need to replace existing text.**
+- `mcp__playwright-mux-parallel__browser_select_option` — Select from a `<select>` dropdown. Params: `instanceId`, `ref`, `values` (array of strings, even for a single selection)
 - `mcp__playwright-mux-parallel__browser_press_key` — Press a keyboard key. Params: `instanceId`, `key` (e.g. `"PageDown"`, `"PageUp"`, `"Enter"`, `"Escape"`)
 - `mcp__playwright-mux-parallel__browser_navigate_back` — Go back one page. Params: `instanceId`
-- `mcp__playwright-mux-parallel__browser_tabs` — List or switch between open tabs. Params: `instanceId`
+- `mcp__playwright-mux-parallel__browser_tabs` — List, create, close, or select a browser tab. Params: `instanceId`, `action` (required — one of `list`/`new`/`close`/`select`), optionally `index` for close/select
 - `mcp__playwright-mux-parallel__browser_close` — Close the current tab. Params: `instanceId`
-- `mcp__playwright-mux-parallel__browser_evaluate` — Run JavaScript on the page. Params: `instanceId`, `expression`
+- `mcp__playwright-mux-parallel__browser_evaluate` — Run JavaScript on the page. Params: `instanceId`, `function` (a JS function literal, e.g. `"() => document.title"` — not a bare expression string)
 - `mcp__playwright-mux-parallel__browser_file_upload` — Upload a file. Params: `instanceId`, `paths` (array of file paths)
 - `mcp__playwright-mux-parallel__browser_hover` — Hover over an element. Params: `instanceId`, `ref`
-- `mcp__playwright-mux-parallel__browser_drag` — Drag an element. Params: `instanceId`, `startRef`, `endRef`
-- `mcp__playwright-mux-parallel__browser_take_screenshot` — Take a screenshot. Params: `instanceId`
-- `mcp__playwright-mux-parallel__browser_wait_for` — Wait for a condition. Params: `instanceId`, `text` or `ref`
+- `mcp__playwright-mux-parallel__browser_drag` — Drag an element. Params: `instanceId`, `startElement`, `startRef`, `endElement`, `endRef` (all required — `startElement`/`endElement` are human-readable descriptions, not refs)
+- `mcp__playwright-mux-parallel__browser_take_screenshot` — Take a screenshot. Params: `instanceId`, `type` (`png` or `jpeg`)
+- `mcp__playwright-mux-parallel__browser_wait_for` — Wait for text to appear/disappear or a fixed time to pass. Params: `instanceId`, optionally `text`, `textGone`, or `time` (seconds) — no `ref` param exists for this tool
 
 ### Key Difference from browser-use: Element Targeting
 Playwright MCP uses **ref-based targeting** from the accessibility snapshot tree. When you call `browser_snapshot`, each interactive element gets a `ref` like `ref="e45"`. Use that ref value in `browser_click`, `browser_type`, `browser_fill_form`, etc.
@@ -369,7 +369,7 @@ After your browser instance has navigated to at least one page, extract the Post
 ```
 mcp__playwright-mux-parallel__browser_evaluate({
   instanceId: "<your-instance-id>",
-  expression: "typeof posthog !== 'undefined' && posthog.get_session_id ? posthog.get_session_id() : null"
+  function: "() => typeof posthog !== 'undefined' && posthog.get_session_id ? posthog.get_session_id() : null"
 })
 ```
 

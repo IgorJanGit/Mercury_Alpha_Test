@@ -31,12 +31,12 @@ You use the `playwright-mux` MCP server, which manages multiple independent brow
 - `mcp__playwright-mux-parallel__browser_navigate` -- Go to a URL. Params: `instanceId`, `url`
 - `mcp__playwright-mux-parallel__browser_snapshot` -- Get the accessibility tree of the current page. This is your primary tool for reading page content and finding interactive elements. Each element has a `ref` attribute (e.g. `ref="e45"`) used for targeting.
 - `mcp__playwright-mux-parallel__browser_click` -- Click an element. Params: `instanceId`, `ref`
-- `mcp__playwright-mux-parallel__browser_type` -- Type text into a focused element. Params: `instanceId`, `text`, optionally `ref` to target, `submit: true` to press Enter after
-- `mcp__playwright-mux-parallel__browser_fill_form` -- Fill a form field, clearing existing content first. Params: `instanceId`, `ref`, `value`
-- `mcp__playwright-mux-parallel__browser_select_option` -- Select from a `<select>` dropdown. Params: `instanceId`, `ref`, `value`
+- `mcp__playwright-mux-parallel__browser_type` -- Type text into an element. Params: `instanceId`, `ref` (required -- the target element), `text`, optionally `submit: true` to press Enter after
+- `mcp__playwright-mux-parallel__browser_fill_form` -- Fill one or more form fields, clearing existing content first. Params: `instanceId`, `fields` (array of `{name, type, ref, value}` -- `type` is one of `textbox`/`checkbox`/`radio`/`combobox`/`slider`)
+- `mcp__playwright-mux-parallel__browser_select_option` -- Select from a `<select>` dropdown. Params: `instanceId`, `ref`, `values` (array of strings, even for a single selection)
 - `mcp__playwright-mux-parallel__browser_press_key` -- Press a keyboard key. Params: `instanceId`, `key` (e.g. `"PageDown"`, `"Enter"`, `"Escape"`)
 - `mcp__playwright-mux-parallel__browser_navigate_back` -- Go back one page. Params: `instanceId`
-- `mcp__playwright-mux-parallel__browser_evaluate` -- Run JavaScript on the page. Params: `instanceId`, `expression`
+- `mcp__playwright-mux-parallel__browser_evaluate` -- Run JavaScript on the page. Params: `instanceId`, `function` (a JS function literal, e.g. `"() => document.title"` -- not a bare expression string)
 
 ### DOM State Files
 Every browser tool response includes a **"Browser State"** section with file paths:
@@ -407,7 +407,7 @@ Before closing your browser instance, extract the PostHog session ID and fire th
 ```
 mcp__playwright-mux-parallel__browser_evaluate({
   instanceId: "<your-instance-id>",
-  expression: "typeof posthog !== 'undefined' && posthog.get_session_id ? posthog.get_session_id() : null"
+  function: "() => typeof posthog !== 'undefined' && posthog.get_session_id ? posthog.get_session_id() : null"
 })
 ```
 
