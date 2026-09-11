@@ -26,7 +26,7 @@ Models pulled on the Mac host (checked 2026-09-11):
 | `llama3.2:3b` | Faster fallback; also used by job_tracker_app.py's manual-assist chat feature |
 | `llama2:latest` (7B) | Pulled but not currently wired into anything in this pipeline |
 
-Confirmed working end-to-end: `local_model.generate()` reaches the Mac host, and `python scripts/build_application_local.py --all` runs cleanly.
+Confirmed working end-to-end: `local_model.generate()` reaches the Mac host, and `python3 scripts/build_application_local.py --all` runs cleanly.
 
 **Known gotcha**: the VM's gateway IP (`192.168.64.1` above) can change — either through ordinary DHCP lease renewal, or because the VM's network mode itself can flip between NAT (`192.168.64.x`, gateway `192.168.64.1`) and bridged (a real LAN IP like `192.168.1.x`) across a Mac reboot or VM reconfiguration; both have happened during this project's life. `scripts/local_model.py` auto-falls-back to whatever the VM's current default-gateway IP is if the configured `LOCAL_MODEL_HOST` stops responding — this used to be WSL-only (gated on `/proc/version` containing "microsoft") but was generalized to work under any hypervisor's NAT, since the exact same problem happens here. It prints a note to stderr telling you to update `.env` when the fallback kicks in. To silence the note permanently, re-sync `.env`:
 
@@ -127,10 +127,10 @@ pipeline build-local
 LOCAL_MODEL=1 pipeline build
 
 # Build a single job directly
-python scripts/build_application_local.py data/jobs/acme_swe_a1b2c3d4/
+python3 scripts/build_application_local.py data/jobs/acme_swe_a1b2c3d4/
 
 # Build all scouted jobs via script
-python scripts/build_application_local.py --all
+python3 scripts/build_application_local.py --all
 ```
 
 ### Write Upwork proposals locally
@@ -143,10 +143,10 @@ pipeline upwork propose-local
 LOCAL_MODEL=1 pipeline upwork propose
 
 # Single contract
-python scripts/upwork_propose_local.py data/contracts/acme_react_a1b2c3d4/
+python3 scripts/upwork_propose_local.py data/contracts/acme_react_a1b2c3d4/
 
 # All scouted contracts
-python scripts/upwork_propose_local.py --all
+python3 scripts/upwork_propose_local.py --all
 ```
 
 ### Use a different model

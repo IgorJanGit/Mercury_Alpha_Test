@@ -52,13 +52,13 @@ All other dependencies (Chrome, Node.js, Python, tectonic, Xvfb) are installed b
 
 3. **Run the pipeline**
    ```bash
-   python scripts/pipeline 10          # Scout + build + submit 10 jobs
-   python scripts/pipeline scout 15    # Scout only
-   python scripts/pipeline build       # Build all scouted jobs
-   python scripts/pipeline submit      # Submit all built applications
-   python scripts/pipeline status      # Check progress
-   python scripts/pipeline watch       # Live dashboard
-   python scripts/pipeline sheet       # Export CSV/HTML tracker view
+   python3 scripts/pipeline 10          # Scout + build + submit 10 jobs
+   python3 scripts/pipeline scout 15    # Scout only
+   python3 scripts/pipeline build       # Build all scouted jobs
+   python3 scripts/pipeline submit      # Submit all built applications
+   python3 scripts/pipeline status      # Check progress
+   python3 scripts/pipeline watch       # Live dashboard
+   python3 scripts/pipeline sheet       # Export CSV/HTML tracker view
    .venv/bin/uvicorn job_tracker_app:app --app-dir scripts --reload  # FastAPI tracker UI
    ```
 

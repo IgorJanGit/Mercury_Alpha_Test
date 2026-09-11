@@ -24,7 +24,7 @@ mkdir -p data/jobs data/contracts knowledge/experience knowledge/projects script
 
 if [[ ! -f data/explorer.db ]]; then
   echo "Initializing database..."
-  python scripts/import_to_db.py
+  python3 scripts/import_to_db.py
 fi
 
 if [[ ! -f knowledge/personality.yaml ]]; then

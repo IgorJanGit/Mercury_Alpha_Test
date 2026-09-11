@@ -378,5 +378,5 @@ echo "  1. Drop your resume (PDF/TXT/MD) into setup/"
 echo "  2. Start Claude Code:  claude"
 echo '  3. Ask: "Set up the pipeline with my resume. I'\''m in <City, State>. <Work auth>."'
 echo "  4. Fill in knowledge/credentials.yaml with your ATS passwords"
-echo "  5. Start hunting:  python scripts/pipeline 10"
+echo "  5. Start hunting:  python3 scripts/pipeline 10"
 echo ""
