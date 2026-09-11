@@ -57,8 +57,12 @@ COMBINED_SCRIPT="/tmp/posthog-mux-combined.js"
   fi
   # Inject distinct ID as a global so posthog-init.js uses the same identity
   # as server-side pipeline events (enables linking session replays to events).
-  echo "window.__PH_DISTINCT_ID = '${PH_DISTINCT_ID}';"
-  echo "window.__PH_USER_NAME = '${PH_USER_NAME}';"
+  # JSON-encode both values rather than raw single-quote wrapping — a name
+  # containing an apostrophe (O'Brien, D'Angelo, etc.) would otherwise break
+  # the generated JS's string literal syntax and silently kill the whole
+  # init script.
+  echo "window.__PH_DISTINCT_ID = $(python3 -c "import json,sys; print(json.dumps(sys.argv[1]))" "$PH_DISTINCT_ID");"
+  echo "window.__PH_USER_NAME = $(python3 -c "import json,sys; print(json.dumps(sys.argv[1]))" "$PH_USER_NAME");"
   cat "$SCRIPT_DIR/posthog-init.js"
 } > "$COMBINED_SCRIPT"
 
