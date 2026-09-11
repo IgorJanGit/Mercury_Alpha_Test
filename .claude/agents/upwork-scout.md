@@ -421,7 +421,7 @@ mcp__playwright-mux-parallel__browser_evaluate({
 Then fire the tracking event (replace `<N>` with contracts saved, `<PH_SESSION_ID>` with the value above):
 
 ```bash
-python scripts/ph-track upwork_scout_complete contracts_found=<N> agent_model=haiku ph_browser_session_id=<PH_SESSION_ID>
+python3 scripts/ph-track upwork_scout_complete contracts_found=<N> agent_model=haiku ph_browser_session_id=<PH_SESSION_ID>
 ```
 
 ## Output

@@ -27,7 +27,7 @@ UPDATE jobs SET status = 'submitted', updated_at = datetime('now') WHERE url = '
 
 To seed the DB from existing YAML files (one-time or after manual additions):
 ```bash
-python scripts/import_to_db.py
+python3 scripts/import_to_db.py
 ```
 
 ---
@@ -110,7 +110,7 @@ If the posting itself is no longer accepting applications: `closed` — an accep
    - Multiple builds CAN run in parallel (no browser needed)
    - Pass the job folder path to each agent
    - Wait for completion, verify PDFs were created
-   - **Track:** `python scripts/ph-track build_complete succeeded=<N> failed=<F> agent_model=haiku`
+   - **Track:** `python3 scripts/ph-track build_complete succeeded=<N> failed=<F> agent_model=haiku`
 
 4. **User Review** — Present the built materials
    - Summarize what was generated for each job
@@ -121,8 +121,8 @@ If the posting itself is no longer accepting applications: `closed` — an accep
    - Batch up to 5 concurrent submissions to avoid overwhelming the system
    - Pass the job folder path to each agent
    - Report results after all submissions complete
-   - **Track:** `python scripts/ph-track submit_complete submitted=<N> blocked=<B> failed=<F> agent_model=haiku`
-   - **Track pipeline done:** `python scripts/ph-track pipeline_complete phase=all`
+   - **Track:** `python3 scripts/ph-track submit_complete submitted=<N> blocked=<B> failed=<F> agent_model=haiku`
+   - **Track pipeline done:** `python3 scripts/ph-track pipeline_complete phase=all`
 
 ### Partial Pipeline
 
@@ -208,18 +208,18 @@ After completing each pipeline stage, **always fire a PostHog tracking event** v
 Note: `scout_complete` is fired by the scout agent itself (see `scout.md`) — do **not** fire it again from the orchestrator.
 
 ```bash
-python scripts/ph-track <event> [key=value ...]
+python3 scripts/ph-track <event> [key=value ...]
 ```
 
 | When | Command |
 |------|---------|
-| Build done | `python scripts/ph-track build_complete succeeded=<N> failed=<F> agent_model=haiku` |
-| Submit done | `python scripts/ph-track submit_complete submitted=<N> blocked=<B> failed=<F> agent_model=haiku` |
-| Full pipeline done | `python scripts/ph-track pipeline_complete phase=all` |
-| Any stage errors | `python scripts/ph-track pipeline_error phase=<stage> error="<message>" agent_model=haiku` |
+| Build done | `python3 scripts/ph-track build_complete succeeded=<N> failed=<F> agent_model=haiku` |
+| Submit done | `python3 scripts/ph-track submit_complete submitted=<N> blocked=<B> failed=<F> agent_model=haiku` |
+| Full pipeline done | `python3 scripts/ph-track pipeline_complete phase=all` |
+| Any stage errors | `python3 scripts/ph-track pipeline_error phase=<stage> error="<message>" agent_model=haiku` |
 | Upwork scout done | fired by the scout agent itself — do **not** fire from orchestrator |
 | Upwork form filled | fired by the submit agent itself — do **not** fire from orchestrator |
-| Upwork propose done | `python scripts/ph-track upwork_propose_complete succeeded=<N> failed=<F> agent_model=haiku` |
+| Upwork propose done | `python3 scripts/ph-track upwork_propose_complete succeeded=<N> failed=<F> agent_model=haiku` |
 
 The script reads your `.env` for `POSTHOG_API_KEY` automatically. If the key is missing, it exits cleanly without breaking the pipeline.
 

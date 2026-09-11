@@ -19,7 +19,7 @@ The script is idempotent — safe to re-run if something fails partway through. 
 After setup finishes, continue with:
 1. Drop your resume into `setup/` and run the Setup Agent (see [KNOWLEDGE_BASE.md](KNOWLEDGE_BASE.md))
 2. Fill in `knowledge/credentials.yaml` with your ATS login passwords
-3. Start the pipeline: `python scripts/pipeline 10`
+3. Start the pipeline: `python3 scripts/pipeline 10`
 
 The rest of this document covers **manual setup and troubleshooting** — you only need it if the setup script fails or you want to understand what each step does.
 
@@ -159,7 +159,7 @@ ls ~/.config/chrome-automation/Default/
 ### Step 5 — Initialize the SQLite database
 
 ```bash
-python scripts/import_to_db.py
+python3 scripts/import_to_db.py
 ```
 
 This creates `data/explorer.db` with the schema from `data/schema.sql`. The `explorer-db` MCP server uses this as the canonical job/contract registry.
@@ -253,10 +253,10 @@ google-chrome-stable --version
 /usr/bin/Xvfb -help 2>&1 | head -1
 
 # Database
-python scripts/import_to_db.py
+python3 scripts/import_to_db.py
 
 # Pipeline CLI
-python scripts/pipeline status
+python3 scripts/pipeline status
 
 # Multiplexer responds to MCP protocol
 printf '{"jsonrpc":"2.0","method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{"roots":{"listChanged":false}},"clientInfo":{"name":"test","version":"0.1"}},"id":1}\n{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}\n{"jsonrpc":"2.0","method":"tools/list","params":{},"id":2}\n' \
@@ -325,24 +325,24 @@ Stop Jaeger with `docker compose -f docker-compose.otel.yml down`.
 
 ```bash
 # Full pipeline: scout 10 jobs, build applications, submit them
-python scripts/pipeline 10
+python3 scripts/pipeline 10
 
 # Step by step
-python scripts/pipeline scout 15     # Find 15 jobs
-python scripts/pipeline status       # Review what was found
-python scripts/pipeline build        # Build applications for all scouted
-python scripts/pipeline submit       # Submit all built applications
+python3 scripts/pipeline scout 15     # Find 15 jobs
+python3 scripts/pipeline status       # Review what was found
+python3 scripts/pipeline build        # Build applications for all scouted
+python3 scripts/pipeline submit       # Submit all built applications
 
 # Monitor
-python scripts/pipeline watch        # Live dashboard
-python scripts/pipeline follow       # Stream logs
-python scripts/pipeline log          # Last 50 log lines
+python3 scripts/pipeline watch        # Live dashboard
+python3 scripts/pipeline follow       # Stream logs
+python3 scripts/pipeline log          # Last 50 log lines
 
 # Upwork freelance pipeline
-python scripts/pipeline upwork 10    # Scout + propose 10 contracts
-python scripts/pipeline upwork scout 5
-python scripts/pipeline upwork propose
-python scripts/pipeline upwork status
+python3 scripts/pipeline upwork 10    # Scout + propose 10 contracts
+python3 scripts/pipeline upwork scout 5
+python3 scripts/pipeline upwork propose
+python3 scripts/pipeline upwork status
 ```
 
 Or talk to Claude Code directly in the project directory — it orchestrates all agents and handles the pipeline conversationally.

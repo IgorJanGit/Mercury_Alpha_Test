@@ -175,7 +175,7 @@ mcp__playwright-mux-parallel__browser_evaluate({
 Save the result as `PH_SESSION_ID`. Then fire the tracking event:
 
 ```bash
-python scripts/ph-track upwork_form_filled contract_id=<slug> agent_model=haiku ph_browser_session_id=<PH_SESSION_ID>
+python3 scripts/ph-track upwork_form_filled contract_id=<slug> agent_model=haiku ph_browser_session_id=<PH_SESSION_ID>
 ```
 
 ### Step 7: Update Status

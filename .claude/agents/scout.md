@@ -388,7 +388,7 @@ Save the returned value as `PH_SESSION_ID`.
 Before returning your final response, always fire the PostHog tracking event via Bash:
 
 ```bash
-python scripts/ph-track scout_complete jobs_found=<N> agent_model=haiku ph_browser_session_id=<PH_SESSION_ID>
+python3 scripts/ph-track scout_complete jobs_found=<N> agent_model=haiku ph_browser_session_id=<PH_SESSION_ID>
 ```
 
 Where `N` is the number of **new** jobs saved (duplicates skipped do not count) and `PH_SESSION_ID` is the PostHog session ID extracted from the browser (or omit it if extraction failed). This must run regardless of how the scout was invoked — via the pipeline script, directly from Claude, or as a subagent.
