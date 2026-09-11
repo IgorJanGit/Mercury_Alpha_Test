@@ -83,7 +83,7 @@ The Chrome profile is pre-logged-in. Work through this decision tree when you hi
 
 **Type-to-search combobox dropdowns** (show as `combobox` role, not a standard `select` — common on Greenhouse, Amazon.jobs, and most modern ATS forms, often several per page for school/degree/major/work history):
 Click to focus → `browser_type` a short search term → snapshot to see options → click the option. If the field doesn't accept typed input at all, it may be a native `select` instead — check the role and use `browser_select_option`.
-- School → `{{SCHOOL_SEARCH_TERM}}` → "{{YOUR_SCHOOL}}" | Degree → `Bach` → "Bachelor's" | Major → `Comp` → "Computer Science"
+- School → `Bellevue` → "Bellevue College" | Degree → `Bach` → "Bachelor's" | Major → `Comp` → "Computer Science"
 - A page with 8-10 of these in a row is normal, not a reason to stop — fill them the same way, one after another.
 
 ## Workflow

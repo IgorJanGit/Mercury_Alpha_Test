@@ -249,7 +249,7 @@ Edit lines 16–27 to replace:
 
 **Optional.** The submit agent reads `knowledge/profile.yaml` at runtime and uses your real name, email, and phone from there. The `{{EMAIL}}`, `{{FULL_NAME}}`, and `{{PHONE_NUMBER}}` placeholders are inline reminders — the agent will use profile.yaml regardless.
 
-**Worth replacing:** `{{SCHOOL_SEARCH_TERM}}` and `{{YOUR_SCHOOL}}` (line 79) are used for Greenhouse ATS school dropdown searches and aren't covered by profile.yaml:
+**Worth replacing:** `{{SCHOOL_SEARCH_TERM}}` and `{{YOUR_SCHOOL}}` (the "School →" line, near the end of the Filling Rules section) are used for Greenhouse ATS school dropdown searches and aren't covered by profile.yaml. (A specific line number isn't given here since this file gets edited often enough that the number drifts — search for "School →" instead.)
 
 | Placeholder | Replace with |
 |---|---|
