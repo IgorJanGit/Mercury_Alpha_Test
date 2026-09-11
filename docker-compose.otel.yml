@@ -1,0 +1,19 @@
+# Local Jaeger backend for the pipeline's OpenTelemetry tracing.
+#
+# Start:  docker compose -f docker-compose.otel.yml up -d
+# UI:     http://localhost:16686
+# Stop:   docker compose -f docker-compose.otel.yml down
+#
+# Jaeger's all-in-one image accepts OTLP directly (no separate collector
+# needed) on 4317 (gRPC) / 4318 (HTTP) — scripts/pipeline exports via
+# OTLP/HTTP, matching OTEL_EXPORTER_OTLP_ENDPOINT in .env.example.
+services:
+  jaeger:
+    image: jaegertracing/all-in-one:1.60
+    container_name: mercury-jaeger
+    environment:
+      - COLLECTOR_OTLP_ENABLED=true
+    ports:
+      - "16686:16686" # Jaeger UI
+      - "4317:4317"   # OTLP gRPC receiver
+      - "4318:4318"   # OTLP HTTP receiver
