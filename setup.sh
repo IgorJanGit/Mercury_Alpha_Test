@@ -46,8 +46,15 @@ if need_cmd google-chrome-stable; then
   echo "  Chrome is not installed. Installing requires adding the Google apt repo."
   read -rp "  Install google-chrome-stable? [Y/n] " ans
   if [[ "${ans:-Y}" =~ ^[Yy]$ ]]; then
-    wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add - 2>/dev/null
-    echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list >/dev/null
+    # apt-key is deprecated and removed entirely on modern Debian/Ubuntu
+    # (confirmed absent on this machine's Ubuntu 26.04) — with set -e
+    # -o pipefail above, the old `wget | sudo apt-key add -` form killed
+    # this whole script silently (both stderr streams were suppressed)
+    # the moment Chrome wasn't already installed. Use the current
+    # keyrings + signed-by approach instead.
+    sudo mkdir -p /etc/apt/keyrings
+    wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo gpg --dearmor -o /etc/apt/keyrings/google-chrome.gpg
+    echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/google-chrome.gpg] http://dl.google.com/linux/chrome/deb/ stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list >/dev/null
     NEED_APT=true
     APT_PACKAGES+=(google-chrome-stable)
   else
@@ -71,7 +78,10 @@ if need_cmd node; then
   echo "  Node.js is not installed. The multiplexer requires Node 18+."
   read -rp "  Install Node.js 22.x via nodesource? [Y/n] " ans
   if [[ "${ans:-Y}" =~ ^[Yy]$ ]]; then
-    curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - 2>/dev/null
+    # No stderr suppression here — with set -e -o pipefail above, any
+    # failure in this pipe kills the whole script, and hiding the error
+    # (as the Chrome step used to) leaves no clue why. Let it print.
+    curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
     APT_PACKAGES+=(nodejs)
     NEED_APT=true
   else
