@@ -2152,7 +2152,7 @@ def launch_in_tmux(phase: str, num_jobs: int, session: str | None = None, extra_
     """Start the pipeline inside a detached tmux session."""
     session = session or CFG.tmux_session
     if not shutil.which("tmux"):
-        print("tmux is not installed. Run: sudo pacman -S tmux")
+        print("tmux is not installed. Run: sudo apt-get install tmux")
         return
     if is_pipeline_running(session):
         print(f"Pipeline '{session}' is already running. Use 'pipeline stop' first.")

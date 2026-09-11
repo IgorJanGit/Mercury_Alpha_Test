@@ -8,18 +8,23 @@ set -euo pipefail
 
 echo "=== Installing dependencies ==="
 
-# tmux for detached sessions
+# tmux for detached sessions (originally written for Arch's pacman — ported
+# for the current Debian/Ubuntu target)
 if ! command -v tmux &>/dev/null; then
   echo "Installing tmux..."
-  pacman -S --noconfirm tmux
+  apt-get update -qq
+  apt-get install -y tmux
 else
   echo "tmux already installed"
 fi
 
-# tailscale for secure remote access
+# tailscale for secure remote access — use Tailscale's own official
+# installer instead of a distro package manager. It detects the distro
+# itself and works the same way across Arch, Debian/Ubuntu, etc., so this
+# doesn't need to be ported again the next time the target OS changes.
 if ! command -v tailscale &>/dev/null; then
   echo "Installing tailscale..."
-  pacman -S --noconfirm tailscale
+  curl -fsSL https://tailscale.com/install.sh | sh
 else
   echo "tailscale already installed"
 fi

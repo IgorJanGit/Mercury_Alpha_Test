@@ -18,10 +18,19 @@ RESOLUTION="1920x1080x24"
 
 echo "=== Installing packages ==="
 
-for pkg in xorg-server-xvfb x11vnc; do
-  if ! pacman -Qi "$pkg" &>/dev/null; then
+# Debian/Ubuntu package names (this was originally written for Arch's
+# pacman/xorg-server-xvfb — ported for the current Debian/Ubuntu target).
+NEED_UPDATE=false
+for pkg in xvfb x11vnc; do
+  dpkg -s "$pkg" &>/dev/null || NEED_UPDATE=true
+done
+if $NEED_UPDATE; then
+  apt-get update -qq
+fi
+for pkg in xvfb x11vnc; do
+  if ! dpkg -s "$pkg" &>/dev/null; then
     echo "Installing $pkg..."
-    pacman -S --noconfirm "$pkg"
+    apt-get install -y "$pkg"
   else
     echo "$pkg already installed"
   fi
